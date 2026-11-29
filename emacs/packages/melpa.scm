@@ -5994,16 +5994,16 @@
 (define-public emacs-base16-theme
   (package
    (name "emacs-base16-theme")
-   (version "20261122.512")
+   (version "20261129.543")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/tinted-theming/base16-emacs.git")
-           (commit "e2aa701f6f73cd3d658ddc48e23e17caaaa77808")))
-     (sha256 (base32 "0vw2glll996d2ypdwdnniz23gs4jp0xmfb9laiy4vsf4axnyjb5d"))))
+     (method url-fetch)
+     (uri (string-append
+           "https://melpa.org/packages/base16-theme-"
+           version
+           ".tar"))
+     (sha256 (base32 "1ayy9xfzhq1694rrb3gcy60679kh53xlg3ssnqk6ma110mky96kc"))))
    (build-system melpa-build-system)
-   (arguments '(#:files (:defaults "build/*.el")))
    (home-page "https://github.com/tinted-theming/base16-emacs")
    (synopsis "A set of base16 themes for your favorite editor")
    (description "Documentation at https://melpa.org/#/base16-theme")
@@ -11216,14 +11216,12 @@
 (define-public emacs-cider
   (package
    (name "emacs-cider")
-   (version "20261125.1159")
+   (version "20261129.1439")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/clojure-emacs/cider.git")
-           (commit "ca81045c50637d567c4daa10106a9927f8869355")))
-     (sha256 (base32 "04lviq47hnl0raswsdrc6pv0075zhl9pl39l8xh4wn4rn9nv6i5q"))))
+     (method url-fetch)
+     (uri (string-append "https://melpa.org/packages/cider-" version ".tar"))
+     (sha256 (base32 "092wylhs1awm69icfvq3wzhk3ikjw44dvpw16y6jxjl85lmkm9lv"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-clojure-mode
@@ -11232,14 +11230,6 @@
           emacs-queue
           emacs-spinner
           emacs-sesman))
-   (arguments
-    '(#:files
-      ("lisp/*.el"
-       "bin/*.sh"
-       "*.el"
-       "clojure.sh"
-       "lein.sh"
-       (:exclude ".dir-locals.el"))))
    (home-page "https://www.github.com/clojure-emacs/cider")
    (synopsis "Clojure Interactive Development Environment that Rocks")
    (description "Documentation at https://melpa.org/#/cider")
@@ -20708,6 +20698,24 @@
    (home-page "https://github.com/tarsius/dim-autoload")
    (synopsis "Dim or hide autoload cookie lines")
    (description "Documentation at https://melpa.org/#/dim-autoload")
+   (license #f)))
+
+(define-public emacs-dim-line-numbers
+  (package
+   (name "emacs-dim-line-numbers")
+   (version "20261129.253")
+   (source
+    (origin
+     (method url-fetch)
+     (uri (string-append
+           "https://melpa.org/packages/dim-line-numbers-"
+           version
+           ".tar"))
+     (sha256 (base32 "1rfc7jdkl3lq1hm1vc2mqg9bxwp31n2a4axn7fjg6i3d5lbh8vnb"))))
+   (build-system melpa-build-system)
+   (home-page "https://github.com/mkleehammer/dim-line-numbers")
+   (synopsis "Dim line numbers in inactive windows")
+   (description "Documentation at https://melpa.org/#/dim-line-numbers")
    (license #f)))
 
 (define-public emacs-dime
@@ -32125,17 +32133,14 @@
 (define-public emacs-ewc
   (package
    (name "emacs-ewc")
-   (version "20261104.1013")
+   (version "20261129.1438")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/thkoch2001/rau.git")
-           (commit "e732530267297ac65c2a9f8b36f7a1fbd4e95dfc")))
-     (sha256 (base32 "07wjvb8bmfq2j9bv71gbnkbc77jq4811yw6g2r22651x18yv77aw"))))
+     (method url-fetch)
+     (uri (string-append "https://melpa.org/packages/ewc-" version ".tar"))
+     (sha256 (base32 "1w9n17vxxcqra16qmdjy4pk14qy3xbnj6qp64ky7jjc1qfq7a1ld"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-lgr))
-   (arguments '(#:files ("ewc.el")))
    (home-page "http://perma-curious.eu/repo-ewx/")
    (synopsis "Wayland client in Elisp")
    (description "Documentation at https://melpa.org/#/ewc")
@@ -45976,19 +45981,17 @@
 (define-public emacs-helm-core
   (package
    (name "emacs-helm-core")
-   (version "20261105.1842")
+   (version "20261129.727")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/emacs-helm/helm.git")
-           (commit "4fdd575901eb7f92479db2bf7d34afa5395fb1ea")))
-     (sha256 (base32 "1q54g5v483gbx7c1xw2nfmyzjg33qzxv5871g9gv1v08ic36yx9d"))))
+     (method url-fetch)
+     (uri (string-append
+           "https://melpa.org/packages/helm-core-"
+           version
+           ".tar"))
+     (sha256 (base32 "12ha9jw74a1szf4fcr5i7r687lf7p4cg0xnakmvii5bqnl55jzwi"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-async))
-   (arguments
-    '(#:files
-      ("helm-core.el" "helm-lib.el" "helm-source.el" "helm-multi-match.el")))
    (home-page "https://emacs-helm.github.io/helm/")
    (synopsis "Development files for Helm")
    (description "Documentation at https://melpa.org/#/helm-core")
@@ -50323,58 +50326,16 @@
 (define-public emacs-hyperbole
   (package
    (name "emacs-hyperbole")
-   (version "20261123.1400")
+   (version "20261129.1509")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://git.savannah.gnu.org/git/hyperbole.git")
-           (commit "3e14aa96188921d30e3a2c3f14017b53553deed7")))
-     (sha256 (base32 "1g1bkzn0wabf3fvi08y7bmdss7gwi8kdvhssmfav66f4hbs2ypf4"))))
+     (method url-fetch)
+     (uri (string-append
+           "https://melpa.org/packages/hyperbole-"
+           version
+           ".tar"))
+     (sha256 (base32 "0gy4ax48h3z81fnvzbcw14w4j2fmm4byqj9dn087aa2i69szm67m"))))
    (build-system melpa-build-system)
-   (arguments
-    '(#:files
-      ("*.el"
-       "MANIFEST"
-       "dir"
-       "ChangeLog"
-       "Makefile"
-       "HY-ABOUT"
-       "HY-ANNOUNCE"
-       "HY-CONCEPTS.kotl"
-       "HY-NEWS"
-       "HY-WHY.kotl"
-       "INSTALL"
-       "DEMO"
-       "DEMO-ROLO.otl"
-       "FAST-DEMO"
-       "README.in.md"
-       "README.md"
-       "README.md.html"
-       "TAGS"
-       "_hypb"
-       ".hypb"
-       "hyrolo.py"
-       "smart-clib-sym"
-       "topwin.py"
-       "hyperbole-banner.png"
-       ("kotl" "kotl/MANIFEST" "kotl/EXAMPLE.kotl" "kotl/*.el")
-       ("man"
-        "man/hyperbole.texi"
-        "man/hyperbole.css"
-        "man/hkey-help.txt"
-        "man/hyperbole.info"
-        "man/hyperbole.html"
-        "man/hyperbole.pdf"
-        "man/use-package")
-       ("man/im" "man/im/*.png")
-       ("HY-TALK"
-        "HY-TALK/.hypb"
-        "HY-TALK/HYPB"
-        "HY-TALK/HY-TALK.org"
-        "HY-TALK/HYPERAMP.org"
-        "HY-TALK/HYPERORG.org")
-       ("test" "test/MANIFEST" "test/*tests.el" "test/hy-test-*.el"))))
    (home-page "http://www.gnu.org/software/hyperbole")
    (synopsis "GNU Hyperbole: The Everyday Hypertextual Information Manager")
    (description "Documentation at https://melpa.org/#/hyperbole")
@@ -56843,14 +56804,15 @@
 (define-public emacs-keypression
   (package
    (name "emacs-keypression")
-   (version "20240111.440")
+   (version "20261129.1034")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/chuntaro/emacs-keypression.git")
-           (commit "e85e3fd9ce216a370be221cf9de1503777ef0088")))
-     (sha256 (base32 "0kzcsn7ak6jm2ymjqyj18mw69whzwynlgpyjq0jzfrgi1qbqjc1b"))))
+     (method url-fetch)
+     (uri (string-append
+           "https://melpa.org/packages/keypression-"
+           version
+           ".tar"))
+     (sha256 (base32 "1hrm3h6pvys1a7j9mvkqaqm1cf3ri1273nvkgx7xfsph3p0wm06g"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/chuntaro/emacs-keypression")
    (synopsis "Keystroke visualizer")
@@ -62050,21 +62012,36 @@
 (define-public emacs-magent
   (package
    (name "emacs-magent")
-   (version "20261125.859")
+   (version "20261129.1112")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/Jamie-Cui/magent.git")
-           (commit "bf452054befef1e2d0a275d2b374622246ca0819")))
-     (sha256 (base32 "0pav5hxsgin224wf0j3z0mpgm1218dkz0sbz9h097vzicww19g2r"))))
+     (method url-fetch)
+     (uri (string-append "https://melpa.org/packages/magent-" version ".tar"))
+     (sha256 (base32 "1n7cw4cww6invm5isa8px7dnpxxp768ddj5jcsh18q7ggkks8714"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-gptel emacs-yaml emacs-compat emacs-acp emacs-agent-shell))
-   (arguments '(#:files ("lisp/magent*.el" "prompts" "skills")))
    (home-page "https://github.com/jamie-cui/magent")
    (synopsis "AI coding agent")
    (description "Documentation at https://melpa.org/#/magent")
+   (license #f)))
+
+(define-public emacs-magento-cache-clean
+  (package
+   (name "emacs-magento-cache-clean")
+   (version "20261129.1245")
+   (source
+    (origin
+     (method url-fetch)
+     (uri (string-append
+           "https://melpa.org/packages/magento-cache-clean-"
+           version
+           ".tar"))
+     (sha256 (base32 "0dw8f5dznrp4fg0dwj4718j1q6960wsz3q8gwwk479aabb60fl5b"))))
+   (build-system melpa-build-system)
+   (home-page "https://github.com/emacs-magento/magento-cache-clean.el")
+   (synopsis "Emacs integration for magento-cache-clean")
+   (description "Documentation at https://melpa.org/#/magento-cache-clean")
    (license #f)))
 
 (define-public emacs-magic-filetype
@@ -62101,6 +62078,24 @@
    (synopsis
     "Magically enhance LaTeX-mode font-locking for semi-WYSIWYG editing")
    (description "Documentation at https://melpa.org/#/magic-latex-buffer")
+   (license #f)))
+
+(define-public emacs-magicalii-mode
+  (package
+   (name "emacs-magicalii-mode")
+   (version "20261126.2312")
+   (source
+    (origin
+     (method url-fetch)
+     (uri (string-append
+           "https://melpa.org/packages/magicalii-mode-"
+           version
+           ".tar"))
+     (sha256 (base32 "0cl5p0xajm1pzhi0pislpzp4d8wjr06zj27dii180i48gnnyhllj"))))
+   (build-system melpa-build-system)
+   (home-page "https://github.com/tesch1/magical-ii-mode")
+   (synopsis "Major mode for VnmrJ MAGICAL II macros")
+   (description "Documentation at https://melpa.org/#/magicalii-mode")
    (license #f)))
 
 (define-public emacs-magik-mode
@@ -63732,14 +63727,12 @@
 (define-public emacs-mastodon
   (package
    (name "emacs-mastodon")
-   (version "20261022.1447")
+   (version "20261129.910")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://codeberg.org/martianh/mastodon.el.git")
-           (commit "5fbda8d38164e486de5134f414703656ae6d3c25")))
-     (sha256 (base32 "1f2bcxr0vxg50l4n8j3qaqbg250wymva9mrym8jjgrmb9r6df70p"))))
+     (method url-fetch)
+     (uri (string-append "https://melpa.org/packages/mastodon-" version ".tar"))
+     (sha256 (base32 "07q05sszbjc0asagqja8kh8wy7r5x16fbaghqpvip96lajpj0d5i"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat emacs-persist emacs-tp))
    (home-page "https://codeberg.org/martianh/mastodon.el")
@@ -66194,14 +66187,15 @@
 (define-public emacs-modus-themes
   (package
    (name "emacs-modus-themes")
-   (version "20261031.1702")
+   (version "20261129.1148")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/protesilaos/modus-themes.git")
-           (commit "782743415b3eedac0b99db2342fb35703deb752f")))
-     (sha256 (base32 "02542vwjg5svjhqfil3kyml9qlwjy0cssgp3jw5rrvj7mq3xkv4g"))))
+     (method url-fetch)
+     (uri (string-append
+           "https://melpa.org/packages/modus-themes-"
+           version
+           ".tar"))
+     (sha256 (base32 "0kvayqn96zqwpv1k001zppm2ssml97knx23ykm8n7my8f6p4q4rw"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/protesilaos/modus-themes")
    (synopsis "Elegant, highly legible and customizable themes")
@@ -67526,6 +67520,25 @@
    (description "Documentation at https://melpa.org/#/multi-line")
    (license #f)))
 
+(define-public emacs-multi-magit
+  (package
+   (name "emacs-multi-magit")
+   (version "20261128.2132")
+   (source
+    (origin
+     (method url-fetch)
+     (uri (string-append
+           "https://melpa.org/packages/multi-magit-"
+           version
+           ".tar"))
+     (sha256 (base32 "19ii8vmjpxrs703zrnrm7nzijvrlq7k6nx0gmjs3rsfh5ldhs9kj"))))
+   (build-system melpa-build-system)
+   (propagated-inputs (list emacs-magit emacs-dash))
+   (home-page "https://github.com/luismbo/multi-magit")
+   (synopsis "Multi-repo support for Magit")
+   (description "Documentation at https://melpa.org/#/multi-magit")
+   (license #f)))
+
 (define-public emacs-multi-project
   (package
    (name "emacs-multi-project")
@@ -68692,12 +68705,12 @@
 (define-public emacs-neocaml
   (package
    (name "emacs-neocaml")
-   (version "20261128.1122")
+   (version "20261129.1236")
    (source
     (origin
      (method url-fetch)
      (uri (string-append "https://melpa.org/packages/neocaml-" version ".tar"))
-     (sha256 (base32 "0hrspddxqpc8zynm31p2d6za2zvfd3460a4962dv52nyr1qrabcq"))))
+     (sha256 (base32 "1726ljxf70y4q2dlwk9kj2r3cl8r7m5gm0nim8b0yjw42p87fs6z"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/bbatsov/neocaml")
    (synopsis "Major mode for OCaml code")
@@ -76655,6 +76668,25 @@
    (description "Documentation at https://melpa.org/#/org-roam-ui")
    (license #f)))
 
+(define-public emacs-org-roam-viz
+  (package
+   (name "emacs-org-roam-viz")
+   (version "20261122.1257")
+   (source
+    (origin
+     (method url-fetch)
+     (uri (string-append
+           "https://melpa.org/packages/org-roam-viz-"
+           version
+           ".tar"))
+     (sha256 (base32 "1p06nlj2ily1a07nw3bsh388w9yzqw656xfqdnpsn4jjgyy5allw"))))
+   (build-system melpa-build-system)
+   (propagated-inputs (list emacs-org-roam))
+   (home-page "https://github.com/mtekman/org-roam-viz")
+   (synopsis "Vizualisation")
+   (description "Documentation at https://melpa.org/#/org-roam-viz")
+   (license #f)))
+
 (define-public emacs-org-ros
   (package
    (name "emacs-org-ros")
@@ -78354,12 +78386,12 @@
 (define-public emacs-osm
   (package
    (name "emacs-osm")
-   (version "20261128.1125")
+   (version "20261129.930")
    (source
     (origin
      (method url-fetch)
      (uri (string-append "https://melpa.org/packages/osm-" version ".tar"))
-     (sha256 (base32 "0gz003119x0ak3qlfgbzd0w9l1sgig1jribsp3xx9m0fp95hc6y5"))))
+     (sha256 (base32 "04pjwnmgldjd8my3qybnpgc22byc4kcjn1xzggx40mgqcpid8nxz"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
    (home-page "https://github.com/minad/osm")
@@ -85312,7 +85344,7 @@
 (define-public emacs-projectile
   (package
    (name "emacs-projectile")
-   (version "20261126.1300")
+   (version "20261129.1413")
    (source
     (origin
      (method url-fetch)
@@ -85320,7 +85352,7 @@
            "https://melpa.org/packages/projectile-"
            version
            ".tar"))
-     (sha256 (base32 "192z3nn90qxz920nmfx6qn7s5qrgmmc4cx3jcydz8rxj5720r8vg"))))
+     (sha256 (base32 "0x5v75ksd7bw27645xb7a2vmrvlq32cz6aqdww70wqkc0cwbjhpk"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
    (home-page "https://github.com/bbatsov/projectile")
@@ -88217,12 +88249,12 @@
 (define-public emacs-rau
   (package
    (name "emacs-rau")
-   (version "20261127.1621")
+   (version "20261129.1509")
    (source
     (origin
      (method url-fetch)
      (uri (string-append "https://melpa.org/packages/rau-" version ".tar"))
-     (sha256 (base32 "0a5kg8ir8hdvznyvi9bpqkcg4ij9mj2ljqq6rvy2l76lsn80f5y6"))))
+     (sha256 (base32 "04kc0yhp2mn220n4p27vdvps4x0fgh59gq1ydqvk1b3cyqh763lw"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-ewc emacs-lgr))
    (home-page "https://github.com/thkoch2001/rau")
@@ -100513,14 +100545,15 @@
 (define-public emacs-tab-jump-out
   (package
    (name "emacs-tab-jump-out")
-   (version "20251215.247")
+   (version "20261129.444")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/mkleehammer/tab-jump-out.git")
-           (commit "6287177b67cec1dc5c938841ce8f97c86f48ef5e")))
-     (sha256 (base32 "0c3kcmqipvfnrdnrl65mzkjf5qfa5ybl9byln1vslq52gcd9pc25"))))
+     (method url-fetch)
+     (uri (string-append
+           "https://melpa.org/packages/tab-jump-out-"
+           version
+           ".tar"))
+     (sha256 (base32 "15zcvs2299aq8n7aaszjx7bmmrvvnrq84485jmczkklgknfibqix"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/mkleehammer/tab-jump-out")
    (synopsis "Use tab to jump out of delimiter pairs")
@@ -112280,7 +112313,7 @@
 (define-public emacs-zenburn-theme
   (package
    (name "emacs-zenburn-theme")
-   (version "20261128.1346")
+   (version "20261129.732")
    (source
     (origin
      (method url-fetch)
@@ -112288,7 +112321,7 @@
            "https://melpa.org/packages/zenburn-theme-"
            version
            ".tar"))
-     (sha256 (base32 "1hx987z097za1s2hsa8ssg400ahy4qkp4n0biyy0by76735vfp62"))))
+     (sha256 (base32 "12xlzbbc4pn7i8w9mdk1dqim0rqqw4clsgi0cbawahijzy98i7j6"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/bbatsov/zenburn-emacs")
    (synopsis "A low contrast color theme")
