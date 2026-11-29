@@ -1485,14 +1485,15 @@
 (define-public emacs-advent-mode
   (package
    (name "emacs-advent-mode")
-   (version "20261126.2011")
+   (version "20261128.1851")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/vkazanov/advent-mode.git")
-           (commit "b10007850442d1b6296398b208b6b0b4d61b1596")))
-     (sha256 (base32 "00xf916blmqqamzkl2502bwb3z6d1g13zb8jzkfmls62bkpi5dfk"))))
+     (method url-fetch)
+     (uri (string-append
+           "https://melpa.org/packages/advent-mode-"
+           version
+           ".tar"))
+     (sha256 (base32 "16d5nv2az7v9mxxw7fp505667zxxq2r0shfhf2lxqjm3n57rp66b"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/vkazanov/advent-mode")
    (synopsis "Advent of Code mode")
@@ -1694,7 +1695,7 @@
 (define-public emacs-agent-shell
   (package
    (name "emacs-agent-shell")
-   (version "20261127.1221")
+   (version "20261128.2346")
    (source
     (origin
      (method url-fetch)
@@ -1702,7 +1703,7 @@
            "https://melpa.org/packages/agent-shell-"
            version
            ".tar"))
-     (sha256 (base32 "0f5gixzz3rdj0qlqql0ff2yjpjvq49y9hgrvqmrlwqqvxx47hzsn"))))
+     (sha256 (base32 "11ivc9x5spx3k4zwvikrdsycamnc5abmrbgbaq3qd949kz1s1q9g"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-shell-maker emacs-acp))
    (home-page "https://github.com/xenodium/agent-shell")
@@ -1910,12 +1911,12 @@
 (define-public emacs-ai-code
   (package
    (name "emacs-ai-code")
-   (version "20261128.143")
+   (version "20261129.54")
    (source
     (origin
      (method url-fetch)
      (uri (string-append "https://melpa.org/packages/ai-code-" version ".tar"))
-     (sha256 (base32 "08s5brb4b9g084c3mn4qqfmgincgm0858yaj64lp8vl3yljvclx9"))))
+     (sha256 (base32 "1v8af6awb7q3i7xywvf9w4gqgiyr33bxljpvgw5v6bnw4j42sw9h"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-magit))
    (home-page "https://github.com/tninja/ai-code-interface.el")
@@ -6986,14 +6987,12 @@
 (define-public emacs-bifocal
   (package
    (name "emacs-bifocal")
-   (version "20251231.2025")
+   (version "20261128.1750")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/riscy/bifocal-mode.git")
-           (commit "4e4f1084dc3dd95dfe0905854530e95dbf6c6c5b")))
-     (sha256 (base32 "01n6xjq7rsnxr9lgf1danpj4vsi0p47napd2pg9sszi2zwpq11bw"))))
+     (method url-fetch)
+     (uri (string-append "https://melpa.org/packages/bifocal-" version ".tar"))
+     (sha256 (base32 "0mpjb3mm2vpsrca1yvjj9mrw1hy3jjdzxzzqmw272abxn7d8npyz"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/riscy/bifocal-mode")
    (synopsis "Split-screen scrolling for comint-mode buffers")
@@ -20366,17 +20365,14 @@
 (define-public emacs-dicom
   (package
    (name "emacs-dicom")
-   (version "20260821.1214")
+   (version "20261128.1703")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/minad/dicom.git")
-           (commit "5db856bd206ac899ecd5378eb3cb655b310397f5")))
-     (sha256 (base32 "1hm4q36hqnr2brpsm6pfj33dbnvrdwxgmqiw6g0ixkb6rv33arfi"))))
+     (method url-fetch)
+     (uri (string-append "https://melpa.org/packages/dicom-" version ".tar"))
+     (sha256 (base32 "0y64lh0haihx86y1h6jvyzvazxcs9wmilrv9n20msz0124m31n0f"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
-   (arguments '(#:files (:defaults "*.sh")))
    (home-page "https://github.com/minad/dicom")
    (synopsis "DICOM viewer - Digital Imaging & Communications in Medicine")
    (description "Documentation at https://melpa.org/#/dicom")
@@ -32788,14 +32784,15 @@
 (define-public emacs-f90-ts-mode
   (package
    (name "emacs-f90-ts-mode")
-   (version "20261121.1118")
+   (version "20261128.1948")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/mscfd/emacs-f90-ts-mode.git")
-           (commit "063d2b4ce016fb94b1dbcf075de50d04bca83f91")))
-     (sha256 (base32 "0lfsbsnp54nsx2nhn7bnxmgwbwd74qnlzj5s0cs8qw650hacds83"))))
+     (method url-fetch)
+     (uri (string-append
+           "https://melpa.org/packages/f90-ts-mode-"
+           version
+           ".tar"))
+     (sha256 (base32 "0hgixph4l7vkck6hx0ia8nypykyxcbzvw545w2cx70738h1wkvn0"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/mscfd/emacs-f90-ts-mode")
    (synopsis "Tree-sitter based Fortran 90 mode")
@@ -44369,7 +44366,7 @@
 (define-public emacs-guava-themes
   (package
    (name "emacs-guava-themes")
-   (version "20261128.757")
+   (version "20261129.202")
    (source
     (origin
      (method url-fetch)
@@ -44377,7 +44374,7 @@
            "https://melpa.org/packages/guava-themes-"
            version
            ".tar"))
-     (sha256 (base32 "17vcq96rjviw9hlnykhwrg4xc1xb31w7aszy830vfxvgp2xbxdlv"))))
+     (sha256 (base32 "0h1a3wv84iicb8a2d94j87z9n0l5pgaq0m6hggsl0ix3yn0vy5jj"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/bormoge/guava-themes")
    (synopsis "A pack of plant-inspired themes")
@@ -58326,7 +58323,7 @@
 (define-public emacs-latex-to-svg-frontend
   (package
    (name "emacs-latex-to-svg-frontend")
-   (version "20261128.1427")
+   (version "20261128.1915")
    (source
     (origin
      (method url-fetch)
@@ -58334,7 +58331,7 @@
            "https://melpa.org/packages/latex-to-svg-frontend-"
            version
            ".tar"))
-     (sha256 (base32 "17x597i18g0x6ym48ks272nw9k1n34fh4a47wzxicjnpk8fxxigx"))))
+     (sha256 (base32 "1cklyd8sc2i39syk7vfqqfprvcflf9d2dpmiyqls0fsi9nxbcadr"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-latex-to-svg-backend))
    (home-page "https://github.com/alberti42/latex-to-svg")
@@ -62336,6 +62333,25 @@
    (home-page "https://github.com/sigma/magit-gh-pulls")
    (synopsis "GitHub pull requests extension for Magit")
    (description "Documentation at https://melpa.org/#/magit-gh-pulls")
+   (license #f)))
+
+(define-public emacs-magit-gha-badge
+  (package
+   (name "emacs-magit-gha-badge")
+   (version "20261125.48")
+   (source
+    (origin
+     (method url-fetch)
+     (uri (string-append
+           "https://melpa.org/packages/magit-gha-badge-"
+           version
+           ".tar"))
+     (sha256 (base32 "01bz5k3x0ql5nwrdcq923x0awfn11cg2aa9sbm7hkvkrwrzqgx1b"))))
+   (build-system melpa-build-system)
+   (propagated-inputs (list emacs-magit emacs-ghub))
+   (home-page "https://github.com/agzam/magit-gha-badge.el")
+   (synopsis "GitHub Actions status badge in the magit status buffer")
+   (description "Documentation at https://melpa.org/#/magit-gha-badge")
    (license #f)))
 
 (define-public emacs-magit-git-toolbelt
@@ -85722,7 +85738,7 @@
 (define-public emacs-proof-general
   (package
    (name "emacs-proof-general")
-   (version "20261127.1633")
+   (version "20261129.136")
    (source
     (origin
      (method url-fetch)
@@ -85730,7 +85746,7 @@
            "https://melpa.org/packages/proof-general-"
            version
            ".tar"))
-     (sha256 (base32 "17pf3lzzwdhbry5439rvr8jbnz9nr3z4rrjwss0j3vf4p2rknmvh"))))
+     (sha256 (base32 "0km9pkv2akdzw5rdg5rzrg1hswwzqy6sc4kylzdfl1arp58n5pi8"))))
    (build-system melpa-build-system)
    (home-page "https://proofgeneral.github.io/")
    (synopsis "A generic Emacs interface for proof assistants")
@@ -88045,7 +88061,7 @@
 (define-public emacs-raku-mode
   (package
    (name "emacs-raku-mode")
-   (version "20261128.1452")
+   (version "20261128.1600")
    (source
     (origin
      (method url-fetch)
@@ -88053,7 +88069,7 @@
            "https://melpa.org/packages/raku-mode-"
            version
            ".tar"))
-     (sha256 (base32 "02cfv6s5nqza1slwryvrkqyfgj701kr40grvpjkwl6yxjswkdaj9"))))
+     (sha256 (base32 "0vm286ansqs6nkz6hnf97xlaimr4wrfna6136wl0rjlcyml5rk7d"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/Raku/raku-mode")
    (synopsis "Major mode for editing Raku code")
@@ -88196,6 +88212,22 @@
    (home-page "https://github.com/ane/rats.el")
    (synopsis "Rapid testing suite for Go")
    (description "Documentation at https://melpa.org/#/rats")
+   (license #f)))
+
+(define-public emacs-rau
+  (package
+   (name "emacs-rau")
+   (version "20261127.1621")
+   (source
+    (origin
+     (method url-fetch)
+     (uri (string-append "https://melpa.org/packages/rau-" version ".tar"))
+     (sha256 (base32 "0a5kg8ir8hdvznyvi9bpqkcg4ij9mj2ljqq6rvy2l76lsn80f5y6"))))
+   (build-system melpa-build-system)
+   (propagated-inputs (list emacs-ewc emacs-lgr))
+   (home-page "https://github.com/thkoch2001/rau")
+   (synopsis "Wayland Window Manager based on River")
+   (description "Documentation at https://melpa.org/#/rau")
    (license #f)))
 
 (define-public emacs-raycast-mode
@@ -94360,14 +94392,12 @@
 (define-public emacs-shx
   (package
    (name "emacs-shx")
-   (version "20251225.43")
+   (version "20261128.1727")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/riscy/shx-for-emacs.git")
-           (commit "5a7b5f0f48f08f5e44517acafda49c3829687e81")))
-     (sha256 (base32 "0q03hjsvnqa4byacp4qsbavb32iqxfrpk5dng5d4bvhdcd7ii4mi"))))
+     (method url-fetch)
+     (uri (string-append "https://melpa.org/packages/shx-" version ".tar"))
+     (sha256 (base32 "1rvzxqwd1mwy1mancmnj40wjd0n4lvid6j0aiii614g1kz57w66s"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/riscy/shx-for-emacs")
    (synopsis "Extras for the comint-mode shell")
