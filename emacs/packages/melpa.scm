@@ -3834,14 +3834,15 @@
 (define-public emacs-asciidoc-mode
   (package
    (name "emacs-asciidoc-mode")
-   (version "20261112.939")
+   (version "20261129.1615")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/bbatsov/asciidoc-mode.git")
-           (commit "37820f2292fb279887b0a47c152830f718001fd0")))
-     (sha256 (base32 "0qsvmkhjigargd4rlzvqdhsc3h3zwllgkmm4jgn9vj866i78mmp7"))))
+     (method url-fetch)
+     (uri (string-append
+           "https://melpa.org/packages/asciidoc-mode-"
+           version
+           ".tar"))
+     (sha256 (base32 "085gb0rcj194pkqx1d7rw6bcnqcl5hhm67asngf598cmxp5hyh54"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/bbatsov/asciidoc-mode")
    (synopsis "Major mode for AsciiDoc markup")
@@ -7614,14 +7615,12 @@
 (define-public emacs-bluesky
   (package
    (name "emacs-bluesky")
-   (version "20261113.107")
+   (version "20261130.406")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/ahyatt/emacs-bluesky.git")
-           (commit "1bb81652217ec787d9078046e586269d37f61b13")))
-     (sha256 (base32 "14pcqp4ywrn36irfdjnkfh1vx16dx2nx2gmkw3ggxdz8p6x0xqfv"))))
+     (method url-fetch)
+     (uri (string-append "https://melpa.org/packages/bluesky-" version ".tar"))
+     (sha256 (base32 "0678d6d8kcay071p54x468g65b4vnrn0vpihzld5bmj3rjh32rpb"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-plz emacs-futur emacs-vui))
    (home-page "https://github.com/ahyatt/emacs-bluesky")
@@ -11450,17 +11449,14 @@
 (define-public emacs-citar
   (package
    (name "emacs-citar")
-   (version "20261116.1729")
+   (version "20261130.309")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/emacs-citar/citar.git")
-           (commit "a256578fdaa42892103172394d9dc86c2bf461ec")))
-     (sha256 (base32 "17dkc0p5lldvhkvv17ncp496azbdy39ysz6zlfw7llh8bvxfybi4"))))
+     (method url-fetch)
+     (uri (string-append "https://melpa.org/packages/citar-" version ".tar"))
+     (sha256 (base32 "1c21gsslk64qr2hy3qmsyxxgmii618m0yhblmw09p62k5398by6r"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-parsebib emacs-citeproc))
-   (arguments '(#:files (:defaults (:exclude "citar-embark.el"))))
    (home-page "https://github.com/emacs-citar/citar")
    (synopsis "Citation-related commands for org, latex, markdown")
    (description "Documentation at https://melpa.org/#/citar")
@@ -12586,12 +12582,12 @@
 (define-public emacs-clutch
   (package
    (name "emacs-clutch")
-   (version "20261127.2357")
+   (version "20261130.333")
    (source
     (origin
      (method url-fetch)
      (uri (string-append "https://melpa.org/packages/clutch-" version ".tar"))
-     (sha256 (base32 "1cq8r7i87sbj5rlkpwsgnfm1gfzqsyxns2lk854dpl28xhnfk206"))))
+     (sha256 (base32 "0r3p2blcs7h0kzwgwvcyvdhr28652lvd9vh2qs3q3grb34043hln"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/LuciusChen/clutch")
    (synopsis "Interactive database client")
@@ -13628,12 +13624,12 @@
 (define-public emacs-company
   (package
    (name "emacs-company")
-   (version "20261127.2210")
+   (version "20261130.238")
    (source
     (origin
      (method url-fetch)
      (uri (string-append "https://melpa.org/packages/company-" version ".tar"))
-     (sha256 (base32 "1mq0yny6rdzxm02c86l2vj01a1qqms04b42xflggd0ygj07w298f"))))
+     (sha256 (base32 "1ifs1v2gjyln50j40a6sm2mc30spz0yz78q37isqvxl6ikdcsmyw"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-posframe))
    (home-page "http://company-mode.github.io/")
@@ -24298,12 +24294,12 @@
 (define-public emacs-eca
   (package
    (name "emacs-eca")
-   (version "20261127.1421")
+   (version "20261129.1723")
    (source
     (origin
      (method url-fetch)
      (uri (string-append "https://melpa.org/packages/eca-" version ".tar"))
-     (sha256 (base32 "06gsr4rkicchrxkb2n0k0irdm48l9bygl6x74s139i0bhbpg2609"))))
+     (sha256 (base32 "0410s5bzr0pswk4rg0rgib8kr8ia2rk2b4psfrr4ha58fmqjc67k"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-dash emacs-s emacs-f emacs-markdown-mode emacs-compat))
@@ -32400,16 +32396,16 @@
 (define-public emacs-expui-icons
   (package
    (name "emacs-expui-icons")
-   (version "20261116.1623")
+   (version "20261130.330")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/wwulfric/expui-icons.git")
-           (commit "7f84ff6e5610dac385900bc0fb75d0c6f3613052")))
-     (sha256 (base32 "0zrz0g7dcxl4mwq404d70x49wp1ks91911cxhmbi6395b47n9qlp"))))
+     (method url-fetch)
+     (uri (string-append
+           "https://melpa.org/packages/expui-icons-"
+           version
+           ".tar"))
+     (sha256 (base32 "1h9bb836hppmqx9g5c5grh7annv9aca71nyfsl0mbw5nqjcqaffd"))))
    (build-system melpa-build-system)
-   (arguments '(#:files (:defaults "icons.tar.gz")))
    (home-page "https://github.com/wwulfric/expui-icons")
    (synopsis "Icons from IntelliJ's New UI")
    (description "Documentation at https://melpa.org/#/expui-icons")
@@ -43297,14 +43293,12 @@
 (define-public emacs-gptel
   (package
    (name "emacs-gptel")
-   (version "20261121.846")
+   (version "20261130.24")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/karthink/gptel.git")
-           (commit "743173759fd7e545deaaf80e39d08ec441d6c8ee")))
-     (sha256 (base32 "1fr42k87vgdi944flw4qq3c2kqr1fzfz4mxi70ac7aszbcdrd2k6"))))
+     (method url-fetch)
+     (uri (string-append "https://melpa.org/packages/gptel-" version ".tar"))
+     (sha256 (base32 "1yka6lxlbkndmz4173g6dk07n9gg6rqjkkgi2040np5yy25zkk6z"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
    (home-page "https://github.com/karthink/gptel")
@@ -44371,7 +44365,7 @@
 (define-public emacs-guava-themes
   (package
    (name "emacs-guava-themes")
-   (version "20261129.202")
+   (version "20261130.255")
    (source
     (origin
      (method url-fetch)
@@ -44379,7 +44373,7 @@
            "https://melpa.org/packages/guava-themes-"
            version
            ".tar"))
-     (sha256 (base32 "0h1a3wv84iicb8a2d94j87z9n0l5pgaq0m6hggsl0ix3yn0vy5jj"))))
+     (sha256 (base32 "0cm9r92hdw177b3aygwm69cyjiwcz0gwhamkc42wsn1ldshfvkrw"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/bormoge/guava-themes")
    (synopsis "A pack of plant-inspired themes")
@@ -50326,7 +50320,7 @@
 (define-public emacs-hyperbole
   (package
    (name "emacs-hyperbole")
-   (version "20261129.1509")
+   (version "20261129.2249")
    (source
     (origin
      (method url-fetch)
@@ -50334,7 +50328,7 @@
            "https://melpa.org/packages/hyperbole-"
            version
            ".tar"))
-     (sha256 (base32 "0gy4ax48h3z81fnvzbcw14w4j2fmm4byqj9dn087aa2i69szm67m"))))
+     (sha256 (base32 "06vba4cz6xlr32zkp58dh6kfrm9gbkh1wpdj7g533q9s2r755fds"))))
    (build-system melpa-build-system)
    (home-page "http://www.gnu.org/software/hyperbole")
    (synopsis "GNU Hyperbole: The Everyday Hypertextual Information Manager")
@@ -61577,6 +61571,24 @@
    (home-page "https://github.com/emacs-pe/luarocks.el")
    (synopsis "Luarocks tools")
    (description "Documentation at https://melpa.org/#/luarocks")
+   (license #f)))
+
+(define-public emacs-lucide-toolbar
+  (package
+   (name "emacs-lucide-toolbar")
+   (version "20261130.19")
+   (source
+    (origin
+     (method url-fetch)
+     (uri (string-append
+           "https://melpa.org/packages/lucide-toolbar-"
+           version
+           ".tar"))
+     (sha256 (base32 "03lyxz3qrnnc5qpjcznf5hkajqqx6ksg80qvwfgsbb4z2z82bwlg"))))
+   (build-system melpa-build-system)
+   (home-page "https://github.com/shogi-dojo/lucide-toolbar")
+   (synopsis "Flat Lucide SVG icons for the tool bar")
+   (description "Documentation at https://melpa.org/#/lucide-toolbar")
    (license #f)))
 
 (define-public emacs-lumos-mode
@@ -82164,14 +82176,12 @@
 (define-public emacs-phony
   (package
    (name "emacs-phony")
-   (version "20261123.206")
+   (version "20261130.1")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/ErikPrantare/phony.el.git")
-           (commit "ac14a68b3a9affa9791c79dc52a961336c318405")))
-     (sha256 (base32 "0h6j79rs5p1yrncj4vfaqwg40630czjrqi5j1xsyycxyk374mdd8"))))
+     (method url-fetch)
+     (uri (string-append "https://melpa.org/packages/phony-" version ".tar"))
+     (sha256 (base32 "0w059l0jspnafyxjr1ijwjfili8b316nnjv1ig2pbj97rs93xjys"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-simulacrum))
    (home-page "https://github.com/ErikPrantare/phony.el")
