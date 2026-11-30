@@ -1911,12 +1911,12 @@
 (define-public emacs-ai-code
   (package
    (name "emacs-ai-code")
-   (version "20261129.54")
+   (version "20261130.1510")
    (source
     (origin
      (method url-fetch)
      (uri (string-append "https://melpa.org/packages/ai-code-" version ".tar"))
-     (sha256 (base32 "1v8af6awb7q3i7xywvf9w4gqgiyr33bxljpvgw5v6bnw4j42sw9h"))))
+     (sha256 (base32 "17djpv19xkd19m05l1q9y3d243rcxf27h1mylm58n9bn98xlf6ii"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-magit))
    (home-page "https://github.com/tninja/ai-code-interface.el")
@@ -6768,14 +6768,15 @@
 (define-public emacs-bible-gateway
   (package
    (name "emacs-bible-gateway")
-   (version "20261126.1029")
+   (version "20261130.905")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/kristjoc/bible-gateway.git")
-           (commit "d2021a918e1b53cbc12f6d14f341970cbf0aca34")))
-     (sha256 (base32 "04mc0lszdlxhgimizcq8j81dj1apgidzkalxdqka4diapa8c10xd"))))
+     (method url-fetch)
+     (uri (string-append
+           "https://melpa.org/packages/bible-gateway-"
+           version
+           ".tar"))
+     (sha256 (base32 "1mkphwcij2az1wcag6x7n08skskmyj66rlfnawixzq7hjljfp5sz"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/kristjoc/bible-gateway")
    (synopsis "A Simple BibleGateway Client")
@@ -15651,17 +15652,17 @@
 (define-public emacs-consult-ghostel
   (package
    (name "emacs-consult-ghostel")
-   (version "20261125.1441")
+   (version "20261130.957")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/dakra/ghostel.git")
-           (commit "2945fb6b6d63e960e61a1e40f3543300077c21c8")))
-     (sha256 (base32 "115f0z5mmik8d83h6dkppjkys3a6ympxxrqa61di3khvs5lsgxf8"))))
+     (method url-fetch)
+     (uri (string-append
+           "https://melpa.org/packages/consult-ghostel-"
+           version
+           ".tar"))
+     (sha256 (base32 "14sn0f1jpi2if62mjw82vakjbzmci2vq5ha6qz393k9hwir36m3f"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-consult emacs-ghostel))
-   (arguments '(#:files ("extensions/consult-ghostel/consult-ghostel.el")))
    (home-page "https://github.com/dakra/ghostel")
    (synopsis "Consult integration for ghostel")
    (description "Documentation at https://melpa.org/#/consult-ghostel")
@@ -22406,14 +22407,12 @@
 (define-public emacs-docker
   (package
    (name "emacs-docker")
-   (version "20261016.805")
+   (version "20261130.828")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/Silex/docker.el.git")
-           (commit "58a812d8f14b8dc3830a914740dedac50b70bc6c")))
-     (sha256 (base32 "03n6lprkg5v0jb07a01h7h8r7my43llg4xa0aiimjghwfb868hsw"))))
+     (method url-fetch)
+     (uri (string-append "https://melpa.org/packages/docker-" version ".tar"))
+     (sha256 (base32 "0mhdlnch5isgvpk5qa3kfgir6ara4l5zpxvwin0c2v1jvizsx8b2"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-aio emacs-dash emacs-s emacs-tablist))
    (home-page "https://github.com/Silex/docker.el")
@@ -27449,14 +27448,12 @@
 (define-public emacs-elx
   (package
    (name "emacs-elx")
-   (version "20261117.2148")
+   (version "20261130.1706")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/emacscollective/elx.git")
-           (commit "feffbfda008d2c9f90e0fbb54df70a5c84d82515")))
-     (sha256 (base32 "0pgrdsai7a9gqlvbda902zfz9wsmffdfqng9bcyc6g4p2fpd68lz"))))
+     (method url-fetch)
+     (uri (string-append "https://melpa.org/packages/elx-" version ".tar"))
+     (sha256 (base32 "0lh5bkihmx49z1891h47mcim6ydlbnw41pzrmb52kkn1ysfivgqj"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat emacs-cond-let emacs-llama))
    (home-page "https://github.com/emacscollective/elx")
@@ -30260,14 +30257,12 @@
 (define-public emacs-etherpad
   (package
    (name "emacs-etherpad")
-   (version "20261125.650")
+   (version "20261130.911")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/zzkt/ethermacs.git")
-           (commit "12d796ba111dab07734f31bc137202dd500ff3ae")))
-     (sha256 (base32 "0ghk82gfxgsam0m4gaa0d4dq4gsi7lzxrg7z97rl47l0rfwp8xlx"))))
+     (method url-fetch)
+     (uri (string-append "https://melpa.org/packages/etherpad-" version ".tar"))
+     (sha256 (base32 "05c8hj0vd36zx3kicdk4kp2645qjpvvpd7msf0afma392sm2sbsz"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-websocket))
    (home-page "https://codeberg.org/zzkt/ethermacs")
@@ -30840,17 +30835,17 @@
 (define-public emacs-evil-ghostel
   (package
    (name "emacs-evil-ghostel")
-   (version "20261125.1441")
+   (version "20261130.957")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/dakra/ghostel.git")
-           (commit "2945fb6b6d63e960e61a1e40f3543300077c21c8")))
-     (sha256 (base32 "115f0z5mmik8d83h6dkppjkys3a6ympxxrqa61di3khvs5lsgxf8"))))
+     (method url-fetch)
+     (uri (string-append
+           "https://melpa.org/packages/evil-ghostel-"
+           version
+           ".tar"))
+     (sha256 (base32 "0bckhbi1gqlk6kvzknkbxyiyi9wi6y7izy27w5w9is4ykk5j2k59"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-evil emacs-ghostel))
-   (arguments '(#:files ("extensions/evil-ghostel/evil-ghostel.el")))
    (home-page "https://github.com/dakra/ghostel")
    (synopsis "Evil-mode integration for ghostel")
    (description "Documentation at https://melpa.org/#/evil-ghostel")
@@ -40413,25 +40408,14 @@
 (define-public emacs-ghostel
   (package
    (name "emacs-ghostel")
-   (version "20261126.117")
+   (version "20261130.957")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/dakra/ghostel.git")
-           (commit "87c8b8c6c3791482471d17eedb4927900182994d")))
-     (sha256 (base32 "1hdyap5vkm561jrh9mjpflig53v51kw1agr56jl8zw0z6gq1vmcg"))))
+     (method url-fetch)
+     (uri (string-append "https://melpa.org/packages/ghostel-" version ".tar"))
+     (sha256 (base32 "1a835rs3mnzn030f3qkf2hgy51g9nzr3mij1cf2pxbvdkx7snfhb"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
-   (arguments
-    '(#:files
-      (:defaults
-       "etc"
-       "src"
-       "vendor"
-       "build.zig"
-       "build.zig.zon"
-       "symbols.map")))
    (home-page "https://github.com/dakra/ghostel")
    (synopsis "Terminal emulator powered by libghostty")
    (description "Documentation at https://melpa.org/#/ghostel")
@@ -44365,7 +44349,7 @@
 (define-public emacs-guava-themes
   (package
    (name "emacs-guava-themes")
-   (version "20261130.255")
+   (version "20261130.1542")
    (source
     (origin
      (method url-fetch)
@@ -44373,7 +44357,7 @@
            "https://melpa.org/packages/guava-themes-"
            version
            ".tar"))
-     (sha256 (base32 "0cm9r92hdw177b3aygwm69cyjiwcz0gwhamkc42wsn1ldshfvkrw"))))
+     (sha256 (base32 "1qy2d4yvwg316b2536kdm3lf63iw564yb81zif6pcp71mfvbs514"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/bormoge/guava-themes")
    (synopsis "A pack of plant-inspired themes")
@@ -64922,12 +64906,12 @@
 (define-public emacs-mew
   (package
    (name "emacs-mew")
-   (version "20261127.734")
+   (version "20261130.558")
    (source
     (origin
      (method url-fetch)
      (uri (string-append "https://melpa.org/packages/mew-" version ".tar"))
-     (sha256 (base32 "11g1rijmvqrwjclbnz8gqrkqsq8shfdx8djf6ai2vwxhz81x5i92"))))
+     (sha256 (base32 "0swa4ch5rqr8flpgcppnpk24566m4mh7k69fwyj46jwljfs6yfp5"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/kazu-yamamoto/Mew")
    (synopsis "Messaging in the Emacs World")
@@ -85354,7 +85338,7 @@
 (define-public emacs-projectile
   (package
    (name "emacs-projectile")
-   (version "20261129.1413")
+   (version "20261130.931")
    (source
     (origin
      (method url-fetch)
@@ -85362,7 +85346,7 @@
            "https://melpa.org/packages/projectile-"
            version
            ".tar"))
-     (sha256 (base32 "0x5v75ksd7bw27645xb7a2vmrvlq32cz6aqdww70wqkc0cwbjhpk"))))
+     (sha256 (base32 "138mjhivqyb21q5kv9yasg6pl3gzpkhfi00mlvv1c0yx497szvqz"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
    (home-page "https://github.com/bbatsov/projectile")
@@ -85780,7 +85764,7 @@
 (define-public emacs-proof-general
   (package
    (name "emacs-proof-general")
-   (version "20261129.136")
+   (version "20261130.1650")
    (source
     (origin
      (method url-fetch)
@@ -85788,7 +85772,7 @@
            "https://melpa.org/packages/proof-general-"
            version
            ".tar"))
-     (sha256 (base32 "0km9pkv2akdzw5rdg5rzrg1hswwzqy6sc4kylzdfl1arp58n5pi8"))))
+     (sha256 (base32 "1l0v619ajr371lfc6mwjpnfzrmylka6gh3fckdzbx5lfcw1yik96"))))
    (build-system melpa-build-system)
    (home-page "https://proofgeneral.github.io/")
    (synopsis "A generic Emacs interface for proof assistants")
@@ -102243,16 +102227,13 @@
 (define-public emacs-thrift
   (package
    (name "emacs-thrift")
-   (version "20261123.1038")
+   (version "20261130.1511")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://github.com/facebook/fbthrift.git")
-           (commit "3585becbfea4c6fdb03da6ec77344458f07421ff")))
-     (sha256 (base32 "194k0yzcy27zpnv8bp405d8p2ksqlfl35r6lix8hjh9dh7xczpl2"))))
+     (method url-fetch)
+     (uri (string-append "https://melpa.org/packages/thrift-" version ".tar"))
+     (sha256 (base32 "0jj5wjlszprqdal3gm0grzggsqz0m4yx2y9y71xkknlmdxycfk8w"))))
    (build-system melpa-build-system)
-   (arguments '(#:files ("thrift/contrib/thrift.el")))
    (home-page "https://github.com/facebook/fbthrift")
    (synopsis "Major mode for fbthrift and Apache Thrift files")
    (description "Documentation at https://melpa.org/#/thrift")
