@@ -1694,14 +1694,14 @@
 (define-public emacs-agent-shell
   (package
    (name "emacs-agent-shell")
-   (version "20261207.2032")
+   (version "20261208.629")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/xenodium/agent-shell.git")
-           (commit "a2740c4d9c1fecdb4bfd421ecc1beb9c7c2235c5")))
-     (sha256 (base32 "07n14f30y12b6hd60hch9p2jdrznjh7hvdg05v5asbs7rriq7048"))))
+           (commit "065448f84feb6a769ff9e6dcbf63a64e1c906578")))
+     (sha256 (base32 "1b5208dzv25jd0z8c0wi55fpiwjb6wgpydd5bd9l6g5k8dbd7j05"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-shell-maker emacs-acp))
    (home-page "https://github.com/xenodium/agent-shell")
@@ -3347,14 +3347,14 @@
 (define-public emacs-apheleia
   (package
    (name "emacs-apheleia")
-   (version "20261025.308")
+   (version "20261207.2107")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/radian-software/apheleia.git")
-           (commit "4ba89aea2266c51400bee0489165ef334f81bac5")))
-     (sha256 (base32 "1by0gnh61d7n1qxaz344gzf7s7p4fr5qqlifs077zga9mk42496f"))))
+           (commit "51441d6b2050f6dc023aa2764da212a5ba787aaa")))
+     (sha256 (base32 "0hhw19k79ll2qahqv1w7g0jzzyfwh3msxryb00m5gs2jbii2bvhm"))))
    (build-system melpa-build-system)
    (arguments '(#:files (:defaults ("scripts" "scripts/formatters"))))
    (home-page "https://github.com/radian-software/apheleia")
@@ -17964,14 +17964,14 @@
 (define-public emacs-cui
   (package
    (name "emacs-cui")
-   (version "20261206.731")
+   (version "20261208.209")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/Anoncheg1/emacs-cui.git")
-           (commit "9c2489ed82959fbf738430a2385b13a4617ee38d")))
-     (sha256 (base32 "0nc84rqigzncl7b8n9cd946bdr109yx9hzy92yfff1hgnggai1ks"))))
+           (commit "3b3fcbba828940155c41618f11d146a927bee437")))
+     (sha256 (base32 "0rk1akd71aicvgqas53s15cwlbxyj290630ap3xbrfhb4xv7w8n9"))))
    (build-system melpa-build-system)
    (home-page "https://codeberg.org/Anoncheg/emacs-cui")
    (synopsis "Chat blocks in org-mode for LLM and agents")
@@ -33954,14 +33954,14 @@
 (define-public emacs-firstly-search
   (package
    (name "emacs-firstly-search")
-   (version "20261202.1947")
+   (version "20261208.929")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/Anoncheg1/firstly-search.git")
-           (commit "2f846f2233a8a953fb70111e998872435fd61f6b")))
-     (sha256 (base32 "1rdibkabyphc182y7rin33k69964f60r3qhqfr34ys689lkawbv4"))))
+           (commit "f2bd6c4b9868b47dffa8d9a18ebb34cbcb5ab6bc")))
+     (sha256 (base32 "0fs3jkzaxxwp88i1b8m376k9n6y27wclvpv09fzmbgl5z39swlqs"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
    (home-page "https://codeberg.org/Anoncheg/firstly-search")
@@ -38373,14 +38373,14 @@
 (define-public emacs-fontsloth
   (package
    (name "emacs-fontsloth")
-   (version "20261114.1352")
+   (version "20261208.751")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/jollm/fontsloth.git")
-           (commit "3f04b58f1696df5472b4d036b4dd1c4a52bb119f")))
-     (sha256 (base32 "114z6xnpbry9qs8l6kf91zy5v1cz9mmzpd9ncf38hgbmhglgrnxn"))))
+           (commit "7b67775f08459a00e8ce991d73d84dfb43092379")))
+     (sha256 (base32 "0ngi3ihykzyhfzc2bvavzk7qqp09xy9rv3mfhsqk5k9dys9arwky"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-async emacs-f emacs-logito emacs-pcache))
    (home-page "https://github.com/jollm/fontsloth")
@@ -39015,14 +39015,14 @@
 (define-public emacs-frimacs
   (package
    (name "emacs-frimacs")
-   (version "20261110.1010")
+   (version "20261208.917")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/pdo/frimacs.git")
-           (commit "f2b0db7b1276b6c563c4908a3e0393b6152e6b95")))
-     (sha256 (base32 "0p3iqx6f29h5ipsqwgl4z15hrfd4prgavqkgdsjwpyvf7g1nkh9x"))))
+           (commit "04e02231401d14808b487cb7f2e35b7a488fdea5")))
+     (sha256 (base32 "1g7jsbp8lxaz02vhvn7c7jn2by064s6yhmxvzsk13mcji2vm4n3d"))))
    (build-system melpa-build-system)
    (arguments
     '(#:files
@@ -44407,14 +44407,14 @@
 (define-public emacs-guava-themes
   (package
    (name "emacs-guava-themes")
-   (version "20261206.2348")
+   (version "20261207.2148")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/bormoge/guava-themes.git")
-           (commit "60f7ddf281740af7b00de49c7acd1a69f462130a")))
-     (sha256 (base32 "0azqla5kql3l1d26llyzdph79ia7h55mcbsj0ybnc1r13775r68s"))))
+           (commit "27a50d4c71c5f432ccba5029bfb2f5dee27ab1d9")))
+     (sha256 (base32 "069ycjysbsjcck53c59s89zqrfkvd83v1w8kgacvscpdfrclypza"))))
    (build-system melpa-build-system)
    (arguments '(#:files (:defaults "themes/guava-themes*.el")))
    (home-page "https://github.com/bormoge/guava-themes")
@@ -49579,14 +49579,14 @@
 (define-public emacs-hnreader
   (package
    (name "emacs-hnreader")
-   (version "20261109.27")
+   (version "20261208.342")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/thanhvg/emacs-hnreader.git")
-           (commit "79c29e6b5a46c9cfb899f80ebc272f7e552adbc5")))
-     (sha256 (base32 "12wbpj5ipynx9rwwvscl9s812yymihsila95s6z1h7bhd609ijw7"))))
+           (commit "dcd6ea28a83b50ddce6037664d3cf2b1f7a6fe2c")))
+     (sha256 (base32 "0bi3gzi89m1c9sgxlz9wx7xn5z7mjqc4qv8vn0ajigsmndmnkr0k"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-promise emacs-request))
    (home-page "https://github.com/thanhvg/emacs-hnreader/")
@@ -77043,7 +77043,7 @@
 (define-public emacs-org-special-block-extras
   (package
    (name "emacs-org-special-block-extras")
-   (version "20261207.1512")
+   (version "20261207.1833")
    (source
     (origin
      (method git-fetch)
@@ -91242,14 +91242,14 @@
 (define-public emacs-rtags
   (package
    (name "emacs-rtags")
-   (version "20260727.1603")
+   (version "20261207.2333")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/Andersbakken/rtags.git")
-           (commit "4abf149e27645dd2bd0e4f7557e114fa86822055")))
-     (sha256 (base32 "1rklfjgn9jbsfm4d46j6l00bvjn6kb11prrawqq56hvsqxaqf179"))))
+           (commit "dcb39935a7a5d83caa5940d9584f8a16d0fe434f")))
+     (sha256 (base32 "0d9gl2pzfrplhdvn4akmn5m5jzqq9b4jy1xggw193ls3m5jq7lqb"))))
    (build-system melpa-build-system)
    (arguments '(#:files ("src/rtags.el")))
    (home-page "https://github.com/Andersbakken/rtags")
@@ -101697,14 +101697,14 @@
 (define-public emacs-terminal-colors
   (package
    (name "emacs-terminal-colors")
-   (version "20261206.1613")
+   (version "20261208.154")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/jamescherti/terminal-colors.el.git")
-           (commit "2dc0a2583dfd2318fe234237c428bbb1195550b5")))
-     (sha256 (base32 "1k9yv6b3md8ldqkgqcdcafym8ikp5z4zjd581c36fpkkrkrz69m4"))))
+           (commit "ab36e2c77820e8d9ba28ea4c8c9c82260789b2b8")))
+     (sha256 (base32 "19033cycs01l2w8ivcqqi8s0skvniwg5swjwqxprkpv2d38cp4cr"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/jamescherti/terminal-colors.el")
    (synopsis "Unified color schemes for vterm, Eat, and term")
