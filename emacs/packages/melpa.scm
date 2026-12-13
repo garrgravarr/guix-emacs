@@ -1694,14 +1694,14 @@
 (define-public emacs-agent-shell
   (package
    (name "emacs-agent-shell")
-   (version "20261211.1818")
+   (version "20261213.605")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/xenodium/agent-shell.git")
-           (commit "59d2cd72e0c176eb8cfed147e61fd23a9faaf678")))
-     (sha256 (base32 "1xggpw0p4nrvb2jjhp1j3ymc7ijc6ip59ipd6qfzpfyfdmfy15r0"))))
+           (commit "0a2c6a95b89637dc545cd5aa98fd4b15835bf0a8")))
+     (sha256 (base32 "1zvy8ad0kxv3vj66p21dw99w6dq54vv3jmq0mm0zbbxrh90kcm0m"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-shell-maker emacs-acp))
    (home-page "https://github.com/xenodium/agent-shell")
@@ -1909,14 +1909,14 @@
 (define-public emacs-ai-code
   (package
    (name "emacs-ai-code")
-   (version "20261212.1758")
+   (version "20261213.506")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/tninja/ai-code-interface.el.git")
-           (commit "d8b0303892b12879085a724b9e5a0f56f61d1ea3")))
-     (sha256 (base32 "19hn0hrih0w87gqhgqrsldqzlg469jvv253akfzac5a1gxgsaa3i"))))
+           (commit "70c1bc0809c9eee5e2e410e915fc91bc0d046c36")))
+     (sha256 (base32 "1ifzinvg7v7qwi1gvx7wgam4whxk0xdzaj45rcbbj2h9y07k46dr"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-magit))
    (arguments '(#:files (:defaults "snippets" ("prompt" "prompt/*.md"))))
@@ -5314,14 +5314,14 @@
 (define-public emacs-autothemer
   (package
    (name "emacs-autothemer")
-   (version "20260911.529")
+   (version "20261213.228")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
-           (url "https://github.com/jasonm23/autothemer.git")
-           (commit "d5917521c1a0431d59431bbf1e8296affd7ddddb")))
-     (sha256 (base32 "0fl3y6g1im2qr7x9a6ic6bdi4schvj87gs5qgwfggaj28lvs2c77"))))
+           (url "https://github.com/ocodo/autothemer.git")
+           (commit "8c349c23d2ccb91ef2cfec0306e4f3d1d21f9652")))
+     (sha256 (base32 "1jv0xjynwhvpq9ialrwnr78kswcl49g4b0dydd3jg195zs9q6ny9"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-dash))
    (home-page "https://github.com/jasonm23/autothemer")
@@ -5995,14 +5995,14 @@
 (define-public emacs-base16-theme
   (package
    (name "emacs-base16-theme")
-   (version "20261207.639")
+   (version "20261213.538")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/tinted-theming/base16-emacs.git")
-           (commit "b3784c8d1138c7d180b2cb819621b9ab7c259896")))
-     (sha256 (base32 "1iw9pnw0m82l3cpln896afhap00j0ac4f7wmj1b3phv3ii3a2kkr"))))
+           (commit "cd03d303a1a62897899c0e01efefb1f2e1436ea8")))
+     (sha256 (base32 "1a8sl3c9p57npm5mpp5gfh4dw1k6mj8l4aqdvi7khy3ip00y8xwj"))))
    (build-system melpa-build-system)
    (arguments '(#:files (:defaults "build/*.el")))
    (home-page "https://github.com/tinted-theming/base16-emacs")
@@ -17964,14 +17964,14 @@
 (define-public emacs-cui
   (package
    (name "emacs-cui")
-   (version "20261212.706")
+   (version "20261213.919")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/Anoncheg1/emacs-cui.git")
-           (commit "a62ff9ac79a7ff8575ad932a42fa427186f0b5ac")))
-     (sha256 (base32 "1bb99mykmxlqy92yr8gbbzscplcn2r1mdnhqjs9ziriiazpqljq8"))))
+           (commit "c6f5aa25531f129a8f397040d1367057fd24551f")))
+     (sha256 (base32 "0qgkdk0whalwmbjbybslvqddv7qfh42vm3lv2bjr25xcnwnd517h"))))
    (build-system melpa-build-system)
    (home-page "https://codeberg.org/Anoncheg/emacs-cui")
    (synopsis "Chat blocks in org-mode for LLM and agents")
@@ -24329,7 +24329,7 @@
 (define-public emacs-ecb
   (package
    (name "emacs-ecb")
-   (version "20261212.1440")
+   (version "20261212.2154")
    (source
     (origin
      (method git-fetch)
@@ -26844,7 +26844,7 @@
 (define-public emacs-ellama
   (package
    (name "emacs-ellama")
-   (version "20261210.1208")
+   (version "20261212.2232")
    (source
     (origin
      (method git-fetch)
@@ -34355,14 +34355,14 @@
 (define-public emacs-flex-compile
   (package
    (name "emacs-flex-compile")
-   (version "20261030.2142")
+   (version "20261213.29")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/plandes/flex-compile.git")
-           (commit "47f0bbcd24fe63a9c5c8c5c12e188ad3df8d1a41")))
-     (sha256 (base32 "09yl0nhqnpws8sig07xdzlms0549mqh8z25xkzb5d0jhzvjk4958"))))
+           (commit "3f91781bf2aed09ba7ba6a0f1cda2cef596b941a")))
+     (sha256 (base32 "0f5lzk4wyzl191bddb3dd97gh60xbn2j0l33npair372hb2mfd4h"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-dash emacs-buffer-manage))
    (home-page "https://github.com/plandes/flex-compile")
@@ -101317,14 +101317,14 @@
 (define-public emacs-tempel-collection
   (package
    (name "emacs-tempel-collection")
-   (version "20261029.1332")
+   (version "20261212.2252")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/Crandel/tempel-collection.git")
-           (commit "0ad9cf439449ed1ce5d7c8888d5254b7a45409f0")))
-     (sha256 (base32 "0vd0vx4495nxgqj4ya7c4hlmdd59qbgf90416n6ifp07n2rpcawf"))))
+           (commit "5b9dd2385c9750746021ee897a482d9be5ce4a28")))
+     (sha256 (base32 "0kp2bn3rcklndliyabvqizbz5jw335nrvaxjrzcjnar2yvmjqbgv"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-tempel))
    (arguments '(#:files (:defaults "templates")))
