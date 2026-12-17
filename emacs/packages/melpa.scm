@@ -10975,7 +10975,7 @@
 (define-public emacs-chirp
   (package
    (name "emacs-chirp")
-   (version "20261217.726")
+   (version "20261217.1125")
    (source
     (origin
      (method git-fetch)
@@ -17981,14 +17981,14 @@
 (define-public emacs-cui
   (package
    (name "emacs-cui")
-   (version "20261217.1015")
+   (version "20261217.1522")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/Anoncheg1/emacs-cui.git")
-           (commit "d98e83984d2b6778c6b806c18833658d1d6e4db2")))
-     (sha256 (base32 "0iz2cn04rb14cmfy08mcaaagbl6c369aprfdixnyz4s0ldd7ipi0"))))
+           (commit "2a5cc2c3a02565e6a886da2e9253008d13f946a1")))
+     (sha256 (base32 "0an4s1jjfll4yz1d9vkzv7sn9ap2cil35fsgd6419ilmjasi36xq"))))
    (build-system melpa-build-system)
    (home-page "https://codeberg.org/Anoncheg/emacs-cui")
    (synopsis "Chat blocks in org-mode for LLM and agents")
@@ -32838,15 +32838,14 @@
 (define-public emacs-f90-ts-mode
   (package
    (name "emacs-f90-ts-mode")
-   (version "20261128.1948")
+   (version "20261217.1907")
    (source
     (origin
-     (method url-fetch)
-     (uri (string-append
-           "https://melpa.org/packages/f90-ts-mode-"
-           version
-           ".tar"))
-     (sha256 (base32 "0hgixph4l7vkck6hx0ia8nypykyxcbzvw545w2cx70738h1wkvn0"))))
+     (method git-fetch)
+     (uri (git-reference
+           (url "https://github.com/mscfd/emacs-f90-ts-mode.git")
+           (commit "c384294afea5bf0c4214ada6f18a6e5afb5faa77")))
+     (sha256 (base32 "1ybqsw28gb2x1adln1wss4zpgqk9m2vmwssmvp1h4axhh825mdh8"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/mscfd/emacs-f90-ts-mode")
    (synopsis "Tree-sitter based Fortran 90 mode")
@@ -33965,14 +33964,14 @@
 (define-public emacs-firstly-search
   (package
    (name "emacs-firstly-search")
-   (version "20261216.1156")
+   (version "20261217.1358")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/Anoncheg1/firstly-search.git")
-           (commit "f7539fd6fe5b49fc6325c8ceaebf5cad381879f6")))
-     (sha256 (base32 "08vwlhdqgpkwx3nc41z444d4aa0cc4jvr8s564xa2hgdzcbq20v3"))))
+           (commit "ed18c3a9c326faebace94b98aeb5595c8ce2d9bc")))
+     (sha256 (base32 "1ril7h9bq4ngyvc9nmdld6ffw902irh2qjlgc75sr1hmv3dyvamg"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
    (home-page "https://codeberg.org/Anoncheg/firstly-search")
@@ -40466,14 +40465,14 @@
 (define-public emacs-ghostel
   (package
    (name "emacs-ghostel")
-   (version "20261216.1620")
+   (version "20261217.1636")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/dakra/ghostel.git")
-           (commit "014fc56bbc1317eede637988ef90eab6d90874a0")))
-     (sha256 (base32 "01mwygyy39k6h1jj6apd2x5yxd4d83ckxknswvjgbzdawav78brv"))))
+           (commit "bb3c15d122ff6349d4e5960afbfbe0f34c9adb51")))
+     (sha256 (base32 "0bah6m00rip52psfysl6chqmq71fi96ld4r5qb1z4ip0anbhibgm"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
    (arguments
@@ -46030,17 +46029,19 @@
 (define-public emacs-helm-core
   (package
    (name "emacs-helm-core")
-   (version "20261129.727")
+   (version "20261217.1921")
    (source
     (origin
-     (method url-fetch)
-     (uri (string-append
-           "https://melpa.org/packages/helm-core-"
-           version
-           ".tar"))
-     (sha256 (base32 "12ha9jw74a1szf4fcr5i7r687lf7p4cg0xnakmvii5bqnl55jzwi"))))
+     (method git-fetch)
+     (uri (git-reference
+           (url "https://github.com/emacs-helm/helm.git")
+           (commit "1716254ff47320f3106e80546b89a703ff4b5173")))
+     (sha256 (base32 "02vjqrf1qr1ji6bpad4ams77hdlifvzgxji0d343skdrrjm2kn4j"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-async))
+   (arguments
+    '(#:files
+      ("helm-core.el" "helm-lib.el" "helm-source.el" "helm-multi-match.el")))
    (home-page "https://emacs-helm.github.io/helm/")
    (synopsis "Development files for Helm")
    (description "Documentation at https://melpa.org/#/helm-core")
@@ -46392,14 +46393,14 @@
 (define-public emacs-helm-firefox
   (package
    (name "emacs-helm-firefox")
-   (version "20260826.519")
+   (version "20261217.1655")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/emacs-helm/helm-firefox.git")
-           (commit "e91c290574df3ad514fc2bb3ffb3851fcadd0157")))
-     (sha256 (base32 "108gq2rx0y5l1yrnygy6riqrfj6iyzycar6hg5i8ixscvncj4q04"))))
+           (commit "2293503e652189f99da75c81d6e8eaeb71e25cda")))
+     (sha256 (base32 "15f4rvgjakprjza2bcvvvh76d0z8jw2z07ajm2v366iml3j2m1w1"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-helm))
    (home-page "https://github.com/emacs-helm/helm-firefox")
@@ -67338,14 +67339,14 @@
 (define-public emacs-mu4e-autotask
   (package
    (name "emacs-mu4e-autotask")
-   (version "20261217.1115")
+   (version "20261217.1354")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/laurynas-biveinis/mu4e-autotask.git")
-           (commit "d9b4c67a2f14d05a100460b99b10325d7e6ca1d1")))
-     (sha256 (base32 "13wa2brjrymb81qwav4gg9kcz8dhrx73xrs67ndhf9lfzjqb4mlh"))))
+           (commit "b14da8e5de08f9d25a339699bddfceca36177ec9")))
+     (sha256 (base32 "0q7813d27pylzb2hnnby7ysiz0carvn351b10lncmh52r18fgigh"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/laurynas-biveinis/mu4e-autotask")
    (synopsis "Email automation for mu4e")
@@ -70608,14 +70609,14 @@
 (define-public emacs-nucleo-completion
   (package
    (name "emacs-nucleo-completion")
-   (version "20261216.2325")
+   (version "20261217.1533")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/kn66/nucleo-completion.el.git")
-           (commit "a853928d52213e94c3cc7ce2c4e6c470c3870a75")))
-     (sha256 (base32 "1sv37gkcywdbk6mlbhwr14gncygp66580vph3zc169i5kxvlf26g"))))
+           (commit "0e392aacce88f74b6e4eb217e72c8cfc923564c2")))
+     (sha256 (base32 "1yb091ny41sy2r01c5nkjw123nsajvzclanqnlyg56zm4cnqyv36"))))
    (build-system melpa-build-system)
    (arguments
     '(#:files ("nucleo-completion.el" "src" "Cargo.toml" "Cargo.lock")))
@@ -72418,14 +72419,14 @@
 (define-public emacs-oboe
   (package
    (name "emacs-oboe")
-   (version "20260816.1143")
+   (version "20261217.1203")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/gynamics/oboe.el.git")
-           (commit "b81cc19f474ed33a10958853f503428d271d1c2c")))
-     (sha256 (base32 "0mnjrm367a7c07zrwyqx080fr0dn1dzvy3936j1ks0dvkzzh03y3"))))
+           (commit "5af1b2dd553de5a57e24ea27a6b2da8fbdc5d795")))
+     (sha256 (base32 "1j86lzqhy5lh5311bf7p33qzzbcncsyp2sz9k7ygba2m695zk4lw"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/gynamics/oboe.el")
    (synopsis "A simple temporary buffer management framework")
@@ -78764,14 +78765,14 @@
 (define-public emacs-outline-indent
   (package
    (name "emacs-outline-indent")
-   (version "20261216.242")
+   (version "20261217.500")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/jamescherti/outline-indent.el.git")
-           (commit "fe5d5b275f388b12e2370bdc650e57ab3fec0cb8")))
-     (sha256 (base32 "04dr89i0kyzk8m7s81ik87i9lsavbv0i4fj5v4c3y49q7n6zpgn2"))))
+           (commit "8ac5bf693892b2b2b0af16ef03a45a08c3fdc687")))
+     (sha256 (base32 "09pw5yl7lqin22rg7gz0ibs73p6k7jzccnls7qming8gxsywzmns"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-kirigami))
    (home-page "https://github.com/jamescherti/outline-indent.el")
@@ -106416,7 +106417,7 @@
 (define-public emacs-uptimes
   (package
    (name "emacs-uptimes")
-   (version "20261217.824")
+   (version "20261217.1337")
    (source
     (origin
      (method git-fetch)
