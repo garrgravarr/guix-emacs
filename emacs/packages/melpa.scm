@@ -1694,14 +1694,14 @@
 (define-public emacs-agent-shell
   (package
    (name "emacs-agent-shell")
-   (version "20261216.1603")
+   (version "20261217.654")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/xenodium/agent-shell.git")
-           (commit "90a4ad778c4b828d6bec0971afc9b8521695c91a")))
-     (sha256 (base32 "08is1ii8znxc3lxrncvnigxjr71igfqv10ss5w5wlky06vfxc6wj"))))
+           (commit "439f06176ce7429fd29405fa7766b8fddaeecce7")))
+     (sha256 (base32 "17clpyb83mh9ddlfbci5rz5s3ma0gxfa9vkha0qq3j8zrnl4ay8l"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-shell-maker emacs-acp))
    (home-page "https://github.com/xenodium/agent-shell")
@@ -10975,14 +10975,14 @@
 (define-public emacs-chirp
   (package
    (name "emacs-chirp")
-   (version "20261217.144")
+   (version "20261217.726")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/LuciusChen/chirp.git")
-           (commit "bea6838e8bf4bfe0340f2ecc0de21c8132032d39")))
-     (sha256 (base32 "1i96559sm0jm0j9jfikwd96zvvx15rjbl6z78499c6572n0nsd85"))))
+           (commit "be327a637b44085216dea1c1fc6aff2dd9f46de2")))
+     (sha256 (base32 "0isnlxf4643m1f83jgxr448ypvqsb930zn4c3mv18y29r2lg5m1a"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/LuciusChen/chirp")
    (synopsis "Browse X timelines")
@@ -11233,14 +11233,14 @@
 (define-public emacs-cider
   (package
    (name "emacs-cider")
-   (version "20261216.912")
+   (version "20261217.1018")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/clojure-emacs/cider.git")
-           (commit "081a04656bf2a36a4a9147ef7e995fdebdc540a5")))
-     (sha256 (base32 "1zmb929f0kpc41rzaaxxgsf0n1jhpnh0yy1xf5rrx2qzil895bay"))))
+           (commit "02fef3ba4265639088ae66face61e68087f30ba7")))
+     (sha256 (base32 "00qijs55k028mk124k2j3qx6gnc1kix880ay3bcq1vln0x3d3n7a"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-clojure-mode
@@ -17981,14 +17981,14 @@
 (define-public emacs-cui
   (package
    (name "emacs-cui")
-   (version "20261215.721")
+   (version "20261217.1015")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/Anoncheg1/emacs-cui.git")
-           (commit "35a183029f160005b7c8480de0ae77e04ebb5cfd")))
-     (sha256 (base32 "197albxcm0ymsvkacfswljdgl9z9s41yrqz0s7hl0791wp13j46m"))))
+           (commit "d98e83984d2b6778c6b806c18833658d1d6e4db2")))
+     (sha256 (base32 "0iz2cn04rb14cmfy08mcaaagbl6c369aprfdixnyz4s0ldd7ipi0"))))
    (build-system melpa-build-system)
    (home-page "https://codeberg.org/Anoncheg/emacs-cui")
    (synopsis "Chat blocks in org-mode for LLM and agents")
@@ -21385,7 +21385,7 @@
 (define-public emacs-dired-posframe
   (package
    (name "emacs-dired-posframe")
-   (version "20261216.1629")
+   (version "20261217.244")
    (source
     (origin
      (method git-fetch)
@@ -22716,14 +22716,14 @@
 (define-public emacs-doom-modeline
   (package
    (name "emacs-doom-modeline")
-   (version "20261214.918")
+   (version "20261217.740")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/seagle0128/doom-modeline.git")
-           (commit "e5c38f9f4f24ea765d1a738f07c5da277739dd0d")))
-     (sha256 (base32 "1jyng752cdb882kxwh2w1wb5g46na3gxwkrvbwn6fi3fqjrzc6sb"))))
+           (commit "f725a941db9b3cc180c30eb53a6820e6029259d6")))
+     (sha256 (base32 "1m590ir2vm39wllzzk03l2ivwnjy57gggyn3wp54dqwx54ih0ikr"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-compat emacs-nerd-icons emacs-shrink-path emacs-timeout))
@@ -39654,14 +39654,14 @@
 (define-public emacs-gams-mode
   (package
    (name "emacs-gams-mode")
-   (version "20260121.924")
+   (version "20261217.626")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/ShiroTakeda/gams-mode.git")
-           (commit "eeb4cfcf98d113388a5d66b2fa65cb32563ef9af")))
-     (sha256 (base32 "16cn4c2ma7ixb2r4bd04qyxf1g9wqzvma93b95x5zryn8n0k3lmx"))))
+           (commit "96aacf0214ece482ec255049f9dd3cc61d633c74")))
+     (sha256 (base32 "1hbw7pqwmrgvwdhhb980pciljx56qpiyh2p8lcgkqgg0s4yd9lly"))))
    (build-system melpa-build-system)
    (arguments
     '(#:files
@@ -52671,16 +52671,16 @@
 (define-public emacs-insta-pocket
   (package
    (name "emacs-insta-pocket")
-   (version "20250921.2201")
+   (version "20261213.6")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/thanhvg/emacs-insta-pocket.git")
-           (commit "33a735c3c5060b5e322aa4eb4e24665c01c3ba4b")))
-     (sha256 (base32 "05pwzlxmhz19wmkp07prhx21bi7f9mk9gq8ifhqm1fhfjnzml1sk"))))
+           (commit "5060675cf90692b9eb2dae7e7b9f6f4aaa2404e1")))
+     (sha256 (base32 "0j2a5axwjkxf33lm8gs98614dk3jh56x3y1s7nibxkxvsc8ysamf"))))
    (build-system melpa-build-system)
-   (propagated-inputs (list emacs-oauth emacs-tablist))
+   (propagated-inputs (list emacs-tablist))
    (home-page "https://github.com/thanhvg/emacs-insta-pocket")
    (synopsis "Instapaper client")
    (description "Documentation at https://melpa.org/#/insta-pocket")
@@ -54932,14 +54932,14 @@
 (define-public emacs-jmt-mode
   (package
    (name "emacs-jmt-mode")
-   (version "20240617.1034")
+   (version "20261217.242")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/Michael-Allan/Java_Mode_Tamed.git")
-           (commit "bce84b0ac7a4425fcc1b1da9fd0122a1928e537a")))
-     (sha256 (base32 "0hn30v7rbwayf50hspmcx78lxirs58qjv5p7m674lvvnisx1prns"))))
+           (commit "ec48a42942d441b7846b4833e58e108a42b2556d")))
+     (sha256 (base32 "1xnf1312x5lfjd6nbz8bsvxr6x5005hssyyz4q6cx1mc0d6i2z4y"))))
    (build-system melpa-build-system)
    (home-page "http://reluk.ca/project/Java/Emacs/")
    (synopsis "JMT Mode")
@@ -58636,7 +58636,7 @@
 (define-public emacs-leaf
   (package
    (name "emacs-leaf")
-   (version "20261217.251")
+   (version "20261217.444")
    (source
     (origin
      (method git-fetch)
@@ -58689,7 +58689,7 @@
 (define-public emacs-leaf-keywords
   (package
    (name "emacs-leaf-keywords")
-   (version "20261217.249")
+   (version "20261217.353")
    (source
     (origin
      (method git-fetch)
@@ -64177,14 +64177,14 @@
 (define-public emacs-mcp-server-lib
   (package
    (name "emacs-mcp-server-lib")
-   (version "20261216.712")
+   (version "20261217.1022")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/laurynas-biveinis/mcp-server-lib.el.git")
-           (commit "12e9a429b1068bf7b53bfe43248b08d3f4105ace")))
-     (sha256 (base32 "1b548bbgz5xwkdp0nyisqwx60kg1gbni47kklhds6kx4dkwskdn9"))))
+           (commit "6dc5bb53a94a1fd3423464b6d820f5f9001f62a1")))
+     (sha256 (base32 "1lh9m1c0yxasd6ydkck5kcba5ksjmp7q8h57fawp7wkzzjix557c"))))
    (build-system melpa-build-system)
    (arguments '(#:files (:defaults "emacs-mcp-stdio.sh")))
    (home-page "https://github.com/laurynas-biveinis/mcp-server-lib.el")
@@ -67338,14 +67338,14 @@
 (define-public emacs-mu4e-autotask
   (package
    (name "emacs-mu4e-autotask")
-   (version "20261216.636")
+   (version "20261217.1115")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/laurynas-biveinis/mu4e-autotask.git")
-           (commit "a28256984cff1d783f1dcf14d103c0e67520e2e6")))
-     (sha256 (base32 "0lwjcn1b9dp9l1x7izsq5a8c88bqsn4wxi2f8a49pzl0rinfnm6g"))))
+           (commit "d9b4c67a2f14d05a100460b99b10325d7e6ca1d1")))
+     (sha256 (base32 "13wa2brjrymb81qwav4gg9kcz8dhrx73xrs67ndhf9lfzjqb4mlh"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/laurynas-biveinis/mu4e-autotask")
    (synopsis "Email automation for mu4e")
@@ -72702,14 +72702,14 @@
 (define-public emacs-oer-reveal
   (package
    (name "emacs-oer-reveal")
-   (version "20261214.1557")
+   (version "20261217.1058")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://gitlab.com/oer/oer-reveal.git")
-           (commit "17e350a38c705fc8397dcf53a11bffb27c77e8ad")))
-     (sha256 (base32 "08q1sm3rnph2sr98b7h3qp76dabf5cra1p45nxgfc5k0l0p8phrm"))))
+           (commit "6e981fc31662c63c261e3762f385bc3e59ba87d5")))
+     (sha256 (base32 "0wyrf5pjlwgl7pmg9cc255fxm1pdv5jxgal0478nm443bbr402y3"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-org-re-reveal))
    (arguments
@@ -72740,7 +72740,7 @@
 (define-public emacs-oj
   (package
    (name "emacs-oj")
-   (version "20261217.248")
+   (version "20261217.316")
    (source
     (origin
      (method git-fetch)
@@ -87307,14 +87307,14 @@
 (define-public emacs-python-mode
   (package
    (name "emacs-python-mode")
-   (version "20261214.1752")
+   (version "20261217.942")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://gitlab.com/python-mode-devs/python-mode.git")
-           (commit "bbe9a8395be1e0133df07b3da3c283677ca683c1")))
-     (sha256 (base32 "1zq5yzj8jd3vz5yn52p08qzmg4qpb9wsp0k7af8rqz51g5kd6ayl"))))
+           (commit "3d30e59da66846b39c372212970be96bddd75e9a")))
+     (sha256 (base32 "0ncncn3md2spmk7196528l31l129mdgd5f03frbhb42rgzw84x1i"))))
    (build-system melpa-build-system)
    (arguments
     '(#:files ("python-mode.el" ("completion" "completion/pycomplete.*"))))
@@ -106416,14 +106416,14 @@
 (define-public emacs-uptimes
   (package
    (name "emacs-uptimes")
-   (version "20261216.1007")
+   (version "20261217.824")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/davep/uptimes.el.git")
-           (commit "f8c669b821df86acc610960392757fa207879358")))
-     (sha256 (base32 "1qiz8jkcqph658spr743xwkhdxaw86widnjqx8y45qndn0vfgiwp"))))
+           (commit "cca5070b87ab2903ddd26086c82d932d3746aaaf")))
+     (sha256 (base32 "10g2xhabn8g4v7w8c7vkfjsza84hxplz9hkpr4gki4zhhlhi4lch"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/davep/uptimes.el")
    (synopsis "Track and display session uptimes")
@@ -108458,14 +108458,14 @@
 (define-public emacs-vulpea
   (package
    (name "emacs-vulpea")
-   (version "20261203.1407")
+   (version "20261217.844")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/d12frosted/vulpea.git")
-           (commit "13abb761dfcf064202bc040119e752cc26a38ed8")))
-     (sha256 (base32 "1pyz2pf51zvilpykb63vj02w3cywrgd2v25a8pkc6yqi0a10iflx"))))
+           (commit "33cf5400ff30fc60b6f02fbaf3467b2e2bc08350")))
+     (sha256 (base32 "1yzhsg4pvsd0m5icn9wh8h79wva0b9ri8f835rigb203a0a49had"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-emacsql emacs-s emacs-dash))
    (home-page "https://github.com/d12frosted/vulpea")
