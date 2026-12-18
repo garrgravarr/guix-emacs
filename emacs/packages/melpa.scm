@@ -6192,14 +6192,14 @@
 (define-public emacs-bazel
   (package
    (name "emacs-bazel")
-   (version "20261209.230")
+   (version "20261217.1949")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/bazelbuild/emacs-bazel-mode.git")
-           (commit "76b72b7233df48a567c5e51c496bc69830e467b5")))
-     (sha256 (base32 "0jj1p6p6v8l8mzbw369yj9m0vaqiqp8c16r531m4kh7a8m98mp8r"))))
+           (commit "c5c2b761206a07cae0791857e7645ad2870eaf67")))
+     (sha256 (base32 "16zdc5r6kwhl6p5j3w3fsdnlmyppqqq5x4vfdai94m557qy0sdg9"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/bazel-contrib/bazel.el")
    (synopsis "Bazel support for Emacs")
@@ -11602,14 +11602,14 @@
 (define-public emacs-citeproc
   (package
    (name "emacs-citeproc")
-   (version "20261110.914")
+   (version "20261217.2151")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/andras-simonyi/citeproc-el.git")
-           (commit "fdcc71160492dbdd2395325bc37f9aa943b82e43")))
-     (sha256 (base32 "14ak77wip6bp051s95sm1q38bda82ri3bmyvcyqp9h9w72cxwlv1"))))
+           (commit "f888fe556ff43eeee325bd85afcc937d590d2500")))
+     (sha256 (base32 "140sqxaqy2qrqb4jl3vyb0fkb91bvb7rcg36hsd8mmgykgmf0nsj"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-dash
@@ -38383,14 +38383,14 @@
 (define-public emacs-fontsloth
   (package
    (name "emacs-fontsloth")
-   (version "20261214.535")
+   (version "20261217.2139")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/jollm/fontsloth.git")
-           (commit "6b63dc62d39933d0b5271ef5c775044adadb3edc")))
-     (sha256 (base32 "0chg001vmks0mi3b7f5qjq1v79j8ppfhj44aqkkiafgzs2mrymqi"))))
+           (commit "1eb1852489a5bf9d70e6e53baf1c218ff9862a73")))
+     (sha256 (base32 "04ggjkchlsvyfkj5zaj35y4ls676s5pgi3b9kxzbnvavcpn6qqff"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-async emacs-f emacs-logito emacs-pcache))
    (home-page "https://github.com/jollm/fontsloth")
@@ -57015,14 +57015,14 @@
 (define-public emacs-khoj
   (package
    (name "emacs-khoj")
-   (version "20260326.333")
+   (version "20261218.30")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/khoj-ai/khoj.git")
-           (commit "ae229ca894c0b80ad84664afcfdde523b5e87057")))
-     (sha256 (base32 "0k2xzgwzy9kwjvf1jbj1j5vnnfwnp12rzy3z9n01p3l4rjma3f3m"))))
+           (commit "f687d204ffdd3df37a1f5e20452e92bc2ab12dd8")))
+     (sha256 (base32 "06sm95fdq646jbd8x9kz7p39vzhgbawx0a4lvjypf4syh1n3iq7k"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-dash))
    (arguments '(#:files ("src/interface/emacs/*.el")))
@@ -67339,7 +67339,7 @@
 (define-public emacs-mu4e-autotask
   (package
    (name "emacs-mu4e-autotask")
-   (version "20261217.1354")
+   (version "20261217.1936")
    (source
     (origin
      (method git-fetch)
@@ -72419,7 +72419,7 @@
 (define-public emacs-oboe
   (package
    (name "emacs-oboe")
-   (version "20261217.1203")
+   (version "20261217.1747")
    (source
     (origin
      (method git-fetch)
@@ -78955,14 +78955,14 @@
 (define-public emacs-overleaf
   (package
    (name "emacs-overleaf")
-   (version "20261217.234")
+   (version "20261217.2130")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/vale981/overleaf.el.git")
-           (commit "8360ce0495c80cd069157406551a3d8134af80c8")))
-     (sha256 (base32 "1z1icr9f3xym1dr87ncs9gvdi5r8m5w05fqm07vrl46l9jqa4dh6"))))
+           (commit "47f9304e1481cc2e1c57d1702899299ce0f60f42")))
+     (sha256 (base32 "08xbrmhj6dkyaz0w49232cjximndlbgzd4y6dwx9cd6qihwq3zlp"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-plz emacs-websocket emacs-webdriver emacs-posframe))
@@ -80059,14 +80059,14 @@
 (define-public emacs-package-build
   (package
    (name "emacs-package-build")
-   (version "20261215.2141")
+   (version "20261217.1633")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/melpa/package-build.git")
-           (commit "ee618eb45d1b308bbb7f7ce99e575b00f8867f64")))
-     (sha256 (base32 "0h4gyn675hg088slxx4vgr9rl8nl244dpy847pbaqsdsy7qmrc7a"))))
+           (commit "b83594479a4e805d80986a277aa38e96fe058a1c")))
+     (sha256 (base32 "0sl2xd10zqdk99axzi7f23qjrran3asy78qcsnai4014srsq5579"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
    (arguments '(#:files (:defaults "package-build.mk")))
@@ -95675,14 +95675,14 @@
 (define-public emacs-slothbar
   (package
    (name "emacs-slothbar")
-   (version "20261213.2350")
+   (version "20261216.808")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/agnes-li/slothbar.git")
-           (commit "cf23d526a7adb2adb5f2014bfafd1c25d04ba922")))
-     (sha256 (base32 "1hsr2g09ybqszn7ihqz4ps6f3sn0xw7nrnwl0fjvyyqf233198n4"))))
+           (commit "cf68d4231bdb890103e5780a35ee6fcf2b7a9ce3")))
+     (sha256 (base32 "0srr2vkqf01j4jxap0pbgax7x33jzg87hld3ini298p6j3n6frb5"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-all-the-icons
@@ -107845,14 +107845,14 @@
 (define-public emacs-virtual-comment
   (package
    (name "emacs-virtual-comment")
-   (version "20261014.1659")
+   (version "20261217.1853")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/thanhvg/emacs-virtual-comment.git")
-           (commit "5d595844cf0d6c5a48c5039e9f02c6aca2c5acc2")))
-     (sha256 (base32 "07a3kxh0blqhvpsc16pwmdp9wscmskc8hhpjdilbhykhsbwpafl8"))))
+           (commit "9bc41ba0b06552d62fb08fc6e99d36017c27c339")))
+     (sha256 (base32 "12ilfl4rzqx714pr1jsbz5h2p6bcvif1an1rpbcwh1smwd2mgiy3"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/thanhvg/emacs-virtual-comment")
    (synopsis "Virtual Comments")
@@ -108495,14 +108495,14 @@
 (define-public emacs-vulpea-ui
   (package
    (name "emacs-vulpea-ui")
-   (version "20261203.1635")
+   (version "20261217.1636")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/d12frosted/vulpea-ui.git")
-           (commit "30bd407fb7b086921ce98fd7f7895ebee7b918c0")))
-     (sha256 (base32 "1kdp3xi9xmgj5k5a7fpn58y3642mjiqzygbshk53s8jgmnwm5jlm"))))
+           (commit "999a1da50303d34f97d3679ae89ec9f468b42909")))
+     (sha256 (base32 "10v5qi6qcapdnyb66js1ahdl8i3l6lvnixsg4s9yfzcwy13dhk54"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-vulpea emacs-vui))
    (home-page "https://github.com/d12frosted/vulpea-ui")
