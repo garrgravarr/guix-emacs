@@ -24321,14 +24321,14 @@
 (define-public emacs-eca
   (package
    (name "emacs-eca")
-   (version "20261218.1227")
+   (version "20261218.1332")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/editor-code-assistant/eca-emacs.git")
-           (commit "154074685a6d22c7b48aa3d83fc62148cb44c9da")))
-     (sha256 (base32 "072f507b2bjj8jhl8806q4igzn688w43qfk1jsnbx38kq53rqc75"))))
+           (commit "b012dac67d0fb09667e488a6a3399041953742e5")))
+     (sha256 (base32 "02mb1mwswxw2sxw3sx8305yf5nb4d2sqh7p1sdcmambx6f03q777"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-dash emacs-s emacs-f emacs-markdown-mode emacs-compat))
@@ -26855,14 +26855,14 @@
 (define-public emacs-ellama
   (package
    (name "emacs-ellama")
-   (version "20261212.2232")
+   (version "20261218.1638")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/s-kostyaev/ellama.git")
-           (commit "3170ab5734ffd3aa12d7c5aa10a34306492450ce")))
-     (sha256 (base32 "1nlfy5r637f4vr0bpffdcbv6ydgrhbl363z5v1hsxqpp9bff4wdq"))))
+           (commit "81bc3dca3e0b46d713d6e60bdc560061003550fa")))
+     (sha256 (base32 "15midd39ydx3xlrpsiy9zcd3p9np4vdwjh3qfzp3ja7k560frch2"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-llm emacs-plz emacs-compat emacs-yaml))
    (home-page "https://github.com/s-kostyaev/ellama")
@@ -27819,14 +27819,14 @@
 (define-public emacs-emcp
   (package
    (name "emacs-emcp")
-   (version "20261201.1700")
+   (version "20261218.1415")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/martenlienen/emcp.git")
-           (commit "834c90a2ab14f2edac5ef15fe159d85d3dd996e4")))
-     (sha256 (base32 "07nffyz0ina130gjldjvsyzikjk2573b8f2i7w8s9i1vcswn315c"))))
+           (commit "9a24d5e4122daaeb38eda91e92f4e279a36d7ac6")))
+     (sha256 (base32 "1i8k7l6mx1xwp6kcyvgimzznil152yyms6pp3ahwxhh11kswa7jh"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-http-server emacs-elisp-refs emacs-magit-section))
@@ -28457,14 +28457,14 @@
 (define-public emacs-envrc
   (package
    (name "emacs-envrc")
-   (version "20261102.1736")
+   (version "20261218.1615")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/purcell/envrc.git")
-           (commit "be2df83609057740a19722c693eaf61a2df8d97a")))
-     (sha256 (base32 "0wdj4w34gss5ln2jdxwp51lssxpvmx811j12k895qq638c95rpcx"))))
+           (commit "f8c6a4302ce1f55073fdb183d503ba6de01d91bc")))
+     (sha256 (base32 "0364hfyyl9wrkf62mvyp70wqfpkkbq9bjxfjbdib33dv1rqh09zx"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-inheritenv))
    (home-page "https://github.com/purcell/envrc")
@@ -30017,14 +30017,14 @@
 (define-public emacs-ess
   (package
    (name "emacs-ess")
-   (version "20260928.1214")
+   (version "20261218.1646")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/emacs-ess/ESS.git")
-           (commit "bb8f50f08798928c71fce20c7ea92fa16dbece0a")))
-     (sha256 (base32 "07zjhn9nwcll37jh07x086sfj6bx2br2ai6wnj531m3k55d9fb6x"))))
+           (commit "464609d09211818da64c25b26ddaeeac5c19e8f2")))
+     (sha256 (base32 "0ngy4qjin3j7gb8fm2zr7h5kbjsnp4qfyqlzs7j6l1q8550ffr9i"))))
    (build-system melpa-build-system)
    (arguments
     '(#:files
@@ -48215,14 +48215,14 @@
 (define-public emacs-helm-taskswitch
   (package
    (name "emacs-helm-taskswitch")
-   (version "20261104.1509")
+   (version "20261218.1638")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/bdc34/helm-taskswitch.git")
-           (commit "2337812ad304a1a02bf7215628fdef4ebb0c27a1")))
-     (sha256 (base32 "1ivvb11ipb29c8d42zh1rrngzmfrqfxsmq143rkf73cfvlm59jzp"))))
+           (commit "7ac02d76ed947404a983a3c35b78dac12da4a7ea")))
+     (sha256 (base32 "1rh53rl36fnhfa3vyyk0bqs79lb0xp69qrkq3xd0gywfyb6zxqa2"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-helm emacs-websocket))
    (home-page "https://github.com/bdc34/helm-taskswitch")
@@ -49593,14 +49593,14 @@
 (define-public emacs-hnreader
   (package
    (name "emacs-hnreader")
-   (version "20261208.342")
+   (version "20261218.1516")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/thanhvg/emacs-hnreader.git")
-           (commit "dcd6ea28a83b50ddce6037664d3cf2b1f7a6fe2c")))
-     (sha256 (base32 "0bi3gzi89m1c9sgxlz9wx7xn5z7mjqc4qv8vn0ajigsmndmnkr0k"))))
+           (commit "9bae70a91019a57276e7e55fb53f7e2c723daf51")))
+     (sha256 (base32 "1pcfys0vbl4k62g2xn9jn31xa7x6jrmr6nl1l2qm7sx1j396l2aw"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-promise emacs-request))
    (home-page "https://github.com/thanhvg/emacs-hnreader/")
@@ -52672,14 +52672,14 @@
 (define-public emacs-insta-pocket
   (package
    (name "emacs-insta-pocket")
-   (version "20261213.6")
+   (version "20261218.1442")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/thanhvg/emacs-insta-pocket.git")
-           (commit "5060675cf90692b9eb2dae7e7b9f6f4aaa2404e1")))
-     (sha256 (base32 "0j2a5axwjkxf33lm8gs98614dk3jh56x3y1s7nibxkxvsc8ysamf"))))
+           (commit "f07eff6a4261bffeea3128ab746a9aa86a5cf83f")))
+     (sha256 (base32 "0aisd3zbkgfh6zm653gsbqzvdlqbgd3v14dcc0fyfnyaiwkqnxl0"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-tablist))
    (home-page "https://github.com/thanhvg/emacs-insta-pocket")
@@ -73468,15 +73468,14 @@
 (define-public emacs-orderless
   (package
    (name "emacs-orderless")
-   (version "20261128.1159")
+   (version "20261218.1745")
    (source
     (origin
-     (method url-fetch)
-     (uri (string-append
-           "https://melpa.org/packages/orderless-"
-           version
-           ".tar"))
-     (sha256 (base32 "1hmbl5d714ikhl7d4l1sg1a3v1b4d12s6kabs1w325hwywb6dlhc"))))
+     (method git-fetch)
+     (uri (git-reference
+           (url "https://github.com/oantolin/orderless.git")
+           (commit "e4e508a90f8f9c3e04fdf4b6e8348ecd3ac141ce")))
+     (sha256 (base32 "10hcv95z4yszrqqv0adi4mm9zzpjryi2kaxjih78ydjfq8ks21xw"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
    (home-page "https://github.com/oantolin/orderless")
@@ -89283,14 +89282,14 @@
 (define-public emacs-reddigg
   (package
    (name "emacs-reddigg")
-   (version "20261103.229")
+   (version "20261218.1539")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/thanhvg/emacs-reddigg.git")
-           (commit "54f8bc5bfef9145937c2c6ad1cd7fcc99dc37d6a")))
-     (sha256 (base32 "1ab70r9z43ni6fmn5m8cb75vqlg946g5s1ld4qxfplxd3vvz8fhd"))))
+           (commit "ddaf58fc026b6fc6ce3efac6c1a3d357975c8ef6")))
+     (sha256 (base32 "0x0zvvrksq4yc3rvs5nwkwgknqqlzbby6s3v13hghgci1drbq9bz"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-promise emacs-ht))
    (home-page "https://github.com/thanhvg/emacs-reddigg")
