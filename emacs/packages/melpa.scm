@@ -3835,14 +3835,14 @@
 (define-public emacs-asciidoc-mode
   (package
    (name "emacs-asciidoc-mode")
-   (version "20261205.1212")
+   (version "20261218.935")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/bbatsov/asciidoc-mode.git")
-           (commit "c535a60cdca369b51d52fcbed24c8f7208310f86")))
-     (sha256 (base32 "1ks454x98h6322jhqww72n70iwrqp369qp7k2iq4qyh15q3da8pb"))))
+           (commit "f5f388cedcb7e816f8bbb40caddc11aae20560d6")))
+     (sha256 (base32 "19jc8f43c58wsq7ca59kpg3gl9plrlrqyczc1hzd4nhism80na98"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/bbatsov/asciidoc-mode")
    (synopsis "Major mode for AsciiDoc markup")
@@ -6192,7 +6192,7 @@
 (define-public emacs-bazel
   (package
    (name "emacs-bazel")
-   (version "20261217.1949")
+   (version "20261218.6")
    (source
     (origin
      (method git-fetch)
@@ -22716,14 +22716,14 @@
 (define-public emacs-doom-modeline
   (package
    (name "emacs-doom-modeline")
-   (version "20261217.740")
+   (version "20261218.1123")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/seagle0128/doom-modeline.git")
-           (commit "f725a941db9b3cc180c30eb53a6820e6029259d6")))
-     (sha256 (base32 "1m590ir2vm39wllzzk03l2ivwnjy57gggyn3wp54dqwx54ih0ikr"))))
+           (commit "ff7333a429f5d853f030b59fdc50182aad87ccf6")))
+     (sha256 (base32 "09zvx00jrg2w9g462y1a487y94rf87s47q61g8jh9bxg2n50c43x"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-compat emacs-nerd-icons emacs-shrink-path emacs-timeout))
@@ -24321,14 +24321,14 @@
 (define-public emacs-eca
   (package
    (name "emacs-eca")
-   (version "20261216.1522")
+   (version "20261218.1227")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/editor-code-assistant/eca-emacs.git")
-           (commit "3c4e2153fe72c354daddef6104fabc6eb0f7fb19")))
-     (sha256 (base32 "1d0igamig44rzpm96rcjr4jc2w493bxdv62656ihzfzhsgzh1j06"))))
+           (commit "154074685a6d22c7b48aa3d83fc62148cb44c9da")))
+     (sha256 (base32 "072f507b2bjj8jhl8806q4igzn688w43qfk1jsnbx38kq53rqc75"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-dash emacs-s emacs-f emacs-markdown-mode emacs-compat))
@@ -46029,14 +46029,14 @@
 (define-public emacs-helm-core
   (package
    (name "emacs-helm-core")
-   (version "20261217.1921")
+   (version "20261218.533")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/emacs-helm/helm.git")
-           (commit "1716254ff47320f3106e80546b89a703ff4b5173")))
-     (sha256 (base32 "02vjqrf1qr1ji6bpad4ams77hdlifvzgxji0d343skdrrjm2kn4j"))))
+           (commit "e2020a42e4091c85b149408b2bfdb12ac0082817")))
+     (sha256 (base32 "0p7r9a0g7hhbjwl6g42bxqayb7wxdkvgxdf1c2ll149k5x36p2rs"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-async))
    (arguments
@@ -52032,14 +52032,14 @@
 (define-public emacs-inf-clojure
   (package
    (name "emacs-inf-clojure")
-   (version "20261205.1208")
+   (version "20261218.1000")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/clojure-emacs/inf-clojure.git")
-           (commit "d0fe4f825ce2d816406a27736afb7284f9431b4c")))
-     (sha256 (base32 "04ajplyf5kq62p477n6ym6h8j2sw4y8yb7xlda8rhg7jh7jnm9bk"))))
+           (commit "61f68c3f4d2a1f476febef335b18e76ef831fc71")))
+     (sha256 (base32 "187rsq7ihcwd02hx6avgamsp8szbjnp4h5rjkpp3r2bpzisaxx5m"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-clojure-mode))
    (home-page "https://github.com/clojure-emacs/inf-clojure")
@@ -57015,7 +57015,7 @@
 (define-public emacs-khoj
   (package
    (name "emacs-khoj")
-   (version "20261218.30")
+   (version "20261218.42")
    (source
     (origin
      (method git-fetch)
@@ -65002,14 +65002,14 @@
 (define-public emacs-mew
   (package
    (name "emacs-mew")
-   (version "20261210.233")
+   (version "20261218.149")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/kazu-yamamoto/Mew.git")
-           (commit "26926f3ec9ad3549e53a5e27160b7d578f79bb4a")))
-     (sha256 (base32 "1smz42g913sfrxn5k7a5s5y5f12b85f05mn038z9wb2p3bw9nkgy"))))
+           (commit "b9e3a76b6f9ba2bacfa75d2b324b50657323894c")))
+     (sha256 (base32 "0vqa324689cj1yahhhji3rbj111cc8bzd616sqwcy3iaj6zv395v"))))
    (build-system melpa-build-system)
    (arguments '(#:files ("elisp/*.el" "etc" "info/*.info*")))
    (home-page "https://github.com/kazu-yamamoto/Mew")
@@ -67339,14 +67339,14 @@
 (define-public emacs-mu4e-autotask
   (package
    (name "emacs-mu4e-autotask")
-   (version "20261217.1936")
+   (version "20261218.953")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/laurynas-biveinis/mu4e-autotask.git")
-           (commit "b14da8e5de08f9d25a339699bddfceca36177ec9")))
-     (sha256 (base32 "0q7813d27pylzb2hnnby7ysiz0carvn351b10lncmh52r18fgigh"))))
+           (commit "f3a9262684d51e35669eaeb48f6b6209e0638283")))
+     (sha256 (base32 "0j0c51nj488lwy9c6zdcd124pr1h9m8q5sdrwba00ppp643w10i5"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/laurynas-biveinis/mu4e-autotask")
    (synopsis "Email automation for mu4e")
@@ -101247,14 +101247,14 @@
 (define-public emacs-telega
   (package
    (name "emacs-telega")
-   (version "20261209.2240")
+   (version "20261218.837")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/zevlg/telega.el.git")
-           (commit "f98e59518175e08a6876e47240011b3fb1f41c49")))
-     (sha256 (base32 "0npn7vcylxvfi45hhgxh65ahy2s7sh05d6rmidlscw7irzhwwdsh"))))
+           (commit "08ba2e493f1f1145e4f2940bf9c5784253fdc9d0")))
+     (sha256 (base32 "0wwjp2zdrbgjnwxq2565k43lvr32winj6ql0yamckvmrc12f1v1l"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-visual-fill-column))
    (arguments '(#:files (:defaults "etc" "server" "contrib" "Makefile")))
@@ -108459,14 +108459,14 @@
 (define-public emacs-vulpea
   (package
    (name "emacs-vulpea")
-   (version "20261217.844")
+   (version "20261218.1330")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/d12frosted/vulpea.git")
-           (commit "33cf5400ff30fc60b6f02fbaf3467b2e2bc08350")))
-     (sha256 (base32 "1yzhsg4pvsd0m5icn9wh8h79wva0b9ri8f835rigb203a0a49had"))))
+           (commit "255ace95923fed2869a0e3600363b29181273250")))
+     (sha256 (base32 "0p9brgg863j4i9ns5mlhjl74ihkqi1q8s564i3x9zax3laz2n174"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-emacsql emacs-s emacs-dash))
    (home-page "https://github.com/d12frosted/vulpea")
