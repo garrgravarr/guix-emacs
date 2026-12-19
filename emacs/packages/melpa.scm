@@ -1694,7 +1694,7 @@
 (define-public emacs-agent-shell
   (package
    (name "emacs-agent-shell")
-   (version "20261219.829")
+   (version "20261219.1346")
    (source
     (origin
      (method git-fetch)
@@ -1909,14 +1909,14 @@
 (define-public emacs-ai-code
   (package
    (name "emacs-ai-code")
-   (version "20261219.117")
+   (version "20261219.1605")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/tninja/ai-code-interface.el.git")
-           (commit "bfb936ddaa01c8b9c46c41985010f95bf159f351")))
-     (sha256 (base32 "10xnd1q6cf8asc8kxrs47ldg0xi85kmlafjw6c6c0ikw7l48my2r"))))
+           (commit "6cef0adda3c2cb3ce4ef208666d4478557d32be8")))
+     (sha256 (base32 "1p3k32is2qvdxmm1ry2p3kh86bd8rxv7rlcgvxxa12qc81zpsxcm"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-magit))
    (arguments '(#:files (:defaults "snippets" ("prompt" "prompt/*.md"))))
@@ -18607,14 +18607,14 @@
 (define-public emacs-danneskjold-theme
   (package
    (name "emacs-danneskjold-theme")
-   (version "20260818.609")
+   (version "20261219.1431")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/rails-to-cosmos/danneskjold-theme.git")
-           (commit "6c2fe929bfd0757163e1b7c5c7cbcd4dd18a256b")))
-     (sha256 (base32 "196gzj632b3cx4avsgib6q385jwqknagd3wl5k0lyswz7amxn6p2"))))
+           (commit "2d4bb7af74814dc131f677ae5e6f5ab188fbd436")))
+     (sha256 (base32 "1h9d7nkly52b6m88cs9vs4i4rnjdgqwbxfv0l43j8mrmqw7nglam"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/rails-to-cosmos/danneskjold-theme")
    (synopsis "Beautiful high-contrast theme")
@@ -22718,14 +22718,14 @@
 (define-public emacs-doom-modeline
   (package
    (name "emacs-doom-modeline")
-   (version "20261218.1123")
+   (version "20261219.1350")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/seagle0128/doom-modeline.git")
-           (commit "ff7333a429f5d853f030b59fdc50182aad87ccf6")))
-     (sha256 (base32 "09zvx00jrg2w9g462y1a487y94rf87s47q61g8jh9bxg2n50c43x"))))
+           (commit "e832a868580d20e0e10cf62aa1ae8c5dac0aa6d5")))
+     (sha256 (base32 "05nnnyrgyf0zmhi85yxq724civangv2bhy77q4xw2gi27gmsndxz"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-compat emacs-nerd-icons emacs-shrink-path emacs-timeout))
@@ -26857,14 +26857,14 @@
 (define-public emacs-ellama
   (package
    (name "emacs-ellama")
-   (version "20261218.2152")
+   (version "20261219.1703")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/s-kostyaev/ellama.git")
-           (commit "6468fe5561fa4d20894a9376a408c4005424c0ec")))
-     (sha256 (base32 "1bgl1d57h2ny6qz2y86brr1cfap79ix1iqb0b8nmcind86sh87jz"))))
+           (commit "d8d92a83fcd8037786b95fd93aead785a343c492")))
+     (sha256 (base32 "16xvpkqfrvlaxhwq42rljfx1jlq65264yj3ispndsnicn9gpx09g"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-llm emacs-plz emacs-compat emacs-yaml))
    (home-page "https://github.com/s-kostyaev/ellama")
@@ -32487,7 +32487,7 @@
 (define-public emacs-extempore-mode
   (package
    (name "emacs-extempore-mode")
-   (version "20261219.305")
+   (version "20261219.1100")
    (source
     (origin
      (method git-fetch)
@@ -51845,14 +51845,14 @@
 (define-public emacs-indent-guide
   (package
    (name "emacs-indent-guide")
-   (version "20261212.446")
+   (version "20261219.1240")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/zk-phi/indent-guide.git")
-           (commit "7c3a50c2287a5719b8df72c1a25208c9094ebf57")))
-     (sha256 (base32 "0lb6acjgpqdz09ra6qcs39wg3k3akkgf3b2pay1z2nfg2s8ja2a0"))))
+           (commit "4031711daeec5858b4ae93c59a44b880f1a34f94")))
+     (sha256 (base32 "0akxm3j1r79gw6w8na8yvmdijgijnncj6dfwzly9bfcg95wyzz99"))))
    (build-system melpa-build-system)
    (home-page "http://zk-phi.github.io/")
    (synopsis "Show vertical lines to guide indentation")
@@ -61958,14 +61958,14 @@
 (define-public emacs-macos-notifications
   (package
    (name "emacs-macos-notifications")
-   (version "20261111.1656")
+   (version "20261219.1545")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/dakra/macos-notifications.git")
-           (commit "9174abbc7ac2afcd99f931c6fdef2066951d047b")))
-     (sha256 (base32 "0p0z6i5jmvhqm72bcanla48hdh2sr6ksbbpyg9shx445drql61q5"))))
+           (commit "d543ff645f4cf316e21b9f698d88bbf4e429374d")))
+     (sha256 (base32 "054jm5dzch12ki0lmv9nrpfkrwbrkfncz512zsx1kbsga7l4saam"))))
    (build-system melpa-build-system)
    (arguments
     '(#:files
@@ -72421,14 +72421,14 @@
 (define-public emacs-oboe
   (package
    (name "emacs-oboe")
-   (version "20261219.518")
+   (version "20261219.1450")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/gynamics/oboe.el.git")
-           (commit "d32935426762ea55d4f5f1ffe784c2cb14d5e701")))
-     (sha256 (base32 "1rmx5f473v69mrc8w1a00xwkwa4c5g4670fs43ml8wy1jkfy63xg"))))
+           (commit "0d348889ece32a7a43b96ccd4d9af0a2534cf87f")))
+     (sha256 (base32 "1ms3n61da65zkhfcwnhylybb15m7l8ijniviv6af7d0h2pqjq8nr"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/gynamics/oboe.el")
    (synopsis "A simple temporary buffer management framework")
