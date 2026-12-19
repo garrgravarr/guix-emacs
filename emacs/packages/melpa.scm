@@ -1694,14 +1694,14 @@
 (define-public emacs-agent-shell
   (package
    (name "emacs-agent-shell")
-   (version "20261218.2058")
+   (version "20261219.829")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/xenodium/agent-shell.git")
-           (commit "e6cb2cc3e4f0cc6f97dbafc34dd445e0dc24805d")))
-     (sha256 (base32 "02vvswd9ajjvfl23bw1ajs0dx91yrpw70kwjqjawil76hqgzpr8f"))))
+           (commit "131eed4ad398ca69d530d39d59ff125a2152525d")))
+     (sha256 (base32 "1380a36dxkx4ydmmp66nw5prhaq7g72rbki0ypfxnj4hrswignvg"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-shell-maker emacs-acp))
    (home-page "https://github.com/xenodium/agent-shell")
@@ -32487,14 +32487,14 @@
 (define-public emacs-extempore-mode
   (package
    (name "emacs-extempore-mode")
-   (version "20261127.106")
+   (version "20261219.305")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/extemporelang/extempore-emacs-mode.git")
-           (commit "22b6b6aded2db29c365b8bb72d7afff3a52711fd")))
-     (sha256 (base32 "1p94ggib46b5sn8zj7g60a8ka0af5d7xi4pl2bhwy417741b84xn"))))
+           (commit "a6cdf808fff6bd4cf6fffba1f32a645a73f46082")))
+     (sha256 (base32 "1b08s8gz7y9svikxz2fx8p1jb02lmx2mdp52m75bbwylhqv9h86m"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/extemporelang/extempore-emacs-mode")
    (synopsis "Major mode for Extempore source files")
@@ -43347,14 +43347,14 @@
 (define-public emacs-gptel
   (package
    (name "emacs-gptel")
-   (version "20261216.559")
+   (version "20261219.432")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/karthink/gptel.git")
-           (commit "ebb1fa72149996d260e94b521489c3f3bd9d1390")))
-     (sha256 (base32 "0rk4llxsgqs9c5kwchq38fdkh3w1lmp3cb947rrvxbqnag5ka0y9"))))
+           (commit "f2e817c46d69a940bc4ad04e2da9898df3d14d24")))
+     (sha256 (base32 "1xrb3iv6h0r0jq8jh4qaiz4xp9wv39i9l90wxjnm2h57ys3sk6d3"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
    (home-page "https://github.com/karthink/gptel")
@@ -43513,14 +43513,14 @@
 (define-public emacs-gptel-inline
   (package
    (name "emacs-gptel-inline")
-   (version "20261117.327")
+   (version "20261219.508")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/karthink/gptel-inline.git")
-           (commit "79ec260888e4d1c5280f9b9d26c1b6e372387cb7")))
-     (sha256 (base32 "1w6rv3x9ahrbi7krnhyqrp302f1wjrgwc782fx3zwcwz7k3mk0cz"))))
+           (commit "825b5793d19abdf95e74573ef3886b6780a7d366")))
+     (sha256 (base32 "0q3f6w9awxzr7h5d0zf6jywxw034xvqgix8qzqw47l0cq0g581kg"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat emacs-gptel))
    (home-page "https://github.com/karthink/gptel-inline")
@@ -46031,14 +46031,14 @@
 (define-public emacs-helm-core
   (package
    (name "emacs-helm-core")
-   (version "20261218.533")
+   (version "20261218.639")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/emacs-helm/helm.git")
-           (commit "e2020a42e4091c85b149408b2bfdb12ac0082817")))
-     (sha256 (base32 "0p7r9a0g7hhbjwl6g42bxqayb7wxdkvgxdf1c2ll149k5x36p2rs"))))
+           (commit "711a9f84071f6f4d3021ea244ceabff308aa0167")))
+     (sha256 (base32 "1pigjfvsjinpspr5cnxmrqvc8fkc3k9f6zaa4d0n10ihphy00dv6"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-async))
    (arguments
@@ -72421,14 +72421,14 @@
 (define-public emacs-oboe
   (package
    (name "emacs-oboe")
-   (version "20261217.1747")
+   (version "20261219.518")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/gynamics/oboe.el.git")
-           (commit "5af1b2dd553de5a57e24ea27a6b2da8fbdc5d795")))
-     (sha256 (base32 "1j86lzqhy5lh5311bf7p33qzzbcncsyp2sz9k7ygba2m695zk4lw"))))
+           (commit "d32935426762ea55d4f5f1ffe784c2cb14d5e701")))
+     (sha256 (base32 "1rmx5f473v69mrc8w1a00xwkwa4c5g4670fs43ml8wy1jkfy63xg"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/gynamics/oboe.el")
    (synopsis "A simple temporary buffer management framework")
@@ -73470,14 +73470,14 @@
 (define-public emacs-orderless
   (package
    (name "emacs-orderless")
-   (version "20261218.1745")
+   (version "20261219.733")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/oantolin/orderless.git")
-           (commit "e4e508a90f8f9c3e04fdf4b6e8348ecd3ac141ce")))
-     (sha256 (base32 "10hcv95z4yszrqqv0adi4mm9zzpjryi2kaxjih78ydjfq8ks21xw"))))
+           (commit "d177e267f07817a6cb590a81b4ff4e2fca0ce76a")))
+     (sha256 (base32 "1fqmby2js83wxb9w4ll9lsvb0898w2ypwai44q06y882619slnfd"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
    (home-page "https://github.com/oantolin/orderless")
@@ -77056,14 +77056,14 @@
 (define-public emacs-org-special-block-extras
   (package
    (name "emacs-org-special-block-extras")
-   (version "20261209.1625")
+   (version "20261219.1035")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/alhassy/org-special-block-extras.git")
-           (commit "901e7f27049f35e1eb2058bce835bcf9b2be99c6")))
-     (sha256 (base32 "0fy5g83n1jzh198hmj3ldqw6f5qika0ci23qk414sdxw2va9ysx8"))))
+           (commit "36f7f7868abb2106dd3378245572e3ee75f38853")))
+     (sha256 (base32 "0ddivx6fav8yi2hrngpp5s7b0zd7xj661l2hdyy819w9vdpq02wc"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-s emacs-dash emacs-lf))
    (home-page "https://alhassy.com/org-special-block-extras")
@@ -93452,14 +93452,14 @@
 (define-public emacs-sequed
   (package
    (name "emacs-sequed")
-   (version "20260219.2234")
+   (version "20261219.1010")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/brannala/sequed.git")
-           (commit "47c846e95499bd3edb8615c5bd967277b61a4b08")))
-     (sha256 (base32 "18ja1n3j7d28693z49n6z5sm69m38pr1fm7g0lch2l9b2gyv69sj"))))
+           (commit "42cf5e8363a26d7cf63d8d212d21ad16dbbb8323")))
+     (sha256 (base32 "03a2lhvzxriappdblsy1jhwizscjxj9i7s95b5pvq1g0ag2chnc1"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/brannala/sequed")
    (synopsis "Major mode for FASTA and phylip/bpp DNA alignments")
@@ -95521,14 +95521,14 @@
 (define-public emacs-slime
   (package
    (name "emacs-slime")
-   (version "20261208.1830")
+   (version "20261219.649")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/slime/slime.git")
-           (commit "6234c9d378f41ca074b273d45351a26b544a1435")))
-     (sha256 (base32 "0j4zysxf4c1spvymidis1xppw7s4jdb9s9cbhdvxwrk41lk68dk5"))))
+           (commit "7574ddd4cb60c831941ee7da2bb579ce6e1755aa")))
+     (sha256 (base32 "154gx2jy22pgh34vvldy798gmh4i1hn3djqczl2jlwqnm8hmmz05"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-macrostep))
    (arguments
