@@ -1694,14 +1694,14 @@
 (define-public emacs-agent-shell
   (package
    (name "emacs-agent-shell")
-   (version "20261217.654")
+   (version "20261218.2058")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/xenodium/agent-shell.git")
-           (commit "439f06176ce7429fd29405fa7766b8fddaeecce7")))
-     (sha256 (base32 "17clpyb83mh9ddlfbci5rz5s3ma0gxfa9vkha0qq3j8zrnl4ay8l"))))
+           (commit "e6cb2cc3e4f0cc6f97dbafc34dd445e0dc24805d")))
+     (sha256 (base32 "02vvswd9ajjvfl23bw1ajs0dx91yrpw70kwjqjawil76hqgzpr8f"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-shell-maker emacs-acp))
    (home-page "https://github.com/xenodium/agent-shell")
@@ -1909,14 +1909,14 @@
 (define-public emacs-ai-code
   (package
    (name "emacs-ai-code")
-   (version "20261216.532")
+   (version "20261219.117")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/tninja/ai-code-interface.el.git")
-           (commit "7bd717b9b8dfd8edd6d4a33446cc9d52cc2efcf0")))
-     (sha256 (base32 "09p55cxrjapngm5120kbh9k8w16fylwxp38gzxpp43dk2baksbah"))))
+           (commit "bfb936ddaa01c8b9c46c41985010f95bf159f351")))
+     (sha256 (base32 "10xnd1q6cf8asc8kxrs47ldg0xi85kmlafjw6c6c0ikw7l48my2r"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-magit))
    (arguments '(#:files (:defaults "snippets" ("prompt" "prompt/*.md"))))
@@ -7616,12 +7616,14 @@
 (define-public emacs-bluesky
   (package
    (name "emacs-bluesky")
-   (version "20261130.406")
+   (version "20261218.2048")
    (source
     (origin
-     (method url-fetch)
-     (uri (string-append "https://melpa.org/packages/bluesky-" version ".tar"))
-     (sha256 (base32 "0678d6d8kcay071p54x468g65b4vnrn0vpihzld5bmj3rjh32rpb"))))
+     (method git-fetch)
+     (uri (git-reference
+           (url "https://github.com/ahyatt/emacs-bluesky.git")
+           (commit "e4086bf8cf1934ea65decd0219fea28e12fe1316")))
+     (sha256 (base32 "0w02nyj9pr537zhyqz9zaa03w3y688i4v6n85wj5cb1x5ysa70v1"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-plz emacs-futur emacs-vui))
    (home-page "https://github.com/ahyatt/emacs-bluesky")
@@ -12680,16 +12682,16 @@
 (define-public emacs-cmake-mode
   (package
    (name "emacs-cmake-mode")
-   (version "20261119.1320")
+   (version "20261218.1644")
    (source
     (origin
-     (method git-fetch)
-     (uri (git-reference
-           (url "https://gitlab.kitware.com/cmake/cmake.git")
-           (commit "e0314129ed0cd86948af7637cf0a5181c68fd180")))
-     (sha256 (base32 "00hz80y83b7yp58w391yhgm7jandbb4yhklizymf38f09rx9hi87"))))
+     (method url-fetch)
+     (uri (string-append
+           "https://melpa.org/packages/cmake-mode-"
+           version
+           ".tar"))
+     (sha256 (base32 "0h0kcx5qlnzgmvcv3771dqzkv4picyvpry2m9rqffsx3ivx6bnp3"))))
    (build-system melpa-build-system)
-   (arguments '(#:files ("Auxiliary/*.el")))
    (home-page "unspecified")
    (synopsis "Major-mode for editing CMake sources")
    (description "Documentation at https://melpa.org/#/cmake-mode")
@@ -24321,7 +24323,7 @@
 (define-public emacs-eca
   (package
    (name "emacs-eca")
-   (version "20261218.1332")
+   (version "20261218.1740")
    (source
     (origin
      (method git-fetch)
@@ -26551,14 +26553,14 @@
 (define-public emacs-elisa
   (package
    (name "emacs-elisa")
-   (version "20250202.2040")
+   (version "20261218.2109")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/s-kostyaev/elisa.git")
-           (commit "b655b59d371639d357dcabe48f1c2cd1694ee8de")))
-     (sha256 (base32 "1jwv4blhf9021758g212q8cf68a4hipj8nqgad00f54dxrr4s2h5"))))
+           (commit "80f839061324a2ae352241ff299ef20ba3bf5791")))
+     (sha256 (base32 "1dyd3ml8wx1h4lng5qk95v7pjd1b6hy4isw7l2p4m5fp74nksvmw"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-ellama emacs-llm emacs-async emacs-plz))
    (home-page "https://github.com/s-kostyaev/elisa")
@@ -26855,14 +26857,14 @@
 (define-public emacs-ellama
   (package
    (name "emacs-ellama")
-   (version "20261218.1638")
+   (version "20261218.2152")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/s-kostyaev/ellama.git")
-           (commit "81bc3dca3e0b46d713d6e60bdc560061003550fa")))
-     (sha256 (base32 "15midd39ydx3xlrpsiy9zcd3p9np4vdwjh3qfzp3ja7k560frch2"))))
+           (commit "6468fe5561fa4d20894a9376a408c4005424c0ec")))
+     (sha256 (base32 "1bgl1d57h2ny6qz2y86brr1cfap79ix1iqb0b8nmcind86sh87jz"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-llm emacs-plz emacs-compat emacs-yaml))
    (home-page "https://github.com/s-kostyaev/ellama")
@@ -44419,14 +44421,14 @@
 (define-public emacs-guava-themes
   (package
    (name "emacs-guava-themes")
-   (version "20261215.2024")
+   (version "20261218.1959")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/bormoge/guava-themes.git")
-           (commit "86a47ec1a8d4fbed12d3e46647f5ba7bcc93a60d")))
-     (sha256 (base32 "1yjfw30zai0znmkl7k38935mzfzvm11ccjj50nc0pwrv71hw2w6z"))))
+           (commit "ae90cd83720c65d6acdc41d6a73eb550d69cf138")))
+     (sha256 (base32 "0yag9bqjavxr7ccclsf7kcg4gmnnqk52nlvrrzn9wzfkyg2g2a55"))))
    (build-system melpa-build-system)
    (arguments '(#:files (:defaults "themes/guava-themes*.el")))
    (home-page "https://github.com/bormoge/guava-themes")
@@ -50376,7 +50378,7 @@
 (define-public emacs-hyperbole
   (package
    (name "emacs-hyperbole")
-   (version "20261216.1430")
+   (version "20261218.1821")
    (source
     (origin
      (method url-fetch)
@@ -50384,7 +50386,7 @@
            "https://melpa.org/packages/hyperbole-"
            version
            ".tar"))
-     (sha256 (base32 "1g9d9pijq3nwl0qkmii1l0hc19nlnd78l2czfz330r5gg9spdyg8"))))
+     (sha256 (base32 "1ydd987a66d3g5i7ai6pv0q642zwkyhashyfm6i23xp6v95yxx6a"))))
    (build-system melpa-build-system)
    (home-page "http://www.gnu.org/software/hyperbole")
    (synopsis "GNU Hyperbole: The Everyday Hypertextual Information Manager")
@@ -61270,14 +61272,14 @@
 (define-public emacs-lsp-ltex-plus
   (package
    (name "emacs-lsp-ltex-plus")
-   (version "20261216.1955")
+   (version "20261218.2052")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/ltex-plus/emacs-ltex-plus.git")
-           (commit "fc1c6917872532babe3d0a484d73bcd28a52244a")))
-     (sha256 (base32 "1mv13ml5rsx9zv73aclbvn6m9pspv46k47jv3k16jlmb11p77b35"))))
+           (commit "91d03804d6213ba6e7ee1f3e225ab4f108a7c41b")))
+     (sha256 (base32 "1pz6icmwwvsmsp321wpk71mdzl6594g13czrv4hmcc3mqhzrfavg"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/ltex-plus/emacs-ltex-plus")
    (synopsis "Grammar and spell checking for LaTeX, Markdown, Org and more")
@@ -65002,14 +65004,14 @@
 (define-public emacs-mew
   (package
    (name "emacs-mew")
-   (version "20261218.149")
+   (version "20261219.43")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/kazu-yamamoto/Mew.git")
-           (commit "b9e3a76b6f9ba2bacfa75d2b324b50657323894c")))
-     (sha256 (base32 "0vqa324689cj1yahhhji3rbj111cc8bzd616sqwcy3iaj6zv395v"))))
+           (commit "1a921b17e5d91b00ad3762c7e7dedad28a026b6c")))
+     (sha256 (base32 "1yjl7yc277m3yx0gkphwncdbc9jar5ysibqr1m7fry3svyr8i155"))))
    (build-system melpa-build-system)
    (arguments '(#:files ("elisp/*.el" "etc" "info/*.info*")))
    (home-page "https://github.com/kazu-yamamoto/Mew")
