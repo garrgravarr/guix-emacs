@@ -1909,14 +1909,14 @@
 (define-public emacs-ai-code
   (package
    (name "emacs-ai-code")
-   (version "20261219.1605")
+   (version "20261220.246")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/tninja/ai-code-interface.el.git")
-           (commit "6cef0adda3c2cb3ce4ef208666d4478557d32be8")))
-     (sha256 (base32 "1p3k32is2qvdxmm1ry2p3kh86bd8rxv7rlcgvxxa12qc81zpsxcm"))))
+           (commit "4443b09f60d39049dba9943cfd6400130bcea6ac")))
+     (sha256 (base32 "1pwj8mnq281lfalykphylmfpwyx4kwc8y06yz6i45cyvss92rigb"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-magit))
    (arguments '(#:files (:defaults "snippets" ("prompt" "prompt/*.md"))))
@@ -26571,14 +26571,14 @@
 (define-public emacs-elisp-autofmt
   (package
    (name "emacs-elisp-autofmt")
-   (version "20261215.1049")
+   (version "20261216.441")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/ideasman42/emacs-elisp-autofmt.git")
-           (commit "22cbe97f7aec1d3261f9a573b0e7e8a8402788af")))
-     (sha256 (base32 "1wzdpfcxyjh9pv3cslfjmlrrahb7gqjf9hflmm2z1wc0xikmbf79"))))
+           (commit "8cfc389777e68c14ce1fb077afc7f73f7fc90253")))
+     (sha256 (base32 "1pyrigphhsjld5wk5bjah43l6ybs1im2b03iircn26rkkfazd14v"))))
    (build-system melpa-build-system)
    (arguments
     '(#:files (:defaults "elisp-autofmt.py" "elisp-autofmt.overrides.json")))
@@ -40467,14 +40467,14 @@
 (define-public emacs-ghostel
   (package
    (name "emacs-ghostel")
-   (version "20261217.1636")
+   (version "20261219.2159")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/dakra/ghostel.git")
-           (commit "bb3c15d122ff6349d4e5960afbfbe0f34c9adb51")))
-     (sha256 (base32 "0bah6m00rip52psfysl6chqmq71fi96ld4r5qb1z4ip0anbhibgm"))))
+           (commit "3bfc0ccba4e882d72e82bd319484700f1bdffddd")))
+     (sha256 (base32 "12c4v5qdjmnfpbckdr81nljymfia698avl2vzzl80rigiwdrf9n0"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
    (arguments
@@ -57017,14 +57017,14 @@
 (define-public emacs-khoj
   (package
    (name "emacs-khoj")
-   (version "20261218.42")
+   (version "20261219.1603")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/khoj-ai/khoj.git")
-           (commit "f687d204ffdd3df37a1f5e20452e92bc2ab12dd8")))
-     (sha256 (base32 "06sm95fdq646jbd8x9kz7p39vzhgbawx0a4lvjypf4syh1n3iq7k"))))
+           (commit "42ebb1aaba0aa2e2de0156bbfc4058e37004b5d0")))
+     (sha256 (base32 "0ncw8fxnd1n8z9biml4wrp0dfbhm8sy9zvwfz7zbrgxalxf4pr1h"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-dash))
    (arguments '(#:files ("src/interface/emacs/*.el")))
@@ -93452,14 +93452,14 @@
 (define-public emacs-sequed
   (package
    (name "emacs-sequed")
-   (version "20261219.1010")
+   (version "20261219.2001")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/brannala/sequed.git")
-           (commit "42cf5e8363a26d7cf63d8d212d21ad16dbbb8323")))
-     (sha256 (base32 "03a2lhvzxriappdblsy1jhwizscjxj9i7s95b5pvq1g0ag2chnc1"))))
+           (commit "2edec3934c0c695d8c4c891c7801d02d556e624a")))
+     (sha256 (base32 "0l6nq345rpyi13n30hj9znaki9g3h37jkdajw5vzp81zw5akgf0b"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/brannala/sequed")
    (synopsis "Major mode for FASTA and phylip/bpp DNA alignments")
@@ -94165,14 +94165,14 @@
 (define-public emacs-shen-elisp
   (package
    (name "emacs-shen-elisp")
-   (version "20260726.1322")
+   (version "20261219.1915")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
-           (url "https://github.com/deech/shen-elisp.git")
-           (commit "0a58aca68c40c2a38b5634d7fe66829f88d44386")))
-     (sha256 (base32 "11qs4hmz8ddfjksswapzm3724q45s46d02221ck2124040b7596g"))))
+           (url "https://github.com/pierre-rouleau/shen-elisp.git")
+           (commit "114d143a125a5bad8b314b89c782029b1d8e3afe")))
+     (sha256 (base32 "0zr3qz6cd1xmxawh1yzczp40d8v1kgvn98q0rb0a634sr1hlr1j9"))))
    (build-system melpa-build-system)
    (arguments '(#:files ("shen*.el")))
    (home-page "https://github.com/deech/shen-elisp")
@@ -106469,14 +106469,14 @@
 (define-public emacs-ursa-ts-mode
   (package
    (name "emacs-ursa-ts-mode")
-   (version "20261216.2259")
+   (version "20261219.1838")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/ursalang/ursa-ts-mode.git")
-           (commit "4b296174d2fa2666ad46a3bf1851c652584e7be9")))
-     (sha256 (base32 "01fr54007inrw4cb0jsspc62vnddj9jjckkadgxaacffzzan89ss"))))
+           (commit "3f16af1c6e25a0d5d195b3a5b480b7b50cd11478")))
+     (sha256 (base32 "0lmgh98k5ni4p754dw0gbnw2agzjl4wacvjm3xnp2zxcpq93x4iw"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/ursalang/ursa-ts-mode")
    (synopsis "Major mode for Ursa, using tree-sitter")
