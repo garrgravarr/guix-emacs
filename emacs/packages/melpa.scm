@@ -1909,14 +1909,14 @@
 (define-public emacs-ai-code
   (package
    (name "emacs-ai-code")
-   (version "20261220.246")
+   (version "20261220.1704")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/tninja/ai-code-interface.el.git")
-           (commit "4443b09f60d39049dba9943cfd6400130bcea6ac")))
-     (sha256 (base32 "1pwj8mnq281lfalykphylmfpwyx4kwc8y06yz6i45cyvss92rigb"))))
+           (commit "4997b5e8a3b3f73cff2946d8147feb3bc780f5c9")))
+     (sha256 (base32 "14hzng89n7lnnjwxfh1cfnd9m2mci6kj90lbjsqlgqn2cpjrp9i3"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-magit))
    (arguments '(#:files (:defaults "snippets" ("prompt" "prompt/*.md"))))
@@ -9790,14 +9790,14 @@
 (define-public emacs-cargo-transient
   (package
    (name "emacs-cargo-transient")
-   (version "20261213.1551")
+   (version "20261220.1500")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/peterstuart/cargo-transient.git")
-           (commit "5e0bb8ea9231dd1f3e0ba738a3ff295c910903e2")))
-     (sha256 (base32 "0prpd8qgcbnyc5zw7pvf75qdvyj4bhj8bc2qgmzynbcrfdcjcc9a"))))
+           (commit "920797881c9e03a58a0a21d0d86060e6566010e5")))
+     (sha256 (base32 "0i4wwzz63hry1hkd950xxq8jlbygas4z3sk26bb7dqji0hh9fxzi"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/peterstuart/cargo-transient")
    (synopsis "A transient UI for Cargo, Rust's package manager")
@@ -22718,14 +22718,14 @@
 (define-public emacs-doom-modeline
   (package
    (name "emacs-doom-modeline")
-   (version "20261220.822")
+   (version "20261220.1338")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/seagle0128/doom-modeline.git")
-           (commit "b6f6aff2716cfc4deebfd59b7b2a3a1198d51cf9")))
-     (sha256 (base32 "0rarvx7ix7nyn5b9xlph1iv086zhxhimi65pzpknwyj4min15r36"))))
+           (commit "469c15141972265618c9bd403e9c41d37f886723")))
+     (sha256 (base32 "0cg6gczvzygp629biv8q229x75sx8qi4xgwflkxzhqimh4ix4ik1"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-compat emacs-nerd-icons emacs-shrink-path emacs-timeout))
@@ -70611,14 +70611,14 @@
 (define-public emacs-nucleo-completion
   (package
    (name "emacs-nucleo-completion")
-   (version "20261217.1533")
+   (version "20261220.1352")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/kn66/nucleo-completion.el.git")
-           (commit "0e392aacce88f74b6e4eb217e72c8cfc923564c2")))
-     (sha256 (base32 "1yb091ny41sy2r01c5nkjw123nsajvzclanqnlyg56zm4cnqyv36"))))
+           (commit "902a1f10d27fbbd75d3198b4a110d5a959387e8e")))
+     (sha256 (base32 "132n2adjpdd2r4zhig4fv39w0j2yg0fzv1idb6d5hlvm5s2lr17r"))))
    (build-system melpa-build-system)
    (arguments
     '(#:files ("nucleo-completion.el" "src" "Cargo.toml" "Cargo.lock")))
@@ -72705,14 +72705,14 @@
 (define-public emacs-oer-reveal
   (package
    (name "emacs-oer-reveal")
-   (version "20261217.1058")
+   (version "20261220.1532")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://gitlab.com/oer/oer-reveal.git")
-           (commit "6e981fc31662c63c261e3762f385bc3e59ba87d5")))
-     (sha256 (base32 "0wyrf5pjlwgl7pmg9cc255fxm1pdv5jxgal0478nm443bbr402y3"))))
+           (commit "8902ff577a05adf35f6e275d48adc1b131f3460f")))
+     (sha256 (base32 "1csc97gjylrwgwmbcaqzdsq54dyq19c38k0qicgr7w5b1xh419k9"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-org-re-reveal))
    (arguments
@@ -106469,14 +106469,14 @@
 (define-public emacs-ursa-ts-mode
   (package
    (name "emacs-ursa-ts-mode")
-   (version "20261219.1838")
+   (version "20261220.1343")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/ursalang/ursa-ts-mode.git")
-           (commit "3f16af1c6e25a0d5d195b3a5b480b7b50cd11478")))
-     (sha256 (base32 "0lmgh98k5ni4p754dw0gbnw2agzjl4wacvjm3xnp2zxcpq93x4iw"))))
+           (commit "9b49676c33c3492424f966945090df4d9a3738c6")))
+     (sha256 (base32 "06m0ad0rx3c2xzgy8fq6ljpf5j3zvjyhxvrbc8mjq6jx4n0mwl7q"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/ursalang/ursa-ts-mode")
    (synopsis "Major mode for Ursa, using tree-sitter")
