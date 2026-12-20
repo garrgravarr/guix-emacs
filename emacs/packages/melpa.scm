@@ -5314,14 +5314,14 @@
 (define-public emacs-autothemer
   (package
    (name "emacs-autothemer")
-   (version "20261213.228")
+   (version "20261220.623")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/ocodo/autothemer.git")
-           (commit "8c349c23d2ccb91ef2cfec0306e4f3d1d21f9652")))
-     (sha256 (base32 "1jv0xjynwhvpq9ialrwnr78kswcl49g4b0dydd3jg195zs9q6ny9"))))
+           (commit "092b915643be519e535513004a228d4ed43a87b7")))
+     (sha256 (base32 "10mx256ws8anihxff9zgkqias8kqhqv2kwdddmg7qqb567y1rnzy"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-dash))
    (home-page "https://github.com/jasonm23/autothemer")
@@ -8622,14 +8622,14 @@
 (define-public emacs-buffer-name-relative
   (package
    (name "emacs-buffer-name-relative")
-   (version "20251214.600")
+   (version "20261220.411")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/ideasman42/emacs-buffer-name-relative.git")
-           (commit "a2e902c04ab68ec52b7c721d89a999f8eb2daae2")))
-     (sha256 (base32 "1cx9f2bvcaapbk2xjrc0331ghgqx0rl650slc1sj7r9m05cjv6sd"))))
+           (commit "1602f4a53fec2cc775793c6d7f657a2b31227478")))
+     (sha256 (base32 "0rqbsxpv59dmdvqfc1cl8vz0skpqhbp3hykbm6alsfjmglqhd3f8"))))
    (build-system melpa-build-system)
    (home-page "https://codeberg.org/ideasman42/emacs-buffer-name-relative")
    (synopsis "Relative buffer names")
@@ -16571,14 +16571,14 @@
 (define-public emacs-counsel-at-point
   (package
    (name "emacs-counsel-at-point")
-   (version "20251230.1124")
+   (version "20261220.543")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/ideasman42/emacs-counsel-at-point.git")
-           (commit "720347962085ed4f0efe5db797882cf3f35ad68c")))
-     (sha256 (base32 "0b2b8lpqq0cnsxkrypirvhigrcpmnrz2mfwpdfhqzm7sfd0amvg1"))))
+           (commit "cbd11f64a463b296683e03a5a81793244bac1155")))
+     (sha256 (base32 "0sqvj691cw3pzwvvkiwzaiyld9ka4wfbb07hh8lfw2kwx2szjixb"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-counsel))
    (home-page "https://codeberg.org/ideasman42/emacs-counsel-at-point")
@@ -22364,14 +22364,14 @@
 (define-public emacs-doc-show-inline
   (package
    (name "emacs-doc-show-inline")
-   (version "20260108.1342")
+   (version "20261220.535")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/ideasman42/emacs-doc-show-inline.git")
-           (commit "4a81b89873f8d3594b7d7b65c15f86ec6c49e40c")))
-     (sha256 (base32 "16fm0dcqc6g8xzy0090lgi3pcasim9mdbyp8ap96gjk8y7byqlna"))))
+           (commit "351972b811b2fc6760dc15ffe5d4ab7afe0ce443")))
+     (sha256 (base32 "19yv753ld9ql3ia4srswwpsy2kwqr03lk17ryj6drlxrmqgg32zk"))))
    (build-system melpa-build-system)
    (home-page "https://codeberg.org/ideasman42/emacs-doc-show-inline")
    (synopsis "Show doc-strings found in external files")
@@ -22718,14 +22718,14 @@
 (define-public emacs-doom-modeline
   (package
    (name "emacs-doom-modeline")
-   (version "20261219.1350")
+   (version "20261220.822")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/seagle0128/doom-modeline.git")
-           (commit "e832a868580d20e0e10cf62aa1ae8c5dac0aa6d5")))
-     (sha256 (base32 "05nnnyrgyf0zmhi85yxq724civangv2bhy77q4xw2gi27gmsndxz"))))
+           (commit "b6f6aff2716cfc4deebfd59b7b2a3a1198d51cf9")))
+     (sha256 (base32 "0rarvx7ix7nyn5b9xlph1iv086zhxhimi65pzpknwyj4min15r36"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-compat emacs-nerd-icons emacs-shrink-path emacs-timeout))
@@ -57017,14 +57017,14 @@
 (define-public emacs-khoj
   (package
    (name "emacs-khoj")
-   (version "20261219.1603")
+   (version "20261220.612")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/khoj-ai/khoj.git")
-           (commit "42ebb1aaba0aa2e2de0156bbfc4058e37004b5d0")))
-     (sha256 (base32 "0ncw8fxnd1n8z9biml4wrp0dfbhm8sy9zvwfz7zbrgxalxf4pr1h"))))
+           (commit "df727c9994dabfe12139b5bbcb55bf05280306e9")))
+     (sha256 (base32 "15nn0sbja4dxsv1p6fvnvnfim4vlyaxankxzqlmbniz7p6cxygzw"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-dash))
    (arguments '(#:files ("src/interface/emacs/*.el")))
@@ -65004,14 +65004,14 @@
 (define-public emacs-mew
   (package
    (name "emacs-mew")
-   (version "20261219.43")
+   (version "20261220.632")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/kazu-yamamoto/Mew.git")
-           (commit "1a921b17e5d91b00ad3762c7e7dedad28a026b6c")))
-     (sha256 (base32 "1yjl7yc277m3yx0gkphwncdbc9jar5ysibqr1m7fry3svyr8i155"))))
+           (commit "b711bbd74152697c54233be427dd827ee3237944")))
+     (sha256 (base32 "10404s5fpd6hvxc5j22hs96vk20aik8kia0nppfc4bpdzbp0cz80"))))
    (build-system melpa-build-system)
    (arguments '(#:files ("elisp/*.el" "etc" "info/*.info*")))
    (home-page "https://github.com/kazu-yamamoto/Mew")
@@ -82688,14 +82688,14 @@
 (define-public emacs-pimacs
   (package
    (name "emacs-pimacs")
-   (version "20261212.229")
+   (version "20261220.509")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/ananthakumaran/pimacs.el.git")
-           (commit "3ee8a38671a99d76aed783cd27090076d3b279c1")))
-     (sha256 (base32 "0bfl63ay424s4109wkss5svf7d9g1k5nvrd5p65py8icaffj8z9j"))))
+           (commit "122574db57ab265ccc8538e96dd5a7a35a7266e5")))
+     (sha256 (base32 "0yq4vhfa25pi9s91gy67246hb3z0jp625nz2mflxpfhjwa7ig446"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-compat emacs-timeout emacs-pcre2el emacs-spinner))
@@ -108460,14 +108460,14 @@
 (define-public emacs-vulpea
   (package
    (name "emacs-vulpea")
-   (version "20261218.1330")
+   (version "20261220.932")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/d12frosted/vulpea.git")
-           (commit "255ace95923fed2869a0e3600363b29181273250")))
-     (sha256 (base32 "0p9brgg863j4i9ns5mlhjl74ihkqi1q8s564i3x9zax3laz2n174"))))
+           (commit "7ae66c55459cacb05b4d791f27840763839d9b05")))
+     (sha256 (base32 "1q5bnqni5mrkzi5dgl2vaq4yhxkz4qw6yjq4a1169msqa65dp3jw"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-emacsql emacs-s emacs-dash))
    (home-page "https://github.com/d12frosted/vulpea")
