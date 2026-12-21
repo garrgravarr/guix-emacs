@@ -1659,14 +1659,14 @@
 (define-public emacs-agenix
   (package
    (name "emacs-agenix")
-   (version "20250209.551")
+   (version "20261220.2336")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/t4ccer/agenix.el.git")
-           (commit "36ad60f0b7f2a12b730c6f568fcfd4daf2581158")))
-     (sha256 (base32 "17l6j83i2xm3agrrbmg2pwccim6y9f65b1vsripv95fyxhp6l1mm"))))
+           (commit "fd1b148366cc4264b933be96a9ceb18bff0a498d")))
+     (sha256 (base32 "0w9kfd8hnsvh7a01333p9pn30p33i5gjgl6cypg98mhxa3j6n8fs"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/t4ccer/agenix.el")
    (synopsis "Decrypt and encrypt agenix secrets")
@@ -1909,14 +1909,14 @@
 (define-public emacs-ai-code
   (package
    (name "emacs-ai-code")
-   (version "20261220.1704")
+   (version "20261221.146")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/tninja/ai-code-interface.el.git")
-           (commit "4997b5e8a3b3f73cff2946d8147feb3bc780f5c9")))
-     (sha256 (base32 "14hzng89n7lnnjwxfh1cfnd9m2mci6kj90lbjsqlgqn2cpjrp9i3"))))
+           (commit "53b251dbcb6ea0226a3db4d5defc06ed48058b83")))
+     (sha256 (base32 "0il613ygym2rjr66x8qc6d8ybc6aihvz744ypm49p3923g2rc02q"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-magit))
    (arguments '(#:files (:defaults "snippets" ("prompt" "prompt/*.md"))))
@@ -13656,14 +13656,18 @@
 (define-public emacs-company
   (package
    (name "emacs-company")
-   (version "20261130.238")
+   (version "20261221.401")
    (source
     (origin
-     (method url-fetch)
-     (uri (string-append "https://melpa.org/packages/company-" version ".tar"))
-     (sha256 (base32 "1ifs1v2gjyln50j40a6sm2mc30spz0yz78q37isqvxl6ikdcsmyw"))))
+     (method git-fetch)
+     (uri (git-reference
+           (url "https://github.com/company-mode/company-mode.git")
+           (commit "4313e55ffeab3ebc363aefdb9eed139c09a57269")))
+     (sha256 (base32 "1r3ibzn2kbvsvjmgy3wgavi4rxa5hvv0cacyma57vbyjys2bv2v7"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-posframe))
+   (arguments
+    '(#:files (:defaults "icons" ("images/small" "doc/images/small/*.png"))))
    (home-page "http://company-mode.github.io/")
    (synopsis "Modular text completion framework")
    (description "Documentation at https://melpa.org/#/company")
@@ -20466,14 +20470,14 @@
 (define-public emacs-diff-hl
   (package
    (name "emacs-diff-hl")
-   (version "20261123.641")
+   (version "20261221.345")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/dgutov/diff-hl.git")
-           (commit "768b8f16943a85e096930ac0b5982ef681fcef30")))
-     (sha256 (base32 "1j8gs1x825c14jm8sn6f5xkzwfzfm5xwkanb424qxl0baffhq5b8"))))
+           (commit "d68f24806c45278244eb96f1715aab46ebebc58a")))
+     (sha256 (base32 "0x53qq0635ddag37s633121fim9b270zv4z5j8hjmnsh8xxxk4kq"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/dgutov/diff-hl")
    (synopsis "Highlight uncommitted changes using VC")
@@ -26857,14 +26861,14 @@
 (define-public emacs-ellama
   (package
    (name "emacs-ellama")
-   (version "20261219.1703")
+   (version "20261220.2154")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/s-kostyaev/ellama.git")
-           (commit "d8d92a83fcd8037786b95fd93aead785a343c492")))
-     (sha256 (base32 "16xvpkqfrvlaxhwq42rljfx1jlq65264yj3ispndsnicn9gpx09g"))))
+           (commit "dc8feabd16d6c9a077764f28ab64e5c7dc592271")))
+     (sha256 (base32 "0vdgifascig5b4psrnzsyghw47qdwh2adqjaffcvf5dfywjmrdby"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-llm emacs-plz emacs-compat emacs-yaml))
    (home-page "https://github.com/s-kostyaev/ellama")
@@ -44124,14 +44128,14 @@
 (define-public emacs-grove
   (package
    (name "emacs-grove")
-   (version "20260902.1224")
+   (version "20261220.1706")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/jonathanchu/grove.git")
-           (commit "4511677ba96cc3b424197dd4d4d35dd535583751")))
-     (sha256 (base32 "0qnr7sgr9ksd3xikyfqvmaaisi3ap0msz1fa3mxr6sby9d9lyys0"))))
+           (commit "d04941d9fd8518148cd14691803c944e46da20be")))
+     (sha256 (base32 "04fa8rkyg6nrand7d926pwr502pvvigy9gzb9mayz49qq1lpfgwp"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/jonathanchu/grove")
    (synopsis "Obsidian-like Org and Markdown notes")
@@ -64341,14 +64345,14 @@
 (define-public emacs-mediawiki
   (package
    (name "emacs-mediawiki")
-   (version "20261118.213")
+   (version "20261220.2153")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/hexmode/mediawiki-el.git")
-           (commit "ce4513048b4cf5415cf3e28e7a5c02e5266e0ce1")))
-     (sha256 (base32 "17fp65dlky9bnai38amaas2j5zxbk0aacz4qfsv2a00dn8ly4pac"))))
+           (commit "5119884c116aa1161132b219d4000f59ce115bf0")))
+     (sha256 (base32 "0irb0svdmvr1bqqsg9x2bi4pss68kc2fk4vjqfbn97ag9mhw8hcx"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/hexmode/mediawiki-el")
    (synopsis "Mediawiki frontend")
@@ -65004,14 +65008,14 @@
 (define-public emacs-mew
   (package
    (name "emacs-mew")
-   (version "20261220.632")
+   (version "20261220.2151")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/kazu-yamamoto/Mew.git")
-           (commit "b711bbd74152697c54233be427dd827ee3237944")))
-     (sha256 (base32 "10404s5fpd6hvxc5j22hs96vk20aik8kia0nppfc4bpdzbp0cz80"))))
+           (commit "7b80191c5b362030eb0148d585362636c3bbae94")))
+     (sha256 (base32 "0v7dd8b5sdvj2qvp565d3ckgvxics8kaxx4h46w3xd752nvn1jk9"))))
    (build-system melpa-build-system)
    (arguments '(#:files ("elisp/*.el" "etc" "info/*.info*")))
    (home-page "https://github.com/kazu-yamamoto/Mew")
@@ -98369,14 +98373,14 @@
 (define-public emacs-srfi
   (package
    (name "emacs-srfi")
-   (version "20261215.106")
+   (version "20261220.1955")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/srfi-explorations/emacs-srfi.git")
-           (commit "8b6202da065ff9b06b7686c7f8839f9255fd3193")))
-     (sha256 (base32 "1ygh9yfgppanllpd8j0k5vrwfr8569n4s6v0dsx3zrb40jy0m6k2"))))
+           (commit "88fa696f9d6b868659f8a3aa6a918d8e4990b46b")))
+     (sha256 (base32 "0kzv5s05vn331fzjsrymi0c4cnilxs9wc9c4nhqladnkmfjmj7d0"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/srfi-explorations/emacs-srfi")
    (synopsis "Scheme Requests for Implementation browser")
@@ -104769,14 +104773,14 @@
 (define-public emacs-try
   (package
    (name "emacs-try")
-   (version "20181204.236")
+   (version "20261220.1844")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/larstvei/Try.git")
-           (commit "8831ded1784df43a2bd56c25ad3d0650cdb9df1d")))
-     (sha256 (base32 "0y26ybdsljph49w2834wssxgdx8ij7b6v4gp8jpgnbx118gr4jsz"))))
+           (commit "1ea10cfc4f81edd7e312cb3089400f2222529d90")))
+     (sha256 (base32 "0yq9kjwzmznkn3g09zz1ha5xim7jqqfs38vxzyh7abbdndgs1d30"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/larstvei/try")
    (synopsis "Try out Emacs packages")
@@ -106469,14 +106473,14 @@
 (define-public emacs-ursa-ts-mode
   (package
    (name "emacs-ursa-ts-mode")
-   (version "20261220.1343")
+   (version "20261221.6")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/ursalang/ursa-ts-mode.git")
-           (commit "9b49676c33c3492424f966945090df4d9a3738c6")))
-     (sha256 (base32 "06m0ad0rx3c2xzgy8fq6ljpf5j3zvjyhxvrbc8mjq6jx4n0mwl7q"))))
+           (commit "6cccd0465d133e991cd41f8158f71caf64166b7b")))
+     (sha256 (base32 "1bzdvjky3rs0alb2r9fq439qapk6a5bk01s7qw69xy47nw75hz7i"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/ursalang/ursa-ts-mode")
    (synopsis "Major mode for Ursa, using tree-sitter")
