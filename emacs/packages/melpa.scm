@@ -1909,14 +1909,14 @@
 (define-public emacs-ai-code
   (package
    (name "emacs-ai-code")
-   (version "20261221.146")
+   (version "20261221.538")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/tninja/ai-code-interface.el.git")
-           (commit "53b251dbcb6ea0226a3db4d5defc06ed48058b83")))
-     (sha256 (base32 "0il613ygym2rjr66x8qc6d8ybc6aihvz744ypm49p3923g2rc02q"))))
+           (commit "e8779d1d42ddb6ff3c29f6740c729cd616770f0a")))
+     (sha256 (base32 "0l26qiyn4pcdpvl3nynblqyhhghi9p8kl62nhg7yqabfp5xzqr03"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-magit))
    (arguments '(#:files (:defaults "snippets" ("prompt" "prompt/*.md"))))
@@ -7616,14 +7616,14 @@
 (define-public emacs-bluesky
   (package
    (name "emacs-bluesky")
-   (version "20261218.2048")
+   (version "20261221.427")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/ahyatt/emacs-bluesky.git")
-           (commit "e4086bf8cf1934ea65decd0219fea28e12fe1316")))
-     (sha256 (base32 "0w02nyj9pr537zhyqz9zaa03w3y688i4v6n85wj5cb1x5ysa70v1"))))
+           (commit "bb5c2dfd014a93678f6a76ede3436a978fc392ba")))
+     (sha256 (base32 "1q4nry0zrsgb753q4p6wm429psr2vjbqf2g0fhvlcfrs4sjqfzl8"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-plz emacs-futur emacs-vui))
    (home-page "https://github.com/ahyatt/emacs-bluesky")
@@ -31292,14 +31292,14 @@
 (define-public emacs-evil-nerd-commenter
   (package
    (name "emacs-evil-nerd-commenter")
-   (version "20260507.414")
+   (version "20261221.431")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/redguardtoo/evil-nerd-commenter.git")
-           (commit "db5ee61a6e75db074b7d20e9dcb68e0b94b4edc7")))
-     (sha256 (base32 "0x7h3b44jdsdvz1991bmhblmc82s59rq9wnd4qvl3m783cxa9jdi"))))
+           (commit "b57b7e8d8548095231397b30e9aaac22d8c65d93")))
+     (sha256 (base32 "1ljqqwxvfmzcqq1b2aiplcg1grfbpyp8ka2hlnrg7960l0vafi7w"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/redguardtoo/evil-nerd-commenter")
    (synopsis "Comment/uncomment lines efficiently. Like Nerd Commenter in Vim")
@@ -33970,14 +33970,14 @@
 (define-public emacs-firstly-search
   (package
    (name "emacs-firstly-search")
-   (version "20261217.1358")
+   (version "20261221.524")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/Anoncheg1/firstly-search.git")
-           (commit "ed18c3a9c326faebace94b98aeb5595c8ce2d9bc")))
-     (sha256 (base32 "1ril7h9bq4ngyvc9nmdld6ffw902irh2qjlgc75sr1hmv3dyvamg"))))
+           (commit "546c986e3e43718e476431d2d1ed4d7b5307c1bd")))
+     (sha256 (base32 "1a6p9224iy84zq5ml708fxf7s276x6xfg41b14rblp7xizy2p9f6"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
    (home-page "https://codeberg.org/Anoncheg/firstly-search")
@@ -38389,14 +38389,14 @@
 (define-public emacs-fontsloth
   (package
    (name "emacs-fontsloth")
-   (version "20261217.2139")
+   (version "20261220.1110")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/jollm/fontsloth.git")
-           (commit "1eb1852489a5bf9d70e6e53baf1c218ff9862a73")))
-     (sha256 (base32 "04ggjkchlsvyfkj5zaj35y4ls676s5pgi3b9kxzbnvavcpn6qqff"))))
+           (commit "ce04953bc1d99e6752fea6b14b65ecc78e839613")))
+     (sha256 (base32 "0vvdj3kvafs15v11kyv2pp46xx2wnds630bgikp7vpdrb24j2cd8"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-async emacs-f emacs-logito emacs-pcache))
    (home-page "https://github.com/jollm/fontsloth")
@@ -40516,14 +40516,14 @@
 (define-public emacs-ghub
   (package
    (name "emacs-ghub")
-   (version "20261110.1618")
+   (version "20261221.1450")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/magit/ghub.git")
-           (commit "24f3a08022edae0132fc21f279794d7ede48b612")))
-     (sha256 (base32 "1nwba9i03rd0541p6jfqjhnf4l63ba2qv50wpp60rdwxi3ljdlyc"))))
+           (commit "e252e426e28e675f2a705a679455b8bc65a466b6")))
+     (sha256 (base32 "0911zd5sh38jwvx8jxp9lffi8sp4hqzl2qpqx6x4825incjx2l43"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-compat emacs-cond-let emacs-llama emacs-treepy))
@@ -43351,14 +43351,14 @@
 (define-public emacs-gptel
   (package
    (name "emacs-gptel")
-   (version "20261219.432")
+   (version "20261221.453")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/karthink/gptel.git")
-           (commit "f2e817c46d69a940bc4ad04e2da9898df3d14d24")))
-     (sha256 (base32 "1xrb3iv6h0r0jq8jh4qaiz4xp9wv39i9l90wxjnm2h57ys3sk6d3"))))
+           (commit "c40d110ea58ad41800e20fec1e01f02e57fbf538")))
+     (sha256 (base32 "05bh6x1m0dkm9mi7bva5kb2h6jlsdv3ri7fpv5dfhd9rnqycpgxk"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
    (home-page "https://github.com/karthink/gptel")
@@ -44425,14 +44425,14 @@
 (define-public emacs-guava-themes
   (package
    (name "emacs-guava-themes")
-   (version "20261218.1959")
+   (version "20261221.507")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/bormoge/guava-themes.git")
-           (commit "ae90cd83720c65d6acdc41d6a73eb550d69cf138")))
-     (sha256 (base32 "0yag9bqjavxr7ccclsf7kcg4gmnnqk52nlvrrzn9wzfkyg2g2a55"))))
+           (commit "93a3dec3f0be9785c55e912bf068652628943723")))
+     (sha256 (base32 "1y0r3dsdi2mabzvy6hbvpjgyfhb83vxrc55svh32w2bcy93yr00w"))))
    (build-system melpa-build-system)
    (arguments '(#:files (:defaults "themes/guava-themes*.el")))
    (home-page "https://github.com/bormoge/guava-themes")
@@ -54869,14 +54869,14 @@
 (define-public emacs-jit-lock-stealth-progress
   (package
    (name "emacs-jit-lock-stealth-progress")
-   (version "20240616.2345")
+   (version "20260108.1353")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/ideasman42/emacs-jit-lock-stealth-progress.git")
-           (commit "caf256543cfe5404333f5cf914a478d14b2ec102")))
-     (sha256 (base32 "1iiinybr3alh0afmyhb2mz7c1r3c360bxy7x6ha2jhjk8ncz946c"))))
+           (commit "a73b06883aaf5a4ab16344520e1382ad185365f3")))
+     (sha256 (base32 "0yk72dasx56iv5l6djv7hmq1ysz42sskjfk4622vk8687hcacvff"))))
    (build-system melpa-build-system)
    (home-page
     "https://codeberg.org/ideasman42/emacs-jit-lock-stealth-progress")
@@ -62268,14 +62268,14 @@
 (define-public emacs-magit-commit-mark
   (package
    (name "emacs-magit-commit-mark")
-   (version "20261025.417")
+   (version "20261025.430")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/ideasman42/emacs-magit-commit-mark.git")
-           (commit "c45a5772fdec028dba914ed92e7b4c4ba7ecc6c5")))
-     (sha256 (base32 "19naxxg23idv5ww5kd4v41wdpaly5cy7jcrlqq3pnqhpq9217nq7"))))
+           (commit "80c5c0413aa8f94563a19409743eca4dcf78b48c")))
+     (sha256 (base32 "10jqqdpf5wib5s96dbqy50q6k0j2ic3i1rbx7r9drcvywanvxxpp"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-magit))
    (home-page "https://codeberg.org/ideasman42/emacs-magit-commit-mark")
@@ -63491,14 +63491,14 @@
 (define-public emacs-markdown-mode
   (package
    (name "emacs-markdown-mode")
-   (version "20261125.945")
+   (version "20261221.345")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/jrblevin/markdown-mode.git")
-           (commit "6a3ba88f18e0b3d4a736e2490d795a9b03967d85")))
-     (sha256 (base32 "136ig65iv7ymbdlgdk2dslhm5xfrn3q50rxmdycv71mbm532vphz"))))
+           (commit "7cecdebb7226e65c0f41b4383f51e4c920b82b35")))
+     (sha256 (base32 "1xxaqg25a7nj39083ffp7yg4y3si1hngibf7sy3jhqlj2056q6mq"))))
    (build-system melpa-build-system)
    (home-page "https://jblevins.org/projects/markdown-mode/")
    (synopsis "Major mode for Markdown-formatted text")
@@ -65008,14 +65008,14 @@
 (define-public emacs-mew
   (package
    (name "emacs-mew")
-   (version "20261220.2151")
+   (version "20261221.1048")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/kazu-yamamoto/Mew.git")
-           (commit "7b80191c5b362030eb0148d585362636c3bbae94")))
-     (sha256 (base32 "0v7dd8b5sdvj2qvp565d3ckgvxics8kaxx4h46w3xd752nvn1jk9"))))
+           (commit "1a50e44ac2ee421259dd5e6febe0ce2c44512b9d")))
+     (sha256 (base32 "0k79qxwpc3gzd6krmfbbd2qk1a6yslg9d0qbqz19s9czsqaf1dd0"))))
    (build-system melpa-build-system)
    (arguments '(#:files ("elisp/*.el" "etc" "info/*.info*")))
    (home-page "https://github.com/kazu-yamamoto/Mew")
@@ -66447,14 +66447,14 @@
 (define-public emacs-mono-complete
   (package
    (name "emacs-mono-complete")
-   (version "20260522.348")
+   (version "20260815.421")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/ideasman42/emacs-mono-complete.git")
-           (commit "7d3d5656269f290a8ebec772d877d95cc815939b")))
-     (sha256 (base32 "0m2qma32a23amc3s3h66j9df55gm4airw888ibd3nmsfx6n46iki"))))
+           (commit "c3e9163d4945b73b1563fac35dce2f3804273d79")))
+     (sha256 (base32 "061wx87p429csqxaghkq2p9b8m41b4izxq63gbpq9ffl8s549wrk"))))
    (build-system melpa-build-system)
    (arguments '(#:files (:defaults "mono-complete-backend-word-predict.py")))
    (home-page "https://codeberg.org/ideasman42/emacs-mono-complete")
@@ -76900,14 +76900,14 @@
 (define-public emacs-org-semantic
   (package
    (name "emacs-org-semantic")
-   (version "20261022.727")
+   (version "20261221.811")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/alberti42/org-semantic.git")
-           (commit "baedefe0dcb2e238d0f44c80abd5086736926ab1")))
-     (sha256 (base32 "0lwyl08k3c6g303107vrq9js80h3gg1jqwn9871hjp77h8lvyk0i"))))
+           (commit "ca5d0afb4321f7f8fd134bece5ee1ae9812b5146")))
+     (sha256 (base32 "0lzmbjb9s1hb155p6cs5c1yx3c78cbvlig5ragj8by2cha6c06id"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/alberti42/org-semantic")
    (synopsis "Search org notes by meaning, or by word")
