@@ -1694,14 +1694,14 @@
 (define-public emacs-agent-shell
   (package
    (name "emacs-agent-shell")
-   (version "20261219.1346")
+   (version "20261221.2206")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/xenodium/agent-shell.git")
-           (commit "131eed4ad398ca69d530d39d59ff125a2152525d")))
-     (sha256 (base32 "1380a36dxkx4ydmmp66nw5prhaq7g72rbki0ypfxnj4hrswignvg"))))
+           (commit "4607044bc7a42c0c819a9d6c8c12e8a2199a4983")))
+     (sha256 (base32 "13qmhmisdglw6ndd6mfwzihb45486n8fijy5i46hb9vr76scn81s"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-shell-maker emacs-acp))
    (home-page "https://github.com/xenodium/agent-shell")
@@ -1909,14 +1909,14 @@
 (define-public emacs-ai-code
   (package
    (name "emacs-ai-code")
-   (version "20261221.538")
+   (version "20261221.2119")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/tninja/ai-code-interface.el.git")
-           (commit "e8779d1d42ddb6ff3c29f6740c729cd616770f0a")))
-     (sha256 (base32 "0l26qiyn4pcdpvl3nynblqyhhghi9p8kl62nhg7yqabfp5xzqr03"))))
+           (commit "d994d73951fef020fffeda413276e48ad1fad3a5")))
+     (sha256 (base32 "05zb2i9sq66500sayq2i88yjb887ncd8iix14h8ldmrhg446ab9z"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-magit))
    (arguments '(#:files (:defaults "snippets" ("prompt" "prompt/*.md"))))
@@ -1929,19 +1929,19 @@
 (define-public emacs-aider
   (package
    (name "emacs-aider")
-   (version "20250506.1333")
+   (version "20251201.133")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/tninja/aider.el.git")
-           (commit "0f3e7b0d6ea70f02bcc0356eda3e80ac6acb084c")))
-     (sha256 (base32 "00zbppjvd1ki77cs3gmk9pv8rd9257d9vd4jvrcl6d00cqyvc2xr"))))
+           (commit "3a2fe55cf1d90c1f45111931fb0e99f2df26ae09")))
+     (sha256 (base32 "16xl6dw9mn39l0yw9ahf1bc5fs1hj1kxh18hnv8ipziri1zy5164"))))
    (build-system melpa-build-system)
-   (propagated-inputs (list emacs-magit emacs-markdown-mode))
+   (propagated-inputs (list emacs-magit emacs-markdown-mode emacs-s))
    (arguments '(#:files (:defaults "snippets")))
    (home-page "https://github.com/tninja/aider.el")
-   (synopsis "AI assisted programming in Emacs with Aider")
+   (synopsis "AI assisted programming with Aider and LLM")
    (description "Documentation at https://melpa.org/#/aider")
    (license #f)))
 
@@ -26575,14 +26575,14 @@
 (define-public emacs-elisp-autofmt
   (package
    (name "emacs-elisp-autofmt")
-   (version "20261216.441")
+   (version "20261221.2318")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/ideasman42/emacs-elisp-autofmt.git")
-           (commit "8cfc389777e68c14ce1fb077afc7f73f7fc90253")))
-     (sha256 (base32 "1pyrigphhsjld5wk5bjah43l6ybs1im2b03iircn26rkkfazd14v"))))
+           (commit "157f3d319499cf438b5c13170378e6f899b4f9d4")))
+     (sha256 (base32 "08bii1yjn51v6mc76bkr70nl5jysz82fx1899vvvsgrws5lxc60f"))))
    (build-system melpa-build-system)
    (arguments
     '(#:files (:defaults "elisp-autofmt.py" "elisp-autofmt.overrides.json")))
@@ -32844,14 +32844,14 @@
 (define-public emacs-f90-ts-mode
   (package
    (name "emacs-f90-ts-mode")
-   (version "20261217.1907")
+   (version "20261221.1837")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/mscfd/emacs-f90-ts-mode.git")
-           (commit "c384294afea5bf0c4214ada6f18a6e5afb5faa77")))
-     (sha256 (base32 "1ybqsw28gb2x1adln1wss4zpgqk9m2vmwssmvp1h4axhh825mdh8"))))
+           (commit "bf214145c3f59f7930befa891237cfa637818665")))
+     (sha256 (base32 "08vz62pgg138sgqlzhia139fwv0f8xnh46amlpixy6lvazbxfp98"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/mscfd/emacs-f90-ts-mode")
    (synopsis "Tree-sitter based Fortran 90 mode")
@@ -40471,14 +40471,14 @@
 (define-public emacs-ghostel
   (package
    (name "emacs-ghostel")
-   (version "20261219.2159")
+   (version "20261221.2149")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/dakra/ghostel.git")
-           (commit "3bfc0ccba4e882d72e82bd319484700f1bdffddd")))
-     (sha256 (base32 "12c4v5qdjmnfpbckdr81nljymfia698avl2vzzl80rigiwdrf9n0"))))
+           (commit "8edec53d9efd89bfb0b4f72b4a588bd42d548e76")))
+     (sha256 (base32 "0241xf5ml2mvsnvm5vbsf6lgl61bxnkfyy7q4vi9s18wwv2m8khw"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
    (arguments
@@ -64362,14 +64362,14 @@
 (define-public emacs-meep
   (package
    (name "emacs-meep")
-   (version "20261215.2342")
+   (version "20261221.2337")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/ideasman42/emacs-meep.git")
-           (commit "5e98148de6c2c77dacfd2a214b34e13ab16c98fd")))
-     (sha256 (base32 "1pj4k3wdpnqzgms9x7zkc6iw9i4fph7h4x20gc6hm7ddcgad50mv"))))
+           (commit "3fce7ad7fa325476abf4806c67177d14ca9c7b21")))
+     (sha256 (base32 "01pa6k60481xxzlig0fjk1frsgdc63q16lmz1faz61d88imffgvh"))))
    (build-system melpa-build-system)
    (home-page "https://codeberg.org/ideasman42/emacs-meep")
    (synopsis "Lightweight modal editing")
@@ -71398,14 +71398,14 @@
 (define-public emacs-ob-duckdb
   (package
    (name "emacs-ob-duckdb")
-   (version "20251220.1924")
+   (version "20261221.1943")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/gggion/ob-duckdb.git")
-           (commit "560507c85db252a01396e73b2cf719b5720e6bc1")))
-     (sha256 (base32 "0ql1l88my0v943q3xs8knnz22ax50nmak413l2a39gsshbaga3pc"))))
+           (commit "769bf5befb224376ea7d0b92e71db943ec51b958")))
+     (sha256 (base32 "0a1hpzwjf83c6yn56i2qn96hfk631a42w0mhn2gdfa5pf2nrisgv"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/gggion/ob-duckdb")
    (synopsis "Org Babel integration for DuckDB CLI")
@@ -94169,14 +94169,14 @@
 (define-public emacs-shen-elisp
   (package
    (name "emacs-shen-elisp")
-   (version "20261219.1915")
+   (version "20261221.1503")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/pierre-rouleau/shen-elisp.git")
-           (commit "114d143a125a5bad8b314b89c782029b1d8e3afe")))
-     (sha256 (base32 "0zr3qz6cd1xmxawh1yzczp40d8v1kgvn98q0rb0a634sr1hlr1j9"))))
+           (commit "622c1602ddc3251a24f96b2569d9d1d4a2ccd95f")))
+     (sha256 (base32 "0ywpp9njcf90xzy3xwlwg9kyjp2sckv6aml5kpp1nnw8aks3yxdg"))))
    (build-system melpa-build-system)
    (arguments '(#:files ("shen*.el")))
    (home-page "https://github.com/deech/shen-elisp")
@@ -95525,14 +95525,14 @@
 (define-public emacs-slime
   (package
    (name "emacs-slime")
-   (version "20261219.649")
+   (version "20261221.2000")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/slime/slime.git")
-           (commit "7574ddd4cb60c831941ee7da2bb579ce6e1755aa")))
-     (sha256 (base32 "154gx2jy22pgh34vvldy798gmh4i1hn3djqczl2jlwqnm8hmmz05"))))
+           (commit "db3ab6d9e3384157a6ef2aeeb125518a0ade40ec")))
+     (sha256 (base32 "0rjmqq0l6vs6569nd2m37xkxvl0wx7jg1piw8b6f51kaczzda33f"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-macrostep))
    (arguments
@@ -95680,14 +95680,14 @@
 (define-public emacs-slothbar
   (package
    (name "emacs-slothbar")
-   (version "20261216.808")
+   (version "20261221.2204")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/agnes-li/slothbar.git")
-           (commit "cf68d4231bdb890103e5780a35ee6fcf2b7a9ce3")))
-     (sha256 (base32 "0srr2vkqf01j4jxap0pbgax7x33jzg87hld3ini298p6j3n6frb5"))))
+           (commit "2d5f9012ec4084d44986c234266c906e13553b58")))
+     (sha256 (base32 "0n79p9icfg2w25j36c1xms9k2hj1rwlb1czmz391yszpkz6a8gyc"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-all-the-icons
@@ -103916,14 +103916,14 @@
 (define-public emacs-transient
   (package
    (name "emacs-transient")
-   (version "20261113.1458")
+   (version "20261221.1525")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/magit/transient.git")
-           (commit "93423bb0c97aea87d49c50676ee63d1e5817c787")))
-     (sha256 (base32 "196v8p3czvvs6j2v63ls5p8zbm6ssqcvq0s34qavzmd9w1mqa0ag"))))
+           (commit "2b204c2d62e0aed45cf89d7286d9d3c0b8894ac2")))
+     (sha256 (base32 "14vpn4089z87jhj6d2adv6vmm8ljhj5ihn3msqnbd19ck4bdvyyv"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat emacs-cond-let emacs-llama))
    (home-page "https://github.com/magit/transient")
@@ -105370,14 +105370,14 @@
 (define-public emacs-typst-overlay
   (package
    (name "emacs-typst-overlay")
-   (version "20261118.2138")
+   (version "20261221.2336")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/hesampakdaman/typst-overlay.git")
-           (commit "3b69366a435a9b4df45ed8fda01af3fca511e999")))
-     (sha256 (base32 "03077j260bla1p7jibmr9a6vdf2d2aig7k4x92hxnlr73mlyb25n"))))
+           (commit "b2f5e0a83bda1155c09d120d31efd6a2e5ad625b")))
+     (sha256 (base32 "0cv9kibqf31slkb7irjdvwq9m5lpq7knk0fl7yiypgr7bc4dzgjp"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/hesampakdaman/typst-overlay")
    (synopsis "Overlay Typst equations")
@@ -106473,14 +106473,14 @@
 (define-public emacs-ursa-ts-mode
   (package
    (name "emacs-ursa-ts-mode")
-   (version "20261221.6")
+   (version "20261221.2231")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/ursalang/ursa-ts-mode.git")
-           (commit "6cccd0465d133e991cd41f8158f71caf64166b7b")))
-     (sha256 (base32 "1bzdvjky3rs0alb2r9fq439qapk6a5bk01s7qw69xy47nw75hz7i"))))
+           (commit "0b49fba53dcd5f443ee8bb226d2d03247b6a2d59")))
+     (sha256 (base32 "1jmm00f97nibiyigndjq35kiwsvqkjiwfcp167wmmsxa5grfqkzr"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/ursalang/ursa-ts-mode")
    (synopsis "Major mode for Ursa, using tree-sitter")
