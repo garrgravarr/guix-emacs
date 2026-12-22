@@ -1694,14 +1694,14 @@
 (define-public emacs-agent-shell
   (package
    (name "emacs-agent-shell")
-   (version "20261221.2206")
+   (version "20261222.952")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/xenodium/agent-shell.git")
-           (commit "4607044bc7a42c0c819a9d6c8c12e8a2199a4983")))
-     (sha256 (base32 "13qmhmisdglw6ndd6mfwzihb45486n8fijy5i46hb9vr76scn81s"))))
+           (commit "0d0d3e1457e4f3c5a4ce8cd78f83f0959fd07432")))
+     (sha256 (base32 "0qjyd7rfqbszdfxxbsjq1nmh92w9s0yhhxyn6q2bxwm7l4dsb9jd"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-shell-maker emacs-acp))
    (home-page "https://github.com/xenodium/agent-shell")
@@ -8232,14 +8232,14 @@
 (define-public emacs-brewpage
   (package
    (name "emacs-brewpage")
-   (version "20260910.1644")
+   (version "20261222.714")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/kochetkov-ma/brewpage-emacs.git")
-           (commit "cc096fe8cefd39fde35189910467b018eddf6b25")))
-     (sha256 (base32 "1qsxxakxvfsqi0yka2mrz8fjnj7s5gnkvixinfwhmd88avn2v9z8"))))
+           (commit "153f82394c3ec26e39ca7b7690eb3d4f50487505")))
+     (sha256 (base32 "0qgsy2w7r53v5glgcdm3p5z5nchb1zjx9xbllhy9whn7a2gv23vm"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/kochetkov-ma/brewpage-emacs")
    (synopsis "Publish buffers/regions to brewpage.app")
@@ -13656,14 +13656,14 @@
 (define-public emacs-company
   (package
    (name "emacs-company")
-   (version "20261221.401")
+   (version "20261222.1353")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/company-mode/company-mode.git")
-           (commit "4313e55ffeab3ebc363aefdb9eed139c09a57269")))
-     (sha256 (base32 "1r3ibzn2kbvsvjmgy3wgavi4rxa5hvv0cacyma57vbyjys2bv2v7"))))
+           (commit "7ed15572fd6f60ac23dded0a7dd8be400fd158fb")))
+     (sha256 (base32 "0ddi084anhjcpzggrjjk8a1xb8s6bq1c2v7asbhm8wm4b3sikin7"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-posframe))
    (arguments
@@ -24327,14 +24327,14 @@
 (define-public emacs-eca
   (package
    (name "emacs-eca")
-   (version "20261218.1740")
+   (version "20261222.1352")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/editor-code-assistant/eca-emacs.git")
-           (commit "b012dac67d0fb09667e488a6a3399041953742e5")))
-     (sha256 (base32 "02mb1mwswxw2sxw3sx8305yf5nb4d2sqh7p1sdcmambx6f03q777"))))
+           (commit "977b1d25dae5c0afa00c966dce5d6d9b7f8d68e6")))
+     (sha256 (base32 "0bcfjp81iajxqxl8a3yxgaqbh2zc4q218r0k3pypj13a7m48cmy0"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-dash emacs-s emacs-f emacs-markdown-mode emacs-compat))
@@ -26575,7 +26575,7 @@
 (define-public emacs-elisp-autofmt
   (package
    (name "emacs-elisp-autofmt")
-   (version "20261221.2318")
+   (version "20261222.231")
    (source
     (origin
      (method git-fetch)
@@ -26665,14 +26665,14 @@
 (define-public emacs-elisp-dev-mcp
   (package
    (name "emacs-elisp-dev-mcp")
-   (version "20260630.1120")
+   (version "20261222.1241")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/laurynas-biveinis/elisp-dev-mcp.git")
-           (commit "1056379d74c8fd71b1c1457d1f3fb09b2ec375b8")))
-     (sha256 (base32 "10diqmkfjaz1nnj3cq8v38bcqhw4x5xmfgl7095vhd2xnzyyll2h"))))
+           (commit "94da9e350b5b746fa193bc49e07ca470312b168e")))
+     (sha256 (base32 "14j06y5dz9zss2xsf45095qlc6i21b6rig4g2cjwnwfbzcndblfq"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-mcp-server-lib))
    (home-page "https://github.com/laurynas-biveinis/elisp-dev-mcp")
@@ -33347,14 +33347,14 @@
 (define-public emacs-fedi
   (package
    (name "emacs-fedi")
-   (version "20261111.1708")
+   (version "20261112.1805")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/martianh/fedi.el.git")
-           (commit "82fb942987141b19ee5202ce6e76b236309d07a6")))
-     (sha256 (base32 "1160zq759jz7648dwf7rq5krhn4pb42sphl9mggrhvrrciismsjs"))))
+           (commit "85f8f2ea4c4aa354ac65067b7c4d32e3274b284b")))
+     (sha256 (base32 "15c9da6ls53zdv7b59n6dixbqlsw3civ55bwsarqsk74xk9x43rr"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-markdown-mode))
    (home-page "https://codeberg.org/martianh/fedi.el")
@@ -33970,14 +33970,14 @@
 (define-public emacs-firstly-search
   (package
    (name "emacs-firstly-search")
-   (version "20261221.524")
+   (version "20261222.1114")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/Anoncheg1/firstly-search.git")
-           (commit "546c986e3e43718e476431d2d1ed4d7b5307c1bd")))
-     (sha256 (base32 "1a6p9224iy84zq5ml708fxf7s276x6xfg41b14rblp7xizy2p9f6"))))
+           (commit "67e95a8b2b4e7efa73cccd006b92d133cec44209")))
+     (sha256 (base32 "0qdpwkhxd933xxhc1xhjn9jpyznsd6farm11162586q9vwhgfcwg"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
    (home-page "https://codeberg.org/Anoncheg/firstly-search")
@@ -43351,14 +43351,14 @@
 (define-public emacs-gptel
   (package
    (name "emacs-gptel")
-   (version "20261221.453")
+   (version "20261222.242")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/karthink/gptel.git")
-           (commit "c40d110ea58ad41800e20fec1e01f02e57fbf538")))
-     (sha256 (base32 "05bh6x1m0dkm9mi7bva5kb2h6jlsdv3ri7fpv5dfhd9rnqycpgxk"))))
+           (commit "8be3336b62cbe741de2125c76c757b17c641a3c7")))
+     (sha256 (base32 "0aa4p26vkvarg8dvy6v6n7z8ky29g9q8757igk5wmp3gh98gbvq0"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
    (home-page "https://github.com/karthink/gptel")
@@ -44425,14 +44425,14 @@
 (define-public emacs-guava-themes
   (package
    (name "emacs-guava-themes")
-   (version "20261221.507")
+   (version "20261222.456")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/bormoge/guava-themes.git")
-           (commit "93a3dec3f0be9785c55e912bf068652628943723")))
-     (sha256 (base32 "1y0r3dsdi2mabzvy6hbvpjgyfhb83vxrc55svh32w2bcy93yr00w"))))
+           (commit "58168d192e96409bf9027bab1df6606eac7fb72d")))
+     (sha256 (base32 "0k658lkhfw3q9zxnr4rv2wffxgpjiqgv3b5c3v4ycgvcnqp68k9l"))))
    (build-system melpa-build-system)
    (arguments '(#:files (:defaults "themes/guava-themes*.el")))
    (home-page "https://github.com/bormoge/guava-themes")
@@ -47304,14 +47304,14 @@
 (define-public emacs-helm-org
   (package
    (name "emacs-helm-org")
-   (version "20250405.1720")
+   (version "20261222.617")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/emacs-helm/helm-org.git")
-           (commit "4744ca7f8b35e17bafce9cb0093deb87a232699d")))
-     (sha256 (base32 "1vn9jn8pkrcgi9ayzw0w69a69jygfs6cjxcrd8jcykh907bnq9sp"))))
+           (commit "7d75b9759b004abbfe364c541bd0db1a02b69bd1")))
+     (sha256 (base32 "1755wq10z3i8qi5aqdmhslrp6y1i99vmyl2hjxcv8v1dcnq48170"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-helm))
    (home-page "https://github.com/emacs-helm/helm-org")
@@ -62091,15 +62091,17 @@
 (define-public emacs-magent
   (package
    (name "emacs-magent")
-   (version "20261129.1112")
+   (version "20261222.1313")
    (source
     (origin
-     (method url-fetch)
-     (uri (string-append "https://melpa.org/packages/magent-" version ".tar"))
-     (sha256 (base32 "1n7cw4cww6invm5isa8px7dnpxxp768ddj5jcsh18q7ggkks8714"))))
+     (method git-fetch)
+     (uri (git-reference
+           (url "https://github.com/Jamie-Cui/magent.git")
+           (commit "577f281ee1e813ceb79d5ce8b24b3258d2fd6737")))
+     (sha256 (base32 "05ccid0mgwb9jcv2dh1c1nkxmv3b1hynm1y90rrw2dk0j4d56w43"))))
    (build-system melpa-build-system)
-   (propagated-inputs
-    (list emacs-gptel emacs-yaml emacs-compat emacs-acp emacs-agent-shell))
+   (propagated-inputs (list emacs-gptel emacs-yaml emacs-compat emacs-acp))
+   (arguments '(#:files ("lisp/magent*.el" "prompts" "skills")))
    (home-page "https://github.com/jamie-cui/magent")
    (synopsis "AI coding agent")
    (description "Documentation at https://melpa.org/#/magent")
@@ -62949,14 +62951,14 @@
 (define-public emacs-magnus
   (package
    (name "emacs-magnus")
-   (version "20261215.424")
+   (version "20261222.330")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/hrishikeshs/magnus.git")
-           (commit "828efd8454dc013cf19a52fed0c68c892d735c86")))
-     (sha256 (base32 "0a72mancsgjfgafp1lg556px2x5wxfblj8qh195m4zc633igy6dc"))))
+           (commit "31604643f55876bcca1fd104274711b86b259f0d")))
+     (sha256 (base32 "0p26d2mgh338phdypw0x4cj3dgg4d0dj9a86bxjk2ad6zsma4nbm"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-vterm emacs-magit-section))
    (home-page "https://github.com/hrishikeshs/magnus")
@@ -67345,14 +67347,14 @@
 (define-public emacs-mu4e-autotask
   (package
    (name "emacs-mu4e-autotask")
-   (version "20261218.953")
+   (version "20261222.1229")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/laurynas-biveinis/mu4e-autotask.git")
-           (commit "f3a9262684d51e35669eaeb48f6b6209e0638283")))
-     (sha256 (base32 "0j0c51nj488lwy9c6zdcd124pr1h9m8q5sdrwba00ppp643w10i5"))))
+           (commit "3ba8248491ff0dd802807e420e935b393f1edf7e")))
+     (sha256 (base32 "1sv4h90v9fa11akb9cvc9n02az2bmvr5f7zfsnsb1pq20qd6afq1"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/laurynas-biveinis/mu4e-autotask")
    (synopsis "Email automation for mu4e")
@@ -72709,14 +72711,14 @@
 (define-public emacs-oer-reveal
   (package
    (name "emacs-oer-reveal")
-   (version "20261220.1532")
+   (version "20261222.1409")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://gitlab.com/oer/oer-reveal.git")
-           (commit "8902ff577a05adf35f6e275d48adc1b131f3460f")))
-     (sha256 (base32 "1csc97gjylrwgwmbcaqzdsq54dyq19c38k0qicgr7w5b1xh419k9"))))
+           (commit "f431f8e0f4f6d0005fa62efef5b07553d84067f1")))
+     (sha256 (base32 "1i10xwdlci9zlw3i689ijcn613sy5546bbqc9l0150k4vm2m19bc"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-org-re-reveal))
    (arguments
@@ -73295,14 +73297,14 @@
 (define-public emacs-opencode
   (package
    (name "emacs-opencode")
-   (version "20261213.312")
+   (version "20261222.414")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/sczi/opencode.el.git")
-           (commit "455ef39bb1e838e5e9da10fffbc0e6cd72a88934")))
-     (sha256 (base32 "1hw3sjbp87k7y9vdyaica9ikc2gy8pyv85g7wjwkn5p1ikyf335y"))))
+           (commit "e4f27c5654245a9c03da32cd7241401032b0c5ed")))
+     (sha256 (base32 "0zr2kix0aya7xxcmvf5c0q22z6jxdkcn8646i3s7g7y25nj10pyq"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-magit emacs-plz emacs-plz-media-type emacs-plz-event-source))
@@ -75553,14 +75555,14 @@
 (define-public emacs-org-mcp
   (package
    (name "emacs-org-mcp")
-   (version "20260820.803")
+   (version "20261222.1241")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/laurynas-biveinis/org-mcp.git")
-           (commit "1fe258ea8c4c4ebfd7a5c34ece703f421ab1a42f")))
-     (sha256 (base32 "1a4rphhwrln1zhd47k9n658v58bz1adpwxs5k049mf9ki7xcjqhf"))))
+           (commit "f8d13edfc7d979c25458b398d4d776e1e6996a19")))
+     (sha256 (base32 "1lj4nppd6qskq5xqy3a4h0vrg3whmfj4lfv87b5rky694nbh2mag"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-mcp-server-lib))
    (home-page "https://github.com/laurynas-biveinis/org-mcp")
@@ -78093,14 +78095,14 @@
 (define-public emacs-organic-green-theme
   (package
    (name "emacs-organic-green-theme")
-   (version "20261215.2310")
+   (version "20261222.603")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/kostafey/organic-green-theme.git")
-           (commit "41d8dd16fcfb4bbaa3adfcbc94fec3aeb9821efb")))
-     (sha256 (base32 "1y4xrd5bb2kiysdxqjpr537psj214ydldr1k4313c36iidl9r9ql"))))
+           (commit "d36201f98b47c7bfc6a9892d64457781e1d89218")))
+     (sha256 (base32 "19h7an01vp9fn154qmmrw0gsx7i7qw7kw7jyyjf93hgj7746xl6g"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/kostafey/organic-green-theme")
    (synopsis "Light green color theme")
@@ -95525,14 +95527,14 @@
 (define-public emacs-slime
   (package
    (name "emacs-slime")
-   (version "20261221.2000")
+   (version "20261222.1432")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/slime/slime.git")
-           (commit "db3ab6d9e3384157a6ef2aeeb125518a0ade40ec")))
-     (sha256 (base32 "0rjmqq0l6vs6569nd2m37xkxvl0wx7jg1piw8b6f51kaczzda33f"))))
+           (commit "475d28a154aae6d9d2f7d0f04208c5c87b9186ee")))
+     (sha256 (base32 "1vrp57h3r51kjg1cshk7l57jmyxwl5v4kzbk70mmam6jcs0n1gb6"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-macrostep))
    (arguments
@@ -98797,14 +98799,14 @@
 (define-public emacs-stgit
   (package
    (name "emacs-stgit")
-   (version "20261012.259")
+   (version "20261222.513")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/stacked-git/stgit.git")
-           (commit "b284e3826e0314693e2f61039b9167ce1b2d7e1d")))
-     (sha256 (base32 "0kixbcjmaf3vkx56hjy72g82g8apvvak9kgpzwj2ip6vzlakbsyg"))))
+           (commit "1597000bd59461b189dff99faa40c884cf7c2391")))
+     (sha256 (base32 "0w55raqw5jxzp15lr5m08kisq498ky64q5762khw9pxw4dy0zaf2"))))
    (build-system melpa-build-system)
    (arguments '(#:files ("contrib/stgit.el")))
    (home-page "http://stacked-git.github.io")
@@ -105370,14 +105372,14 @@
 (define-public emacs-typst-overlay
   (package
    (name "emacs-typst-overlay")
-   (version "20261221.2336")
+   (version "20261222.1057")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/hesampakdaman/typst-overlay.git")
-           (commit "b2f5e0a83bda1155c09d120d31efd6a2e5ad625b")))
-     (sha256 (base32 "0cv9kibqf31slkb7irjdvwq9m5lpq7knk0fl7yiypgr7bc4dzgjp"))))
+           (commit "4fd33fb48055bdc26a1b3ad4b9a30cc4812d2228")))
+     (sha256 (base32 "05c2ig0j3klybqkncfmc41qvvb91w0n62rii31mxnns32ppq1ya1"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/hesampakdaman/typst-overlay")
    (synopsis "Overlay Typst equations")
@@ -107416,14 +107418,14 @@
 (define-public emacs-verilog-ts-mode
   (package
    (name "emacs-verilog-ts-mode")
-   (version "20261116.2329")
+   (version "20261222.1128")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/gmlarumbe/verilog-ts-mode.git")
-           (commit "d6c46e2cb75c470a28079a29d418a586971de832")))
-     (sha256 (base32 "0n7qw85y9lxm6psw582ssdqdf4q3v5m6mnx15li0512f3gqivaxg"))))
+           (commit "a6b15359488589fa328c99b7b7e18a0550e6589b")))
+     (sha256 (base32 "140ch5sr422p3hprkzash5qb56dmifdvcbhbm7d2q129k24hch41"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/gmlarumbe/verilog-ts-mode")
    (synopsis "Verilog Tree-sitter major mode")
@@ -107626,14 +107628,14 @@
 (define-public emacs-vhdl-ts-mode
   (package
    (name "emacs-vhdl-ts-mode")
-   (version "20261114.1648")
+   (version "20261222.1134")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/gmlarumbe/vhdl-ts-mode.git")
-           (commit "e4368a8815956c3bc4e6b332d018f81f301353b9")))
-     (sha256 (base32 "1yhcamcn6fw18lncb9rhi2rm9an2c7lswjwz721jmjbmhkilzv7f"))))
+           (commit "ee6355a5f4d76e64ecd53ebeae637a87cd2b11a2")))
+     (sha256 (base32 "0mwiflnzhrrvxb4b9r0ib8s6mh5mvg73pcvn7iyx212pznkniqqs"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/gmlarumbe/vhdl-ts-mode")
    (synopsis "VHDL Tree-sitter major mode")
