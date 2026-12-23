@@ -1694,14 +1694,14 @@
 (define-public emacs-agent-shell
   (package
    (name "emacs-agent-shell")
-   (version "20261223.800")
+   (version "20261223.1819")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/xenodium/agent-shell.git")
-           (commit "9e8538df78865a07a21131a401e0e5ff662e4804")))
-     (sha256 (base32 "0sc2gs6d95vkz952apwnvl4vvpiq26dw1z68j4k39fg7adyz0mg3"))))
+           (commit "f514d2b022195d5e9d8ab8d8f905ac5a9f4e8fb0")))
+     (sha256 (base32 "13px7n17psbmqc9gq9qv62x10qasclxsz8asg6f0nd85qvp3kipz"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-shell-maker emacs-acp))
    (home-page "https://github.com/xenodium/agent-shell")
@@ -22758,14 +22758,14 @@
 (define-public emacs-doom-modeline
   (package
    (name "emacs-doom-modeline")
-   (version "20261220.1338")
+   (version "20261223.1200")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/seagle0128/doom-modeline.git")
-           (commit "469c15141972265618c9bd403e9c41d37f886723")))
-     (sha256 (base32 "0cg6gczvzygp629biv8q229x75sx8qi4xgwflkxzhqimh4ix4ik1"))))
+           (commit "4d89986ad13da41f1d73a0cfbfae4c1551c50cbe")))
+     (sha256 (base32 "1cpr67vvlw933vhclmnspdg0x9q9cgvh8hh4sh587kyk0jh2c825"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-compat emacs-nerd-icons emacs-shrink-path emacs-timeout))
@@ -24363,14 +24363,14 @@
 (define-public emacs-eca
   (package
    (name "emacs-eca")
-   (version "20261223.1142")
+   (version "20261223.1757")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/editor-code-assistant/eca-emacs.git")
-           (commit "26efea830bec9e0b21729630d84248e63360c4c4")))
-     (sha256 (base32 "03whliinwmv1d468nzg33fwmcaca3478xq6f7qwm4591pnbbfk4q"))))
+           (commit "f0056c90be3692b719e166ea1abfd3324f31deeb")))
+     (sha256 (base32 "14f9dbi65z5cx1snyb5nhp4gwdgbqxmpacg9255rl9dyink6fxp1"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-dash emacs-s emacs-f emacs-markdown-mode emacs-compat))
@@ -25093,6 +25093,24 @@
     "https://github.com/egisatoshi/egison/blob/master/emacs/egison-mode.el")
    (synopsis "Egison editing mode")
    (description "Documentation at https://melpa.org/#/egison-mode")
+   (license #f)))
+
+(define-public emacs-eglot-csharp
+  (package
+   (name "emacs-eglot-csharp")
+   (version "20261222.1205")
+   (source
+    (origin
+     (method git-fetch)
+     (uri (git-reference
+           (url "https://github.com/razzmatazz/eglot-csharp.git")
+           (commit "9fc0d5e9978a37862b4453d1cbbd0c1707033226")))
+     (sha256 (base32 "1xbfbskxmnin9gflx41igzybqzyfpjwqdn4nq2kynwy96g5qy7a6"))))
+   (build-system melpa-build-system)
+   (propagated-inputs (list emacs-web-mode))
+   (home-page "https://github.com/razzmatazz/eglot-csharp")
+   (synopsis "C# extension for the eglot LSP client")
+   (description "Documentation at https://melpa.org/#/eglot-csharp")
    (license #f)))
 
 (define-public emacs-eglot-fsharp
@@ -31328,14 +31346,14 @@
 (define-public emacs-evil-nerd-commenter
   (package
    (name "emacs-evil-nerd-commenter")
-   (version "20261221.431")
+   (version "20261223.1326")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/redguardtoo/evil-nerd-commenter.git")
-           (commit "b57b7e8d8548095231397b30e9aaac22d8c65d93")))
-     (sha256 (base32 "1ljqqwxvfmzcqq1b2aiplcg1grfbpyp8ka2hlnrg7960l0vafi7w"))))
+           (commit "4229e96282260d32b803259f85b33d697200d785")))
+     (sha256 (base32 "0m2gizhm7lvyglgz7mgx9gx4z5jyfha8fqhwyyk4l5cklg8nya68"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/redguardtoo/evil-nerd-commenter")
    (synopsis "Comment/uncomment lines efficiently. Like Nerd Commenter in Vim")
@@ -32880,14 +32898,14 @@
 (define-public emacs-f90-ts-mode
   (package
    (name "emacs-f90-ts-mode")
-   (version "20261221.1837")
+   (version "20261223.1838")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/mscfd/emacs-f90-ts-mode.git")
-           (commit "bf214145c3f59f7930befa891237cfa637818665")))
-     (sha256 (base32 "08vz62pgg138sgqlzhia139fwv0f8xnh46amlpixy6lvazbxfp98"))))
+           (commit "08d34a37d2e8908dc326ef1d6e972a92a433ebf3")))
+     (sha256 (base32 "0j4rrn3b2fksickfy3f95gg4flnmx2s7wayp7bmkyvf7xs9x1lac"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/mscfd/emacs-f90-ts-mode")
    (synopsis "Tree-sitter based Fortran 90 mode")
@@ -70759,14 +70777,14 @@
 (define-public emacs-nucleo-completion
   (package
    (name "emacs-nucleo-completion")
-   (version "20261220.1352")
+   (version "20261223.1455")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/kn66/nucleo-completion.el.git")
-           (commit "902a1f10d27fbbd75d3198b4a110d5a959387e8e")))
-     (sha256 (base32 "132n2adjpdd2r4zhig4fv39w0j2yg0fzv1idb6d5hlvm5s2lr17r"))))
+           (commit "b02845e9f633b2364da3c22466db624c51c938b9")))
+     (sha256 (base32 "0262fmplbfab8dqfqmh0x2c0a17gh2q991qcls58k5ais2shv8qs"))))
    (build-system melpa-build-system)
    (arguments
     '(#:files ("nucleo-completion.el" "src" "Cargo.toml" "Cargo.lock")))
@@ -106291,14 +106309,14 @@
 (define-public emacs-unison-ts-mode
   (package
    (name "emacs-unison-ts-mode")
-   (version "20261112.636")
+   (version "20261223.1311")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/fmguerreiro/unison-ts-mode.git")
-           (commit "08b47a04cee62b440a680e614febf1e1d1576e06")))
-     (sha256 (base32 "06rs6akbpxna6c8vphd6x91rbb9mls7qxgcnari82f2mkprs3ks3"))))
+           (commit "c958bdd8eef5d04b5212e919d1ec9aee6db18e0b")))
+     (sha256 (base32 "0yi1xih1wg3ka34wgydcndzfpblcz2xkvp8xxrpdjzqljnqwyb24"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/fmguerreiro/unison-ts-mode")
    (synopsis "Tree-sitter support for Unison")
