@@ -1694,14 +1694,14 @@
 (define-public emacs-agent-shell
   (package
    (name "emacs-agent-shell")
-   (version "20261222.2251")
+   (version "20261223.800")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/xenodium/agent-shell.git")
-           (commit "b5cc0d75d5a5194998a60f3c92a5edcbaaf5e58f")))
-     (sha256 (base32 "00b5kkdvvx00g8gzd9kqgp06zl76wskx6ad0a40ygvv1hli1jg6s"))))
+           (commit "9e8538df78865a07a21131a401e0e5ff662e4804")))
+     (sha256 (base32 "0sc2gs6d95vkz952apwnvl4vvpiq26dw1z68j4k39fg7adyz0mg3"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-shell-maker emacs-acp))
    (home-page "https://github.com/xenodium/agent-shell")
@@ -3813,6 +3813,23 @@
    (home-page "https://github.com/fizban007/arxiv-mode")
    (synopsis "Read and search for articles on arXiv.org")
    (description "Documentation at https://melpa.org/#/arxiv-mode")
+   (license #f)))
+
+(define-public emacs-as-org
+  (package
+   (name "emacs-as-org")
+   (version "20261222.1935")
+   (source
+    (origin
+     (method git-fetch)
+     (uri (git-reference
+           (url "https://github.com/agzam/as-org.el.git")
+           (commit "e574fd8d51743dcbcffe134e3e21398264c081a1")))
+     (sha256 (base32 "01myy6xs8kh872miy8vzdjrq7yanms0ky6ar0ir4sz7mgxz554kk"))))
+   (build-system melpa-build-system)
+   (home-page "https://github.com/agzam/as-org.el")
+   (synopsis "Edit Markdown as Org and Org as Markdown")
+   (description "Documentation at https://melpa.org/#/as-org")
    (license #f)))
 
 (define-public emacs-ascii-table
@@ -8181,14 +8198,14 @@
 (define-public emacs-bray
   (package
    (name "emacs-bray")
-   (version "20260108.326")
+   (version "20261223.714")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/ideasman42/emacs-bray.git")
-           (commit "ad06429ac60a5e90e2c2de6ea24ec561cecfb2d0")))
-     (sha256 (base32 "05v26sa59ya0713w10hirqckdc28dn8hxkc0zj148djc5kcbk256"))))
+           (commit "5ecc5af59d07b78f21f809b530e2415c97eba4cd")))
+     (sha256 (base32 "1y77m0a4hk6dv01syc0ccapbn0iavk9g1mfymr3ik1ddwn0b19yr"))))
    (build-system melpa-build-system)
    (home-page "https://codeberg.org/ideasman42/emacs-bray")
    (synopsis "Lightweight modal editing")
@@ -11235,14 +11252,14 @@
 (define-public emacs-cider
   (package
    (name "emacs-cider")
-   (version "20261222.1523")
+   (version "20261223.604")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/clojure-emacs/cider.git")
-           (commit "2d29fc285259e684e11de139bf21cadb624b2558")))
-     (sha256 (base32 "04jvwxsx5il2vcavyjyd9rdpyzgpbcsn2lp5z78kn6ca380n02pb"))))
+           (commit "ac71979cd278429537f5edcbcbbbac52541b0080")))
+     (sha256 (base32 "012cnj045xv0ihgrpyjq6xx2mdzdznnrajcn096kphlg3anx7hbc"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-clojure-mode
@@ -12612,14 +12629,14 @@
 (define-public emacs-clutch
   (package
    (name "emacs-clutch")
-   (version "20261216.712")
+   (version "20261223.546")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/LuciusChen/clutch.git")
-           (commit "b11a696595552bf766a5b1652fbb9568d68b5f14")))
-     (sha256 (base32 "0l075g0qw4yxp4cvyvlfmixslhby9ail9wxc8hidpkapy2pd82ms"))))
+           (commit "e836078698b6964e230277a2f8e45f7cc3bd69e3")))
+     (sha256 (base32 "0plr4z5rkj8hrxsgv7g3i6lq4i6qvy66vbfs7fh6sl7bhqqrsrxx"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/LuciusChen/clutch")
    (synopsis "Interactive database client")
@@ -15791,6 +15808,25 @@
    (home-page "https://github.com/agzam/consult-hn")
    (synopsis "Hacker News search with Consult")
    (description "Documentation at https://melpa.org/#/consult-hn")
+   (license #f)))
+
+(define-public emacs-consult-jj
+  (package
+   (name "emacs-consult-jj")
+   (version "20261222.2116")
+   (source
+    (origin
+     (method git-fetch)
+     (uri (git-reference
+           (url "https://github.com/lanceberge/consult-jj.git")
+           (commit "d175c4b55d3c1b7aa848589f307987331b61b97c")))
+     (sha256 (base32 "015j23h7nb1vdqib6n2ky1pb98zk95mblr6mrfp92w0cx4m4nykd"))))
+   (build-system melpa-build-system)
+   (propagated-inputs (list emacs-consult))
+   (arguments '(#:files (:defaults "extensions/consult-jj-*.el")))
+   (home-page "https://github.com/lanceberge/consult-jj")
+   (synopsis "Browse Jujutsu changes with Consult")
+   (description "Documentation at https://melpa.org/#/consult-jj")
    (license #f)))
 
 (define-public emacs-consult-ls-git
@@ -19519,14 +19555,14 @@
 (define-public emacs-default-font-presets
   (package
    (name "emacs-default-font-presets")
-   (version "20260505.1159")
+   (version "20261223.815")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/ideasman42/emacs-default-font-presets.git")
-           (commit "43e778da6ef468e187743f009e14270875bc312e")))
-     (sha256 (base32 "0p81fhmcp7m7z52i34j6hcz85pmx0xmgz9w3x9pk0rzkb9096c80"))))
+           (commit "7e343ea5b2486ca01cc0b37fbbd5868e1183d56b")))
+     (sha256 (base32 "126r0flwqqk4a8q9jh1qgzzvrmq1srfxwrlc4xslx23p3r9g3037"))))
    (build-system melpa-build-system)
    (home-page "https://codeberg.org/ideasman42/emacs-default-font-presets")
    (synopsis "Support selecting fonts from a list of presets")
@@ -24327,14 +24363,14 @@
 (define-public emacs-eca
   (package
    (name "emacs-eca")
-   (version "20261222.1815")
+   (version "20261223.1142")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/editor-code-assistant/eca-emacs.git")
-           (commit "1a28386f5d8336b8a3a8321c3f5511ea394ba6f3")))
-     (sha256 (base32 "15903y0c7wzg39gd2c4l55m85k9ph1j837k6jgq6gj9sggnwg0hg"))))
+           (commit "26efea830bec9e0b21729630d84248e63360c4c4")))
+     (sha256 (base32 "03whliinwmv1d468nzg33fwmcaca3478xq6f7qwm4591pnbbfk4q"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-dash emacs-s emacs-f emacs-markdown-mode emacs-compat))
@@ -33323,6 +33359,24 @@
    (home-page "https://github.com/yqrashawn/fd-dired")
    (synopsis "Find-dired alternative using fd")
    (description "Documentation at https://melpa.org/#/fd-dired")
+   (license #f)))
+
+(define-public emacs-fd-fairy
+  (package
+   (name "emacs-fd-fairy")
+   (version "20261221.643")
+   (source
+    (origin
+     (method git-fetch)
+     (uri (git-reference
+           (url "https://git.gay/agnes-li/fd-fairy.git")
+           (commit "6fe14f9b87a687e213abe73b9e9b8322fc82f6e9")))
+     (sha256 (base32 "1crj1ib0bkcpp2ksv5772d6k7vawkvcqpk6j00f6977f45pb6abf"))))
+   (build-system melpa-build-system)
+   (arguments '(#:files (:defaults "Cargo.toml" "Cargo.lock" "src")))
+   (home-page "https://git.gay/agnes-li/fd-fairy")
+   (synopsis "AF_UNIX processes with SCM_RIGHTS fd passing")
+   (description "Documentation at https://melpa.org/#/fd-fairy")
    (license #f)))
 
 (define-public emacs-feature-mode
@@ -46035,14 +46089,14 @@
 (define-public emacs-helm-core
   (package
    (name "emacs-helm-core")
-   (version "20261218.639")
+   (version "20261221.817")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/emacs-helm/helm.git")
-           (commit "711a9f84071f6f4d3021ea244ceabff308aa0167")))
-     (sha256 (base32 "1pigjfvsjinpspr5cnxmrqvc8fkc3k9f6zaa4d0n10ihphy00dv6"))))
+           (commit "048427169902cbf023fb7fc7d1d67579a31d6c50")))
+     (sha256 (base32 "1m6angc25pv8xxai54ga6cghsfj96gbb7rcg7mqagc0f8807l31h"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-async))
    (arguments
@@ -48610,6 +48664,24 @@
    (description "Documentation at https://melpa.org/#/hexo")
    (license #f)))
 
+(define-public emacs-hey
+  (package
+   (name "emacs-hey")
+   (version "20261217.1219")
+   (source
+    (origin
+     (method git-fetch)
+     (uri (git-reference
+           (url "https://github.com/codingquark/hey.el.git")
+           (commit "cdc91576682a40a259f3f71a2432dda939e9d1f9")))
+     (sha256 (base32 "1nj0ayb70gqk0drlasj8c87ig5fmiiynp545ry9fs9is1c0cgi2d"))))
+   (build-system melpa-build-system)
+   (propagated-inputs (list emacs-markdown-mode))
+   (home-page "https://github.com/codingquark/hey.el")
+   (synopsis "Read HEY mail through the official CLI")
+   (description "Documentation at https://melpa.org/#/hey")
+   (license #f)))
+
 (define-public emacs-hfst-mode
   (package
    (name "emacs-hfst-mode")
@@ -49478,14 +49550,14 @@
 (define-public emacs-hl-prog-extra
   (package
    (name "emacs-hl-prog-extra")
-   (version "20260810.948")
+   (version "20261223.444")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/ideasman42/emacs-hl-prog-extra.git")
-           (commit "2896595512b4e0fe36f915227bd5db4d158cc658")))
-     (sha256 (base32 "0qhch6x4gqax256sf5x3p4vlkanwkz28p0nb741m0cp9zv8jq8v9"))))
+           (commit "6da7de3388e3eac84074b3bb6f9f4980e4856761")))
+     (sha256 (base32 "0hgxah5dmc4ln8gfspzq7m8smw6nppn4qqam1hf61sljrplran6w"))))
    (build-system melpa-build-system)
    (home-page "https://codeberg.org/ideasman42/emacs-hl-prog-extra")
    (synopsis "Customizable highlighting for source-code")
@@ -51442,6 +51514,24 @@
    (home-page "unspecified")
    (synopsis "Control Integrative Genomic Viewer within Emacs")
    (description "Documentation at https://melpa.org/#/igv")
+   (license #f)))
+
+(define-public emacs-ilist-plus
+  (package
+   (name "emacs-ilist-plus")
+   (version "20261223.700")
+   (source
+    (origin
+     (method git-fetch)
+     (uri (git-reference
+           (url "https://github.com/benleis1/ilist-plus.git")
+           (commit "b204292d8f05c42d5f1952520d60ee784418a947")))
+     (sha256 (base32 "0zym51ipp6wzrnfki0ff2sk5p1pjhyf2yj94dsmp26vlc7ax0v9j"))))
+   (build-system melpa-build-system)
+   (arguments '(#:files ("ilist-plus.el")))
+   (home-page "https://github.com/benleis1/ilist-plus")
+   (synopsis "Rich outline sidebar driven off of imenu")
+   (description "Documentation at https://melpa.org/#/ilist-plus")
    (license #f)))
 
 (define-public emacs-image+
@@ -62270,14 +62360,14 @@
 (define-public emacs-magit-commit-mark
   (package
    (name "emacs-magit-commit-mark")
-   (version "20261025.430")
+   (version "20261223.714")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/ideasman42/emacs-magit-commit-mark.git")
-           (commit "80c5c0413aa8f94563a19409743eca4dcf78b48c")))
-     (sha256 (base32 "10jqqdpf5wib5s96dbqy50q6k0j2ic3i1rbx7r9drcvywanvxxpp"))))
+           (commit "03a62ce37f255cb3634d508a516363c0eac4398c")))
+     (sha256 (base32 "0w4yirdpaqhxbxisib82dvnzqb3j36203d6ik53zy3cm34jn56gd"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-magit))
    (home-page "https://codeberg.org/ideasman42/emacs-magit-commit-mark")
@@ -63944,6 +64034,23 @@
    (description "Documentation at https://melpa.org/#/math-tex-convert")
    (license #f)))
 
+(define-public emacs-mathjax-preview
+  (package
+   (name "emacs-mathjax-preview")
+   (version "20261215.1039")
+   (source
+    (origin
+     (method git-fetch)
+     (uri (git-reference
+           (url "https://github.com/ntalbs/mathjax-preview.git")
+           (commit "1d0efa6b41a437232dc73c8b6d4bce0d959b3a4b")))
+     (sha256 (base32 "05jb7ra1ia0793swyaaqcllf6749fx8la5ag63h2x5n5jla1nxxa"))))
+   (build-system melpa-build-system)
+   (home-page "https://github.com/ntalbs/mathjax-preview")
+   (synopsis "Render MathJax expressions to SVG")
+   (description "Documentation at https://melpa.org/#/mathjax-preview")
+   (license #f)))
+
 (define-public emacs-mathprog-ts-mode
   (package
    (name "emacs-mathprog-ts-mode")
@@ -64271,6 +64378,23 @@
    (description "Documentation at https://melpa.org/#/mdired")
    (license #f)))
 
+(define-public emacs-mdview
+  (package
+   (name "emacs-mdview")
+   (version "20261220.1759")
+   (source
+    (origin
+     (method git-fetch)
+     (uri (git-reference
+           (url "https://github.com/vzaliva/mdview.git")
+           (commit "abae1a1a97b777355639aaf7357fecc3291829af")))
+     (sha256 (base32 "0vr5729a4ib1b2dz63ihv8q02ipiwi8qwi1w98mk64xg30sblxdi"))))
+   (build-system melpa-build-system)
+   (home-page "https://github.com/vzaliva/mdview")
+   (synopsis "Render Markdown in the style of Frogmouth")
+   (description "Documentation at https://melpa.org/#/mdview")
+   (license #f)))
+
 (define-public emacs-media-progress
   (package
    (name "emacs-media-progress")
@@ -64364,13 +64488,13 @@
 (define-public emacs-meep
   (package
    (name "emacs-meep")
-   (version "20261221.2337")
+   (version "20261223.455")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/ideasman42/emacs-meep.git")
-           (commit "3fce7ad7fa325476abf4806c67177d14ca9c7b21")))
+           (commit "cb6bc906eb7c86b33a88eb0333ae0b116baa1a1a")))
      (sha256 (base32 "01pa6k60481xxzlig0fjk1frsgdc63q16lmz1faz61d88imffgvh"))))
    (build-system melpa-build-system)
    (home-page "https://codeberg.org/ideasman42/emacs-meep")
@@ -64533,6 +64657,24 @@
    (home-page "https://www.github.com/DogLooksGood/meow")
    (synopsis "Yet Another modal editing")
    (description "Documentation at https://melpa.org/#/meow")
+   (license #f)))
+
+(define-public emacs-meow-ghostel
+  (package
+   (name "emacs-meow-ghostel")
+   (version "20261213.2217")
+   (source
+    (origin
+     (method git-fetch)
+     (uri (git-reference
+           (url "https://github.com/dakra/meow-ghostel.git")
+           (commit "4112e6839c0044b2cfedbc81e1ca1693c4c4f255")))
+     (sha256 (base32 "1iffddq46qjw6mk2asj70dqaq3dr8dckdsxjisgicinnvdj7qd6j"))))
+   (build-system melpa-build-system)
+   (propagated-inputs (list emacs-meow emacs-ghostel))
+   (home-page "https://github.com/dakra/meow-ghostel")
+   (synopsis "Meow integration for ghostel")
+   (description "Documentation at https://melpa.org/#/meow-ghostel")
    (license #f)))
 
 (define-public emacs-meow-tree-sitter
@@ -66449,14 +66591,14 @@
 (define-public emacs-mono-complete
   (package
    (name "emacs-mono-complete")
-   (version "20260815.421")
+   (version "20261223.714")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/ideasman42/emacs-mono-complete.git")
-           (commit "c3e9163d4945b73b1563fac35dce2f3804273d79")))
-     (sha256 (base32 "061wx87p429csqxaghkq2p9b8m41b4izxq63gbpq9ffl8s549wrk"))))
+           (commit "e3f0f53d21b9527dca547d53b371ea6fb8f556ed")))
+     (sha256 (base32 "10v407y10qylyvacy22pk9zvcdihrsx305l79g41yg146hy0pidw"))))
    (build-system melpa-build-system)
    (arguments '(#:files (:defaults "mono-complete-backend-word-predict.py")))
    (home-page "https://codeberg.org/ideasman42/emacs-mono-complete")
@@ -73881,6 +74023,24 @@
    (home-page "https://github.com/jonnay/org-beautify-theme")
    (synopsis "A sub-theme to make org-mode more beautiful")
    (description "Documentation at https://melpa.org/#/org-beautify-theme")
+   (license #f)))
+
+(define-public emacs-org-better-agenda
+  (package
+   (name "emacs-org-better-agenda")
+   (version "20261222.1835")
+   (source
+    (origin
+     (method git-fetch)
+     (uri (git-reference
+           (url "https://github.com/Jovlang/org-better-agenda.git")
+           (commit "89cb0ce31d3dce1448fcb3d1d327b64da202a8aa")))
+     (sha256 (base32 "0jagnmqn97sq8z35v6fv59vsjyv9841sxnhhm5k3bs6r1jqs7ddv"))))
+   (build-system melpa-build-system)
+   (arguments '(#:files ("org-better-agenda.el")))
+   (home-page "https://github.com/Jovlang/org-better-agenda")
+   (synopsis "Custom org-agenda view")
+   (description "Documentation at https://melpa.org/#/org-better-agenda")
    (license #f)))
 
 (define-public emacs-org-board
@@ -86886,14 +87046,14 @@
 (define-public emacs-pygn-mode
   (package
    (name "emacs-pygn-mode")
-   (version "20260605.1055")
+   (version "20261223.453")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/dwcoates/pygn-mode.git")
-           (commit "cb48544d9f2ebbac556b0a31e3309108d912452b")))
-     (sha256 (base32 "1wvnsy0qhzkfz0rsci4xi2a0a8h04wcdaj9skpv9xai5g8kj5li1"))))
+           (commit "b8e767faee81f2bc30447746397b5214da4e0ed4")))
+     (sha256 (base32 "1zfh8h5smpfypma2w1k0386xx7m7kj079f6ihv734d5bi0nyskc2"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-tree-sitter
@@ -89152,14 +89312,14 @@
 (define-public emacs-recomplete
   (package
    (name "emacs-recomplete")
-   (version "20260504.1201")
+   (version "20261223.726")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/ideasman42/emacs-recomplete.git")
-           (commit "d8e2b35a65910fee40cebee39153c1e6bc462cc1")))
-     (sha256 (base32 "09kkh842ypi89l6r3qa5f1xx9985nvas22687fyv607ja4iyp9yz"))))
+           (commit "0e634e4bd9019bcb5186acea7f9fb00347629b89")))
+     (sha256 (base32 "0iq87rkw351lllrkvhbyz1m0vnlx0752npw6bm3gpnccbsjkmzm0"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-with-command-redo))
    (home-page "https://codeberg.org/ideasman42/emacs-recomplete")
@@ -105754,14 +105914,14 @@
 (define-public emacs-undo-fu
   (package
    (name "emacs-undo-fu")
-   (version "20261022.2254")
+   (version "20261223.726")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/ideasman42/emacs-undo-fu.git")
-           (commit "005ce713932d46f305cfe36e8ae7aaa96aa63e66")))
-     (sha256 (base32 "18wji6h105c1i9zcifgryh2rcbqk741a13719mjklaw8q9zbbim3"))))
+           (commit "7803f4151d30a29dbba945edb6516e0c5540570e")))
+     (sha256 (base32 "0zl820xm770mwlqyyq9lfxf7af3qzs3qinypb6gjiqh1lk8apgx1"))))
    (build-system melpa-build-system)
    (home-page "https://codeberg.org/ideasman42/emacs-undo-fu")
    (synopsis "Undo helper with redo")
@@ -111388,14 +111548,14 @@
 (define-public emacs-xref-rst
   (package
    (name "emacs-xref-rst")
-   (version "20261027.729")
+   (version "20261223.714")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/ideasman42/emacs-xref-rst.git")
-           (commit "a35a6f0bd10260148830e6e4ebb4596131461257")))
-     (sha256 (base32 "18vfn10qfg0g4c50ikmbmmzk6rbqfamvagdvk9n3d35dj3286fmk"))))
+           (commit "7d441eb244e34c91609fc417e2474b51b5704f80")))
+     (sha256 (base32 "02lyqv2h9pfv30ljv9mp73sv6bz5cx60birmimkai9ciijjci71s"))))
    (build-system melpa-build-system)
    (home-page "https://codeberg.org/ideasman42/emacs-xref-rst")
    (synopsis "Lookup reStructuredText symbols")
