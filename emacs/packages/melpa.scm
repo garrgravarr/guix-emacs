@@ -4252,14 +4252,14 @@
 (define-public emacs-atom-one-dark-theme
   (package
    (name "emacs-atom-one-dark-theme")
-   (version "20260821.352")
+   (version "20261225.42")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/jonathanchu/atom-one-dark-theme.git")
-           (commit "7f81ce5c227cbbafedf5d518fd20d92d8bdc9969")))
-     (sha256 (base32 "08azf6yav9ksck4zzryrvmk0aa1hqkpnp3m260vzsdbndvzm68f8"))))
+           (commit "343254ce4a8c3226d6554e1322068e216daa0697")))
+     (sha256 (base32 "06ryhcg9f0grw9r3126ivxxc1nh77gzbnrj4xbfaclr1zngr9lir"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/jonathanchu/atom-one-dark-theme")
    (synopsis "Atom One Dark color theme")
@@ -10994,14 +10994,14 @@
 (define-public emacs-chirp
   (package
    (name "emacs-chirp")
-   (version "20261217.1125")
+   (version "20261225.122")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/LuciusChen/chirp.git")
-           (commit "be327a637b44085216dea1c1fc6aff2dd9f46de2")))
-     (sha256 (base32 "0isnlxf4643m1f83jgxr448ypvqsb930zn4c3mv18y29r2lg5m1a"))))
+           (commit "b6957d8e4cbb82a502111afb271b698b6e88731e")))
+     (sha256 (base32 "1d5xhndgcqicrmfcmqkdrszmf9fcfzqlgj3fq4fh05k0xaknnqlv"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/LuciusChen/chirp")
    (synopsis "Browse X timelines")
@@ -11252,7 +11252,7 @@
 (define-public emacs-cider
   (package
    (name "emacs-cider")
-   (version "20261223.2059")
+   (version "20261224.1941")
    (source
     (origin
      (method git-fetch)
@@ -47638,14 +47638,14 @@
 (define-public emacs-helm-projectile
   (package
    (name "emacs-helm-projectile")
-   (version "20260724.27")
+   (version "20261224.1237")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/bbatsov/helm-projectile.git")
-           (commit "4dae1d072cc2650749846cfcab1f60686471cc45")))
-     (sha256 (base32 "1smcgv7g94g3aksm089c555mjwhnbfdw2qb586v37xzm6jxfsb6n"))))
+           (commit "7cdef151f6ad66fc1ddc24c019c8ec902dbd4f3b")))
+     (sha256 (base32 "0a2jyw1v7qhlv9h8psl4sx787hpdkaka69lzr9g0398wizr16gyg"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-helm emacs-projectile))
    (home-page "https://github.com/bbatsov/helm-projectile")
@@ -60622,14 +60622,14 @@
 (define-public emacs-loco
   (package
    (name "emacs-loco")
-   (version "20250917.1458")
+   (version "20261224.1952")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/csmclaren/loco.git")
-           (commit "eb9f89221d10b946482a79493d63a6fac15fb9fc")))
-     (sha256 (base32 "1g9nqyvgkf2k6qzssafc0w1k935hmzvs512080wpv80jgqx0nd34"))))
+           (commit "e9fecad7a73407eabd1e8acf3db3365b0fd92a05")))
+     (sha256 (base32 "1a54i0w11mhlsp44n8gvgybay229wjqpp5hl2sdh19kf0kr22n5n"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/csmclaren/loco")
    (synopsis "Enter complex key sequences with ease!")
@@ -62467,14 +62467,14 @@
 (define-public emacs-magit-gh
   (package
    (name "emacs-magit-gh")
-   (version "20261224.23")
+   (version "20261224.2339")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/jonathanchu/magit-gh.git")
-           (commit "5aca10c9bcc62eed0b2d39cf5a70161ac807e303")))
-     (sha256 (base32 "13a0h87gp1cjl04s1vpyyl59xpfp3v2z983sml97vk726vlh5iwl"))))
+           (commit "464972e83acf78826dbb329c2251ac9d94549f29")))
+     (sha256 (base32 "1fvpczf85v900z3frl953pz0i9mfd0wvrch9prb25k72x0f02i0q"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-magit))
    (home-page "https://github.com/jonathanchu/magit-gh")
@@ -83624,14 +83624,14 @@
 (define-public emacs-po-mode
   (package
    (name "emacs-po-mode")
-   (version "20261114.1902")
+   (version "20261224.2343")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://git.savannah.gnu.org/git/gettext/po-mode.git")
-           (commit "be0c57e778fe90e71abe6a7e68d8961fa1782a97")))
-     (sha256 (base32 "0y0wqkds0iyxlyl256znpcp2divd1y0pywxki7kdmg6yjwl5jzsy"))))
+           (commit "edd2924f3757ce2e11e1e86b1ea23e171750a3c6")))
+     (sha256 (base32 "0gfzxjbqirnvrr7xz1m0rxki1fgrz0vvlvriqs2dixrdzhlxs0ry"))))
    (build-system melpa-build-system)
    (home-page "unspecified")
    (synopsis "Major mode for GNU gettext PO files")
