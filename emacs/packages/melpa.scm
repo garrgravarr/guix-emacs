@@ -20283,14 +20283,14 @@
 (define-public emacs-devops
   (package
    (name "emacs-devops")
-   (version "20261224.2022")
+   (version "20261225.1533")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/kpassapk/devops.el.git")
-           (commit "2a64cd084444f0b40116a651bbd455635b97f427")))
-     (sha256 (base32 "1mjj7m7hkwv9hjra66d5jig63f8mm3fb89naw1pnsjbpf76249g9"))))
+           (commit "dce16b98cec363eb40fa5d583fa8f61c9d91556e")))
+     (sha256 (base32 "03v1nh8j290wygqrfa4grg5zgzzw9kzg1g8a9y035jjzvdm9brr4"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/kpassapk/devops.el")
    (synopsis "Infrastructure as an org file")
@@ -25098,14 +25098,14 @@
 (define-public emacs-eglot-csharp
   (package
    (name "emacs-eglot-csharp")
-   (version "20261222.1205")
+   (version "20261225.1722")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/razzmatazz/eglot-csharp.git")
-           (commit "9fc0d5e9978a37862b4453d1cbbd0c1707033226")))
-     (sha256 (base32 "1xbfbskxmnin9gflx41igzybqzyfpjwqdn4nq2kynwy96g5qy7a6"))))
+           (commit "935d776913c7653a2fcc9f4784a494e7cef409b9")))
+     (sha256 (base32 "158g6nr1fqkjnfdnz3w5vj5snr4ywqs6jn7zcmnz1l9ijz31x48c"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-web-mode))
    (home-page "https://github.com/razzmatazz/eglot-csharp")
@@ -52109,14 +52109,14 @@
 (define-public emacs-inf-clojure
   (package
    (name "emacs-inf-clojure")
-   (version "20261218.1000")
+   (version "20261225.1744")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/clojure-emacs/inf-clojure.git")
-           (commit "61f68c3f4d2a1f476febef335b18e76ef831fc71")))
-     (sha256 (base32 "187rsq7ihcwd02hx6avgamsp8szbjnp4h5rjkpp3r2bpzisaxx5m"))))
+           (commit "b33eafb4429eb1882a3aaf51c0257866ef7200f1")))
+     (sha256 (base32 "0kkc4xk9s73634smx6p0rb665gawaplmgfndw7aap9wcy9i8avh1"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-clojure-mode))
    (home-page "https://github.com/clojure-emacs/inf-clojure")
@@ -57198,14 +57198,14 @@
 (define-public emacs-kirigami
   (package
    (name "emacs-kirigami")
-   (version "20261212.1528")
+   (version "20261225.1601")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/jamescherti/kirigami.el.git")
-           (commit "b4b5b512542d5c9d0815ae761f02f33326d9ac9b")))
-     (sha256 (base32 "1mxllv2zfn30ad8xhbpslbwgfjaij8865vzs18q0kma4ryn80bzc"))))
+           (commit "93beb18d3786fc0204830028d0cf3c0578c01fa6")))
+     (sha256 (base32 "0py4n1xl44vdqdzrjx9m2z0nx6f65fdfisnnjrdzv272ym9fppg7"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/jamescherti/kirigami.el")
    (synopsis "A unified method to fold and unfold text")
@@ -74165,14 +74165,14 @@
 (define-public emacs-org-caldav
   (package
    (name "emacs-org-caldav")
-   (version "20261125.354")
+   (version "20261225.1702")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/dengste/org-caldav.git")
-           (commit "da7964cbf063933774adc12e8a6d4931e4f5cbe9")))
-     (sha256 (base32 "1ay6vi14462lmdy6ydd8zb5cqqmx3c69ka1s4as72w1hwgz6i2wy"))))
+           (commit "58192c5913dda8ff37d63d11f5f6fe20a6d9e361")))
+     (sha256 (base32 "0gpmdwidjg49lwjw8f88141nxqf1hrmpx2fz73cli146gfgpa7h8"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/dengste/org-caldav/")
    (synopsis "Sync org files with external calendar through CalDAV")
@@ -78913,14 +78913,14 @@
 (define-public emacs-outline-indent
   (package
    (name "emacs-outline-indent")
-   (version "20261217.500")
+   (version "20261225.1603")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/jamescherti/outline-indent.el.git")
-           (commit "8ac5bf693892b2b2b0af16ef03a45a08c3fdc687")))
-     (sha256 (base32 "09pw5yl7lqin22rg7gz0ibs73p6k7jzccnls7qming8gxsywzmns"))))
+           (commit "50845939b19ed45c335872802e54a358ebe03043")))
+     (sha256 (base32 "0p06gf2p2lqfkapc7bp4xn3r668zlj8s43sfnmxvi59rghav56gi"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-kirigami))
    (home-page "https://github.com/jamescherti/outline-indent.el")
