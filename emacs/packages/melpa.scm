@@ -1694,14 +1694,14 @@
 (define-public emacs-agent-shell
   (package
    (name "emacs-agent-shell")
-   (version "20261228.1844")
+   (version "20261229.2307")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/xenodium/agent-shell.git")
-           (commit "468d3c78958409982fb474b434733ca0ff84ee05")))
-     (sha256 (base32 "1faav354a1q1dq0x80giiwmbylnsp703xaqwqa5idgdzgzjv0574"))))
+           (commit "db128b23482e2cd686a0ae2f2d10cfeccecfefaa")))
+     (sha256 (base32 "0b937f50plx21crh0mljg0vs678c0vxh53w7z3fp9p1rfqm7zia4"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-shell-maker emacs-acp))
    (home-page "https://github.com/xenodium/agent-shell")
@@ -1909,14 +1909,14 @@
 (define-public emacs-ai-code
   (package
    (name "emacs-ai-code")
-   (version "20261228.1813")
+   (version "20261229.2153")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/tninja/ai-code-interface.el.git")
-           (commit "8f2255e97eb62875152886f9e7c2116202bf26bf")))
-     (sha256 (base32 "0h1wqp48y0sfv66kd86wpkxbvq5fcvrlibsrk1byafv5wixsr0pv"))))
+           (commit "e92525b8795d1ba72973f9d75422e01b0a9a56a5")))
+     (sha256 (base32 "14ai23c39zzr8g06bzmdl62z6b50wlv7zxv508args1np76hvqmv"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-magit))
    (arguments '(#:files (:defaults "snippets" ("prompt" "prompt/*.md"))))
@@ -11251,14 +11251,14 @@
 (define-public emacs-cider
   (package
    (name "emacs-cider")
-   (version "20261228.2120")
+   (version "20261229.1658")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/clojure-emacs/cider.git")
-           (commit "14ba24f8a4ba186cc6d3bbe6b45073f6a80ed98e")))
-     (sha256 (base32 "130ias174w6lx4y05gjlmfaxjsgbqpsk4cm0lp8lazn8rhdlwcmx"))))
+           (commit "a2d982c16ca3ed6f4cf6b630f041e6e9dda88324")))
+     (sha256 (base32 "1l24iqjjwbaj6k4nqajps4fqhw611d4pw1ak8k3paar0h1nw4fwc"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-clojure-mode
@@ -11786,14 +11786,14 @@
 (define-public emacs-clatter
   (package
    (name "emacs-clatter")
-   (version "20261228.400")
+   (version "20261229.1746")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/parenworks/clatter.el.git")
-           (commit "780b5d388bad3032d08b36f3e98060f0c48e8b10")))
-     (sha256 (base32 "1sd7a5m1v0mh3kkwcsrl22rsfjaablvy824i6n3sn0cd7wp7r39s"))))
+           (commit "653c86dcc674a1cdb654e79309f600fa86270881")))
+     (sha256 (base32 "1n8y3dz70q60g6ndhcnhdw5s6wiw27w5pgfkavswmpyv2jxscbbx"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/parenworks/clatter.el")
    (synopsis "An IRCv3-compliant IRC client")
@@ -12628,14 +12628,14 @@
 (define-public emacs-clutch
   (package
    (name "emacs-clutch")
-   (version "20261228.635")
+   (version "20261229.1100")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/LuciusChen/clutch.git")
-           (commit "5597fbd7749ee0f58f61460eac98b97713b18f4b")))
-     (sha256 (base32 "0lcf13x8ablhc7d4k0890frg1vxfip9n1lkp2qc2p5r2ybr8y1ia"))))
+           (commit "6f685c51e27f8cafc3d0b0149f69b57c16b832f9")))
+     (sha256 (base32 "1sfjr8k66fv5by9jaa03723sm7n1n7dpw9p57kz4543c4wy6ykp3"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/LuciusChen/clutch")
    (synopsis "Interactive database client")
@@ -17333,17 +17333,17 @@
 (define-public emacs-creamy-theme
   (package
    (name "emacs-creamy-theme")
-   (version "20260130.917")
+   (version "20261230.59")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/smallwat3r/emacs-creamy-theme.git")
-           (commit "d16902a91c28d616d01bb7bcfd7c6248415f5860")))
-     (sha256 (base32 "0i3r58b6pyq2zhpyzkp6yb8rdwh2li1f1scshgz4wydsvsirqal6"))))
+           (commit "7eadcfec4573070deab4de9fdcf54042bb6bc0c9")))
+     (sha256 (base32 "0rqb245ig1dzzhvis1sam6mn2xcy4aksb9h3ia0jvyfhwkc6xjxf"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/smallwat3r/emacs-creamy-theme")
-   (synopsis "A simple creamy theme")
+   (synopsis "Warm, minimal light and dark themes")
    (description "Documentation at https://melpa.org/#/creamy-theme")
    (license #f)))
 
@@ -20206,14 +20206,14 @@
 (define-public emacs-devdocs
   (package
    (name "emacs-devdocs")
-   (version "20261110.2013")
+   (version "20261229.1917")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/astoff/devdocs.el.git")
-           (commit "4b4fa0c97f7bddb1348319bf0fe152211465b189")))
-     (sha256 (base32 "11a1lizvfxqggdf0bqys1fgcl50xvzm5mzqnxgdi2ddzs51l6xhs"))))
+           (commit "6423b8c5eaf9342158574edb406c5dd4c25a8c81")))
+     (sha256 (base32 "0vxjrgbzzhdfvid8c2wpbhkbpd5prml4pyw6l9ihs765n79i59kc"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
    (home-page "https://github.com/astoff/devdocs.el")
@@ -22451,14 +22451,14 @@
 (define-public emacs-docker
   (package
    (name "emacs-docker")
-   (version "20261206.1916")
+   (version "20261229.1929")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/Silex/docker.el.git")
-           (commit "5c2f3ab6c95a7570c34847868f44d85e1f595930")))
-     (sha256 (base32 "0hk93qsn2l7dp4rlc5z4b2qzgd39dbni93nw9jka22ab478xvcry"))))
+           (commit "6922c532463e3c6f74d141453c03daecbff9dceb")))
+     (sha256 (base32 "09w3ry56mi5q0xkrpv417bjrz6dp3qwlf354f3x1y7i0xkajgvih"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-aio emacs-dash emacs-s emacs-tablist))
    (home-page "https://github.com/Silex/docker.el")
@@ -26891,14 +26891,14 @@
 (define-public emacs-ellama
   (package
    (name "emacs-ellama")
-   (version "20261228.2014")
+   (version "20261229.2357")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/s-kostyaev/ellama.git")
-           (commit "3415ed13bad5f6bbe85f5801a179fa1335d1143c")))
-     (sha256 (base32 "00v9i0lhlb9r8s6jn3bzhn76hsqsb35w7d3l4m7p7m43kdwlga7m"))))
+           (commit "344fea6a1f453ea32c387560d5d196d789120d44")))
+     (sha256 (base32 "04hkm7n5dw218pnx3sxk70w4p9nh9v0gadr44yvaj5d31bykjzy0"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-llm emacs-plz emacs-compat emacs-yaml))
    (home-page "https://github.com/s-kostyaev/ellama")
@@ -32854,14 +32854,14 @@
 (define-public emacs-f90-ts-mode
   (package
    (name "emacs-f90-ts-mode")
-   (version "20261223.1838")
+   (version "20261229.1957")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/mscfd/emacs-f90-ts-mode.git")
-           (commit "08d34a37d2e8908dc326ef1d6e972a92a433ebf3")))
-     (sha256 (base32 "0j4rrn3b2fksickfy3f95gg4flnmx2s7wayp7bmkyvf7xs9x1lac"))))
+           (commit "3cd32a937a574eeb0bdb8223465027ae48ff70c1")))
+     (sha256 (base32 "12savwizk1sph7mhn6i0zcy25r4wpm5w9b0phmmhkyhnnqj1xnss"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/mscfd/emacs-f90-ts-mode")
    (synopsis "Tree-sitter based Fortran 90 mode")
@@ -41283,14 +41283,14 @@
 (define-public emacs-github-dark-vscode-theme
   (package
    (name "emacs-github-dark-vscode-theme")
-   (version "20260706.2133")
+   (version "20261229.1713")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/Justintime50/github-dark-vscode-emacs-theme.git")
-           (commit "b3590004a25a279a913168801142d18d2decfde0")))
-     (sha256 (base32 "0pjxpnhanqvjfrpxggcj7njd9wrkh71bay8zr3z3qp6147p77syw"))))
+           (commit "d9fdc9f3659257255fd488ccc64f218ab6d8c663")))
+     (sha256 (base32 "07pb1mccfqi23ffaw0ja5y9sd7g687p5frm6rz2mziwcfhy840ig"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/justintime50/github-dark-vscode-emacs-theme")
    (synopsis "The GitHub Dark Theme from Visual Studio Code")
@@ -45484,14 +45484,14 @@
 (define-public emacs-hel
   (package
    (name "emacs-hel")
-   (version "20261116.626")
+   (version "20261229.1753")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/helheim-emacs/hel.git")
-           (commit "68941b02448175b8da832054f34a515edc563ba0")))
-     (sha256 (base32 "1dfiyrjlaa0p6q8j2ps7hjd5735vzvj33cn79z2k4cjx72g4l53v"))))
+           (commit "461f1e8cedf87e27e5480543c5458c8e7e5c7f86")))
+     (sha256 (base32 "1rlhln821b9w7d78x5zg64jbdzcp8r2q0jf4vr1lxc871vn64a6r"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-dash emacs-avy emacs-pcre2el emacs-ultra-scroll))
@@ -54827,14 +54827,14 @@
 (define-public emacs-jira
   (package
    (name "emacs-jira")
-   (version "20261229.1243")
+   (version "20261229.1824")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/unmonoqueteclea/jira.el.git")
-           (commit "8037aa0a5dd9888c2e807484eda2dec723d8a355")))
-     (sha256 (base32 "08ih3m0v2hr26aszxx8zrc026sihbixg5sap6k16ijacqvbjljl7"))))
+           (commit "24baf727548952154af88fd25b06b11ea8d1f751")))
+     (sha256 (base32 "11q42blyq979rjly59gan1sqzfg5m0nwkyy1z5i0l0z600sls5ql"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-request emacs-tablist emacs-magit-section))
    (home-page "https://github.com/unmonoqueteclea/jira.el")
@@ -60407,14 +60407,14 @@
 (define-public emacs-llm-test
   (package
    (name "emacs-llm-test")
-   (version "20261223.333")
+   (version "20261229.1539")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/ahyatt/llm-test.git")
-           (commit "39e8a27c34ef9a301a1f873406dfa9e217e15a83")))
-     (sha256 (base32 "02q53v8kb57s7hpp9ascm651229yrr4fvcg03gm18j4p09313pkq"))))
+           (commit "266d6b0f6339d863b256cb4e6a9d3feeab69cf7c")))
+     (sha256 (base32 "1qdnb33sma9i8hlnqwpkixavm3jaghjdpd70pv7qxpzqz8rac13h"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-llm emacs-yaml emacs-futur))
    (arguments '(#:files ("llm-test.el")))
@@ -80219,14 +80219,14 @@
 (define-public emacs-package-lint
   (package
    (name "emacs-package-lint")
-   (version "20260903.2119")
+   (version "20261229.1458")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/purcell/package-lint.git")
-           (commit "1865be780a16098f972fef50a52b21ca6ee04df9")))
-     (sha256 (base32 "1kpx81rmxnsnr854f7blb9cw56q7mcj103dmrjmcb142h4p9g99h"))))
+           (commit "8fa9748b0bf9eb6fef3c5350efd045ca2e579ec1")))
+     (sha256 (base32 "12f2fwy5b163z4s6prkmk4cdwwa9ynln0860g5cw188k0x3xy6mf"))))
    (build-system melpa-build-system)
    (arguments '(#:files (:defaults "data" (:exclude "*flymake.el"))))
    (home-page "https://github.com/purcell/package-lint")
@@ -82773,14 +82773,14 @@
 (define-public emacs-pilish
   (package
    (name "emacs-pilish")
-   (version "20261228.1743")
+   (version "20261229.2252")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/dnouri/pilish.git")
-           (commit "2d1fdf7686bc3ac156bd5374f9776ec562aebd01")))
-     (sha256 (base32 "1xspvx5153hn6m40ich35xmy27aghvkic9q3v3hpsw8qzsqajpn0"))))
+           (commit "e1d080ee6c244bacdd4b459bc483ee3ebf5a9987")))
+     (sha256 (base32 "0ji7r2qv6q8mnkknx1qxw1hvm3q2lbai1ad77228wmrdfhw6crah"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-magit-section emacs-md-ts-mode emacs-markdown-table-wrap))
@@ -85639,14 +85639,14 @@
 (define-public emacs-projectile-rails
   (package
    (name "emacs-projectile-rails")
-   (version "20261001.756")
+   (version "20261229.2346")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/Silex/projectile-rails.git")
-           (commit "3b00118bec7e3578e1152e057f324903e7bd7c90")))
-     (sha256 (base32 "0ysw66hmvhm3n6ncizzmqhg4d5ar055cchnzfgd3isklrmnp3q0q"))))
+           (commit "18fee22aa816742aa8db565b694c6e34b86650d7")))
+     (sha256 (base32 "0h18jnxkh2x3xbm3hmxfgj76r4vxk71yj8axaf09gsflavhkm290"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-projectile
@@ -94288,7 +94288,7 @@
 (define-public emacs-shen-elisp
   (package
    (name "emacs-shen-elisp")
-   (version "20261228.2358")
+   (version "20261229.1605")
    (source
     (origin
      (method git-fetch)
@@ -101193,14 +101193,14 @@
 (define-public emacs-taskpaper-mode
   (package
    (name "emacs-taskpaper-mode")
-   (version "20260715.1341")
+   (version "20261229.1511")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/saf-dmitry/taskpaper-mode.git")
-           (commit "0f8747a8736a6e1bff6cc401144799bdef0e69ed")))
-     (sha256 (base32 "0cwv9s3ss990c26ilp88hb762zv6g221xm0wjhgs4k6jbcn05bi4"))))
+           (commit "651d60b301e06115bc2dd9efbc41bda5321bef3e")))
+     (sha256 (base32 "17sq0vlchy88gy4pjw676kdgsbsp5c6xw7rac9wq1wq4ky0cz6s0"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/saf-dmitry/taskpaper-mode")
    (synopsis "Major mode for TaskPaper files")
