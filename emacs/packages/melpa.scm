@@ -1694,14 +1694,14 @@
 (define-public emacs-agent-shell
   (package
    (name "emacs-agent-shell")
-   (version "20261230.2234")
+   (version "20261231.1623")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/xenodium/agent-shell.git")
-           (commit "39ca6ef2506d7f35850dd4089b0dce8b52452dc0")))
-     (sha256 (base32 "01hx5p8hnrl5acvfxk0ga49gsb4jadgm81jw59akp4vw8frn8mfw"))))
+           (commit "eccffa8a024ef92376e855e3725e4848a51607cc")))
+     (sha256 (base32 "0q7xwxd50ci3gwfjbad0w7wzwq7r1vq3s3cipx6plig2jw53zbg7"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-shell-maker emacs-acp))
    (home-page "https://github.com/xenodium/agent-shell")
@@ -1909,20 +1909,19 @@
 (define-public emacs-ai-code
   (package
    (name "emacs-ai-code")
-   (version "20261231.923")
+   (version "20270101.8")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/tninja/ai-code-interface.el.git")
-           (commit "ddbc120ef3f9aa72ddada880e170c01d2c45a47b")))
-     (sha256 (base32 "08v5bdbrclalw1q4kiayyi8dl8hxw9fc466j88sr24cqjsgd4r2v"))))
+           (commit "9833b9ea24d7ce264cbb37ff42c29789a1a6a247")))
+     (sha256 (base32 "1fvdhcpzkm7kgisdd0xsaqdcx26naxr3clsdfkb1n3rkcc3f7vb4"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-magit))
    (arguments '(#:files (:defaults "snippets" ("prompt" "prompt/*.md"))))
    (home-page "https://github.com/tninja/ai-code-interface.el")
-   (synopsis
-    "Unified interface for AI coding backends such as Codex CLI, Pi, Antigravity CLI, Claude Code, etc")
+   (synopsis "Agentic development environment (ADE) for Emacs")
    (description "Documentation at https://melpa.org/#/ai-code")
    (license #f)))
 
@@ -10993,14 +10992,14 @@
 (define-public emacs-chirp
   (package
    (name "emacs-chirp")
-   (version "20261230.2329")
+   (version "20270101.302")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/LuciusChen/chirp.git")
-           (commit "e61c1bce5b189d163d5822180a0b453d05a218a4")))
-     (sha256 (base32 "1v6z1yp7rpsj0isac95z5vrfzyx00jnrbz23dd4f14xxx6gagvvb"))))
+           (commit "7a139cd47f4c4edaffff1c703496ae253b214617")))
+     (sha256 (base32 "1pln803zrpdy49r522nlfvmbj9vd759yj0w4m4v75yslwyi0rwmf"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/LuciusChen/chirp")
    (synopsis "Browse X timelines")
@@ -23485,14 +23484,14 @@
 (define-public emacs-dune
   (package
    (name "emacs-dune")
-   (version "20261123.2029")
+   (version "20261231.1637")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/ocaml/dune.git")
-           (commit "a4aa30e0f31e1a962f2c42671c9530977adec370")))
-     (sha256 (base32 "16vfd2f28957a9s8ys6sz58gk81pbv1rrmgg1gkq4yh08cs2593m"))))
+           (commit "19449cd6c65acea417ad37bac4539009436d1f80")))
+     (sha256 (base32 "0kxk6qprwawi0m14k672mgg0yq8shsi8ga7k6n5shxa7jksp407s"))))
    (build-system melpa-build-system)
    (arguments '(#:files ("editor-integration/emacs/*.el")))
    (home-page "https://github.com/ocaml/dune")
@@ -30033,14 +30032,14 @@
 (define-public emacs-ess
   (package
    (name "emacs-ess")
-   (version "20261226.2107")
+   (version "20261231.1502")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/emacs-ess/ESS.git")
-           (commit "c61aaa4c8c051d9003865a55eaf66ed21429cf88")))
-     (sha256 (base32 "0ficszcb1pncwhhvp97j94crdapfls1a7lgpp9vg9abir6c1fk1i"))))
+           (commit "981b4e8b2b3c3f97557188365fdbba77dc776bea")))
+     (sha256 (base32 "0ql2h0nyaxrplzssrzvg1mkig89k6lnawivkkgw6djg1dz7zlrh2"))))
    (build-system melpa-build-system)
    (arguments
     '(#:files
@@ -60407,14 +60406,14 @@
 (define-public emacs-llm-test
   (package
    (name "emacs-llm-test")
-   (version "20261231.109")
+   (version "20270101.429")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/ahyatt/llm-test.git")
-           (commit "e61898de1405b093decbf78a98219355aa96aee4")))
-     (sha256 (base32 "05p4zlns28wr8i99lgz1fi7s5w8q1i1i9aw0zvn0ww0wlsy9kmpf"))))
+           (commit "209e0983fcde91033517337a48a6d4a829854382")))
+     (sha256 (base32 "056mm6p7bva53050byjbhdmrwqnycq9890xnc4abxzmnpcwm3ds4"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-llm emacs-yaml emacs-futur))
    (arguments '(#:files ("llm-test.el")))
@@ -77179,14 +77178,14 @@
 (define-public emacs-org-special-block-extras
   (package
    (name "emacs-org-special-block-extras")
-   (version "20261231.1243")
+   (version "20270101.301")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/alhassy/org-special-block-extras.git")
-           (commit "b5b6f16d10bd2e53d357be862f062d7d3dfeaeba")))
-     (sha256 (base32 "0gwchmcsw3551xj9qsnd4ag0885h4apy9i1q6zi2xd36lxvalbsd"))))
+           (commit "53010295d758f50b29d982b369adcdda1d9c0152")))
+     (sha256 (base32 "0m241qkh5nw9lyzp8ai2z0vxgxfahpl9xfn4ysjdx41bcdlyfar7"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-s emacs-dash emacs-lf))
    (home-page "https://alhassy.com/org-special-block-extras")
@@ -90391,16 +90390,16 @@
 (define-public emacs-revbufs
   (package
    (name "emacs-revbufs")
-   (version "20200907.2223")
+   (version "20270101.216")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/tychoish/revbufs.git")
-           (commit "df3c02d3063951582c693ae12547993cec8256e2")))
-     (sha256 (base32 "087drifqzap5nh6ias109wsk0ndc2yp7xp62k7n2imp3m4wlq77z"))))
+           (commit "6f99d399a201434b8c9975ce365c0769ece39f97")))
+     (sha256 (base32 "0f7xvlz9nrs7ds3nixdqxbx94nbi7mr9d8rnq7cb6q75dmapv92g"))))
    (build-system melpa-build-system)
-   (home-page "http://www.neilvandyke.org/revbufs/")
+   (home-page "https://github.com/tychoish/revbufs")
    (synopsis "Reverts all out-of-date buffers safely")
    (description "Documentation at https://melpa.org/#/revbufs")
    (license #f)))
@@ -95567,14 +95566,14 @@
 (define-public emacs-slack
   (package
    (name "emacs-slack")
-   (version "20261228.2200")
+   (version "20270101.25")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/emacs-slack/emacs-slack.git")
-           (commit "e5e912b537630f9efae2b31ab6a8ceeb285fd55c")))
-     (sha256 (base32 "1db197jfbjnmi9ikj57xjiaidnkhmm4bcldzwc60p6q5kxyiwalk"))))
+           (commit "791b37192608d001cc53a7de8d8aa03780c293d4")))
+     (sha256 (base32 "1a4bp27bz3vmhi5fgxpn91i92jkzbwhw8gbwxpskh0k8038xqpwn"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-websocket
@@ -97702,14 +97701,14 @@
 (define-public emacs-spanish-holidays
   (package
    (name "emacs-spanish-holidays")
-   (version "20251231.1119")
+   (version "20261231.2019")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://gitlab.com/gnuhack/spanish-holidays.git")
-           (commit "783e75d933d2b1eb4eecd549afb4a8b6f97e67a9")))
-     (sha256 (base32 "17qpdqljnidqiw33cz94nsjqz447hl3wkz3pz8wjdq4swnqmm2vf"))))
+           (commit "005be1c59077df6c738c8e08dc7fe216131d1b8c")))
+     (sha256 (base32 "0b2g0sq3lv53805wpypws8vz5bvjyknm57z4xk4zjjrl17yn2gck"))))
    (build-system melpa-build-system)
    (home-page "https://gitlab.com/gnuhack/spanish-holidays")
    (synopsis "Spain holidays for calendar")
@@ -105903,14 +105902,14 @@
 (define-public emacs-undo-fu-session
   (package
    (name "emacs-undo-fu-session")
-   (version "20261231.544")
+   (version "20261231.2330")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/ideasman42/emacs-undo-fu-session.git")
-           (commit "d4e3e28c9b02cf65d57f68aa01753fc4a9f1262a")))
-     (sha256 (base32 "106h9r2qfim9qhksrvvmknc4d3iq010qvg0s6fq3vjdzqlay5dgx"))))
+           (commit "f93994311a8006974856faef45a844d47e9c4ba3")))
+     (sha256 (base32 "0ql8x0r4y11zj59cnm7382yvsbnnypwd8jb2x2fl9zjc8s2r2szz"))))
    (build-system melpa-build-system)
    (home-page "https://codeberg.org/ideasman42/emacs-undo-fu-session")
    (synopsis "Persistent undo, available between sessions")
@@ -105920,14 +105919,14 @@
 (define-public emacs-undo-propose
   (package
    (name "emacs-undo-propose")
-   (version "20210207.45")
+   (version "20261111.1416")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/jackkamm/undo-propose-el.git")
-           (commit "91a1dfe516d90dab69c368f6669bacb2458ec5e9")))
-     (sha256 (base32 "15rmg7gl4yz3kfb1096fq20y0fnfc35jmppg7nl4vi71xv4db35d"))))
+           (commit "fdb9a974d72fb43cc3119b8942e69e3355d584e0")))
+     (sha256 (base32 "08jrgir93ivm2p8imhmzcdndmp15ifz0l3k8b7iaa23micy9lz58"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/jackkamm/undo-propose.el")
    (synopsis "Simple and safe undo navigation")
