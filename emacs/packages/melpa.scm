@@ -1694,14 +1694,14 @@
 (define-public emacs-agent-shell
   (package
    (name "emacs-agent-shell")
-   (version "20270101.1852")
+   (version "20270102.800")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/xenodium/agent-shell.git")
-           (commit "d68780b629f509a5d4e88adf5d4b35512aad0716")))
-     (sha256 (base32 "0qn3xn8iy3q9nxfz399vv8xiw2jjwfqxvq4y2d80wy76b79lcxg7"))))
+           (commit "55dafc2403357a0a3d1c53472877e64093c5a34b")))
+     (sha256 (base32 "07wak6zzfrvgzskdy2b3jfgjkvadvs1mg3f4l7q2zsfsssqrv0jr"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-shell-maker emacs-acp))
    (home-page "https://github.com/xenodium/agent-shell")
@@ -7915,14 +7915,14 @@
 (define-public emacs-bookmark-in-project
   (package
    (name "emacs-bookmark-in-project")
-   (version "20261226.247")
+   (version "20261226.1046")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/ideasman42/emacs-bookmark-in-project.git")
-           (commit "64d8c1f6fbadaeda580a19eeb5f0cde7afe4634c")))
-     (sha256 (base32 "1ysjghd80fn9pzkzlynazv09z3x51nizi2cy1c4wa59n9pi0qddd"))))
+           (commit "108a6b7ef844283c52b7a5b10db47ee810a2d03b")))
+     (sha256 (base32 "0max1hjkyg5wh2899jlizcx5hjvbd846w4xkl5kd9k8l2gcay1x1"))))
    (build-system melpa-build-system)
    (home-page "https://codeberg.org/ideasman42/emacs-bookmark-in-project")
    (synopsis "Bookmark access within a project")
@@ -11250,14 +11250,14 @@
 (define-public emacs-cider
   (package
    (name "emacs-cider")
-   (version "20270101.1010")
+   (version "20270102.1121")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/clojure-emacs/cider.git")
-           (commit "7c3e4c54be86f5e7d97c9b09f59272d637a5e057")))
-     (sha256 (base32 "178q0d83dvf87nhy9bmr5i9jrsvj2hbbwff8z3abf1f4r6jann02"))))
+           (commit "a8fd800d870e4508e879c515a0fcf73c874dd38d")))
+     (sha256 (base32 "0srcpwrzdgqx1isnnv2jg204cjaz050pa7djnl2g73v05sdgzmgq"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-clojure-mode
@@ -24987,14 +24987,14 @@
 (define-public emacs-efzf
   (package
    (name "emacs-efzf")
-   (version "20261123.203")
+   (version "20270102.403")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/yoshinari-nomura/efzf.git")
-           (commit "f7fa36966a1ccebc4f3213713fd26ddea0294ae3")))
-     (sha256 (base32 "19hvj56y4m2zc28ir21mm2lfmr8m0cfjsfqf8sn8gw4kqjpmc03m"))))
+           (commit "377c988987019b4ba34614f89205500a929296d3")))
+     (sha256 (base32 "0ixfi9hp30p252bcn2blfp9vdc4npfaq89pvqbmjh5lidgaxk5y9"))))
    (build-system melpa-build-system)
    (arguments '(#:files (:defaults "efzf" "efzf.zsh")))
    (home-page "https://github.com/yoshinari-nomura/efzf")
@@ -26605,14 +26605,14 @@
 (define-public emacs-elisa
   (package
    (name "emacs-elisa")
-   (version "20261218.2109")
+   (version "20270102.117")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/s-kostyaev/elisa.git")
-           (commit "80f839061324a2ae352241ff299ef20ba3bf5791")))
-     (sha256 (base32 "1dyd3ml8wx1h4lng5qk95v7pjd1b6hy4isw7l2p4m5fp74nksvmw"))))
+           (commit "6170e0c45a1a9030ddf730194c5dc79b94f7f777")))
+     (sha256 (base32 "0drhv9j1m8nfv2b202cjxmryivdwflxmrs980ccnsn70ldc3c3mf"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-ellama emacs-llm emacs-async emacs-plz))
    (home-page "https://github.com/s-kostyaev/elisa")
@@ -42810,14 +42810,14 @@
 (define-public emacs-god-mode
   (package
    (name "emacs-god-mode")
-   (version "20260428.56")
+   (version "20270102.849")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/emacsorphanage/god-mode.git")
-           (commit "d965515cd85a81a2261c83416e43b1d9d7f15028")))
-     (sha256 (base32 "16v4k9f69pmbis96d1p20zlc8z7vd9gkqv3097l2y468967mp6cr"))))
+           (commit "b8716c163abdec1bd4a89197547d733bcd85c480")))
+     (sha256 (base32 "024szv04l4dnlhzn271mia18g05mj3cca15lvc6kc7g92k347b11"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/emacsorphanage/god-mode")
    (synopsis "Minor mode for God-like command entering")
@@ -47823,14 +47823,14 @@
 (define-public emacs-helm-raindrop
   (package
    (name "emacs-helm-raindrop")
-   (version "20270101.950")
+   (version "20270102.337")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/masutaka/emacs-helm-raindrop.git")
-           (commit "140d2d8e51e7b81caa38a6b9feb0fdd4c2a28822")))
-     (sha256 (base32 "1qn2bi6dsd2chcfc0xvdck9sc35648p5mzksf4vpnai765sy0wdr"))))
+           (commit "db792936bc40c957f34c9d288c557c255d6ecab1")))
+     (sha256 (base32 "1jpif6ajnpj5j8vqhhz5k9snb2xpl4r09k5n1cyihpldqvxa5s30"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-helm emacs-request))
    (home-page "https://github.com/masutaka/emacs-helm-raindrop")
@@ -64506,14 +64506,14 @@
 (define-public emacs-meep
   (package
    (name "emacs-meep")
-   (version "20261223.455")
+   (version "20270102.933")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://codeberg.org/ideasman42/emacs-meep.git")
-           (commit "cb6bc906eb7c86b33a88eb0333ae0b116baa1a1a")))
-     (sha256 (base32 "01pa6k60481xxzlig0fjk1frsgdc63q16lmz1faz61d88imffgvh"))))
+           (commit "4dd69dffcbd7714dccbc19243100da148a8ae5a6")))
+     (sha256 (base32 "10b29r3v9ld5mff2cs4h3mksk8b6c4w96vfn6fxcs11cgxldb98l"))))
    (build-system melpa-build-system)
    (home-page "https://codeberg.org/ideasman42/emacs-meep")
    (synopsis "Lightweight modal editing")
@@ -88585,14 +88585,14 @@
 (define-public emacs-rau
   (package
    (name "emacs-rau")
-   (version "20261228.1755")
+   (version "20270102.1035")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/thkoch2001/rau.git")
-           (commit "2e2b96e9b34b240463ef71a2e585621aa97539c2")))
-     (sha256 (base32 "0a8grvfxyiiqmrp0r20n1njrmnkyrg2v05w01yg7h3l92r4p70zb"))))
+           (commit "d860b2d626fda369042d947c7c7deb8393a615f7")))
+     (sha256 (base32 "13smqpakn7w33rki47mf8ndiv6qw9c2knx1nnjsm9ij3bfsy6dqz"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-ewc emacs-lgr))
    (arguments
@@ -104972,14 +104972,14 @@
 (define-public emacs-trust-manager
   (package
    (name "emacs-trust-manager")
-   (version "20261107.1113")
+   (version "20270102.1100")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://git.sr.ht/~eshel/trust-manager")
-           (commit "bd30086bb8518c0b2bcb36f3856917690f58ab05")))
-     (sha256 (base32 "1igmr48cg17dbaig66g4apfh0w13cdxjk37af6bjxpwqhfi10kbn"))))
+           (commit "4c541aa3f119d0f3422dd4fe747fbf1fc874673e")))
+     (sha256 (base32 "00x5bjawrgmzbpiymhdh1v8s4crcg1nzvf0b6nq2l75vfsdy3nr8"))))
    (build-system melpa-build-system)
    (home-page "https://git.sr.ht/~eshel/trust-manager")
    (synopsis "Convenient trust management")
@@ -105866,14 +105866,14 @@
 (define-public emacs-ultra-scroll
   (package
    (name "emacs-ultra-scroll")
-   (version "20260826.1840")
+   (version "20270102.1013")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/jdtsmith/ultra-scroll.git")
-           (commit "8aa8e7496b06fd7c3585fcae8275300a77e57730")))
-     (sha256 (base32 "10gnwssk8s8y4krpiqipj2s12v17zslkik0h36b1wfrdvlqp5hmn"))))
+           (commit "fafcc978888b1ff15753afe0f92402f8cac59935")))
+     (sha256 (base32 "0hmcbjsd3yylv4l67w0ccpcd3g81y8593vprmvs4ncg4wxs3qc0f"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/jdtsmith/ultra-scroll")
    (synopsis "Fast and smooth scrolling")
