@@ -1694,14 +1694,14 @@
 (define-public emacs-agent-shell
   (package
    (name "emacs-agent-shell")
-   (version "20261231.1623")
+   (version "20270101.1852")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/xenodium/agent-shell.git")
-           (commit "eccffa8a024ef92376e855e3725e4848a51607cc")))
-     (sha256 (base32 "0q7xwxd50ci3gwfjbad0w7wzwq7r1vq3s3cipx6plig2jw53zbg7"))))
+           (commit "d68780b629f509a5d4e88adf5d4b35512aad0716")))
+     (sha256 (base32 "0qn3xn8iy3q9nxfz399vv8xiw2jjwfqxvq4y2d80wy76b79lcxg7"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-shell-maker emacs-acp))
    (home-page "https://github.com/xenodium/agent-shell")
@@ -6986,14 +6986,14 @@
 (define-public emacs-bicycle
   (package
    (name "emacs-bicycle")
-   (version "20261001.1535")
+   (version "20270101.1820")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/tarsius/bicycle.git")
-           (commit "b638dcc3945950d05400466c7166d0c941f18694")))
-     (sha256 (base32 "1y9f639nsby1ymq3s00djmws8z3aybxqf7wbxpwyyv5j6czyc15x"))))
+           (commit "01fb75a44139a438bcfecb8d2fad2578c42ba7b0")))
+     (sha256 (base32 "10na0y207zq08dghvmw3a8hh9mrwg04p3s372nywxvchxpicsw7i"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
    (home-page "https://github.com/tarsius/bicycle")
@@ -7985,14 +7985,14 @@
 (define-public emacs-borg
   (package
    (name "emacs-borg")
-   (version "20261101.2052")
+   (version "20270101.1941")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/emacscollective/borg.git")
-           (commit "fa565091996931ed35785bbec5f4cc245b93bcc5")))
-     (sha256 (base32 "1wglksz9c2z1x6mpayjn939skhqyc6335vb05640cbjl5vycpcsb"))))
+           (commit "ded10bdb16eb58ca1b04447e7199eaad47012d95")))
+     (sha256 (base32 "1803amm8vffycdhn7b88vcf9zkhhg80967d84fpfbckbvqdw22dy"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-epkg emacs-magit))
    (arguments '(#:files (:defaults "borg.mk")))
@@ -8550,14 +8550,14 @@
 (define-public emacs-buffer-env
   (package
    (name "emacs-buffer-env")
-   (version "20260604.645")
+   (version "20270101.1710")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/astoff/buffer-env.git")
-           (commit "81968582b2dbfd5171b57206b44a4bb8fc31cc69")))
-     (sha256 (base32 "1bfc9yxirwm2z5q58w3v9lr6sb4v4yivirmmpk56qw6zxk9c7jbj"))))
+           (commit "1d6415d59e7b3c1f0544a05da9715d5f08de18c2")))
+     (sha256 (base32 "0zc9s9mlap41rd4lrbi0m40mxidpa6adlnycqkp9105gnpd4gh12"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
    (home-page "https://github.com/astoff/buffer-env")
@@ -11250,14 +11250,14 @@
 (define-public emacs-cider
   (package
    (name "emacs-cider")
-   (version "20261231.848")
+   (version "20270101.1010")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/clojure-emacs/cider.git")
-           (commit "12321158f9a5791aff0b57d43dfac452d52d02ff")))
-     (sha256 (base32 "1p3c55wmc2x1n7krxyi5cpizgcqrrak9lm1kwn7y5fpf91bd0z63"))))
+           (commit "7c3e4c54be86f5e7d97c9b09f59272d637a5e057")))
+     (sha256 (base32 "178q0d83dvf87nhy9bmr5i9jrsvj2hbbwff8z3abf1f4r6jann02"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-clojure-mode
@@ -11785,14 +11785,14 @@
 (define-public emacs-clatter
   (package
    (name "emacs-clatter")
-   (version "20261229.1746")
+   (version "20270101.1834")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/parenworks/clatter.el.git")
-           (commit "653c86dcc674a1cdb654e79309f600fa86270881")))
-     (sha256 (base32 "1n8y3dz70q60g6ndhcnhdw5s6wiw27w5pgfkavswmpyv2jxscbbx"))))
+           (commit "204e67816674a40402472aef13b6c712ec2a6969")))
+     (sha256 (base32 "1dj3yz7ly9h725yw6ykhm8rk5jmvkji23gjs9dhszpmlj7mq1rg7"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/parenworks/clatter.el")
    (synopsis "An IRCv3-compliant IRC client")
@@ -12540,14 +12540,14 @@
 (define-public emacs-closql
   (package
    (name "emacs-closql")
-   (version "20261111.1841")
+   (version "20270101.1734")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/magit/closql.git")
-           (commit "5e34a2300e149cefcba65cd683ca4294b57cdae6")))
-     (sha256 (base32 "0j59wqyqdc8if0sfdmz532gi8vg6plvnkyyqng7f62l2sxfqhyfm"))))
+           (commit "c9230744e104efe1751dd27245e9700a40018425")))
+     (sha256 (base32 "1zzdqdshybzr518yqnbys6qvz06zy3qkakidh6h4cq02225ralbk"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-compat emacs-cond-let emacs-emacsql emacs-llama))
@@ -12627,14 +12627,14 @@
 (define-public emacs-clutch
   (package
    (name "emacs-clutch")
-   (version "20261229.1100")
+   (version "20270101.1532")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/LuciusChen/clutch.git")
-           (commit "6f685c51e27f8cafc3d0b0149f69b57c16b832f9")))
-     (sha256 (base32 "1sfjr8k66fv5by9jaa03723sm7n1n7dpw9p57kz4543c4wy6ykp3"))))
+           (commit "06eef29cea82746ab28c08da796a81c0652df67a")))
+     (sha256 (base32 "1l1xvd6ihcmwn5dvfiw2wvg4wjywi7xh04z4xq2ixqzsqqmq1p02"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/LuciusChen/clutch")
    (synopsis "Interactive database client")
@@ -15211,14 +15211,14 @@
 (define-public emacs-cond-let
   (package
    (name "emacs-cond-let")
-   (version "20261001.1537")
+   (version "20270101.1731")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/tarsius/cond-let.git")
-           (commit "09292a77001434f59ab55c775dec2b98cb18d028")))
-     (sha256 (base32 "1c5838ibin4aqyv7jrivxnczcjglph4c7nqjrjxff5mwvd1f8wla"))))
+           (commit "b07b86d81783df3ab6e862485906733bfd11e859")))
+     (sha256 (base32 "0jd9aaa12l3gcsznllyjh52yhvgqpd58290a4zd0204xwb0amdm3"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/tarsius/cond-let")
    (synopsis "Additional and improved binding conditionals")
@@ -15825,6 +15825,25 @@
    (home-page "https://github.com/lanceberge/consult-jj")
    (synopsis "Browse Jujutsu changes with Consult")
    (description "Documentation at https://melpa.org/#/consult-jj")
+   (license #f)))
+
+(define-public emacs-consult-jj-embark
+  (package
+   (name "emacs-consult-jj-embark")
+   (version "20261227.1825")
+   (source
+    (origin
+     (method git-fetch)
+     (uri (git-reference
+           (url "https://github.com/lanceberge/consult-jj.git")
+           (commit "f07520abc54ea63cd4e49ba7abf99ba8398b9c3f")))
+     (sha256 (base32 "0qka884qcfb730a6gi57sx8sg6m13g5g2c13bxygqmijhrksvhpf"))))
+   (build-system melpa-build-system)
+   (propagated-inputs (list emacs-consult-jj emacs-embark))
+   (arguments '(#:files ("integrations/consult-jj-embark.el")))
+   (home-page "https://github.com/lanceberge/consult-jj")
+   (synopsis "Embark actions for consult-jj")
+   (description "Documentation at https://melpa.org/#/consult-jj-embark")
    (license #f)))
 
 (define-public emacs-consult-ls-git
@@ -20205,14 +20224,14 @@
 (define-public emacs-devdocs
   (package
    (name "emacs-devdocs")
-   (version "20261229.1917")
+   (version "20270101.1310")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/astoff/devdocs.el.git")
-           (commit "6423b8c5eaf9342158574edb406c5dd4c25a8c81")))
-     (sha256 (base32 "0vxjrgbzzhdfvid8c2wpbhkbpd5prml4pyw6l9ihs765n79i59kc"))))
+           (commit "fae2048871ad429a7981b2a089e6934169fba2a1")))
+     (sha256 (base32 "0qvbmq78dm0f2pqnkr8aar5fhzbm807mprmwarva1rghmvvbrqfp"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
    (home-page "https://github.com/astoff/devdocs.el")
@@ -22733,14 +22752,14 @@
 (define-public emacs-doom-modeline
   (package
    (name "emacs-doom-modeline")
-   (version "20261226.1353")
+   (version "20270101.1804")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/seagle0128/doom-modeline.git")
-           (commit "60c6177e4e06fe538777ba6352638c4163563daa")))
-     (sha256 (base32 "1nnmbwd5hn4bdv6jz1a4cd2gcz0zmz10h14859kzgivlcd4cn85j"))))
+           (commit "0ae40faf7eb3cce112c7a37f61827acb436296ae")))
+     (sha256 (base32 "17zmbzp5r3p503s2z168vnbxc011ycn7smh2has2n6n41w5xhswl"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-compat emacs-nerd-icons emacs-shrink-path emacs-timeout))
@@ -24338,14 +24357,14 @@
 (define-public emacs-eca
   (package
    (name "emacs-eca")
-   (version "20261231.823")
+   (version "20270101.1635")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/editor-code-assistant/eca-emacs.git")
-           (commit "3e2b1a82495e8f8b4030b2205afda781dbb5cca5")))
-     (sha256 (base32 "0qpvw2nlfkmpkf8nnmjdrahda5qbblg0azfc2bhxfv36r8al8mby"))))
+           (commit "a158052703368c5aa6cd2023cd113ea87b4053d3")))
+     (sha256 (base32 "07yavnzs0cah5rmbdzfbrpy7hb3qvjlzv0h3sjjn98w1f76my4g5"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-dash emacs-s emacs-f emacs-markdown-mode emacs-compat))
@@ -26890,14 +26909,14 @@
 (define-public emacs-ellama
   (package
    (name "emacs-ellama")
-   (version "20261231.9")
+   (version "20270101.2205")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/s-kostyaev/ellama.git")
-           (commit "ab01c00a2e10523443f483173453e3841739434b")))
-     (sha256 (base32 "01a22wazqh2k4zjxadbdd5xgkypw3mda12g9b5ayrha2z1gfx4wq"))))
+           (commit "17bb099fbc05c0b1dc8af53d79a87ade368661e5")))
+     (sha256 (base32 "1fahd4ya12jr65602vsaa9hdw83c6i17cshym14cp69b5lnjvdp9"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-llm emacs-plz emacs-compat emacs-yaml))
    (home-page "https://github.com/s-kostyaev/ellama")
@@ -27513,14 +27532,14 @@
 (define-public emacs-elx
   (package
    (name "emacs-elx")
-   (version "20261206.2014")
+   (version "20270101.1935")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/emacscollective/elx.git")
-           (commit "6075faf3946405ee0b27cd591d084336ba840b7b")))
-     (sha256 (base32 "09h0dlpzv7rqridwjqnv27nrpxlssxfns8crr4j3q96zfp8qymj4"))))
+           (commit "da15f6f4935981c076789136169daf72b6a75022")))
+     (sha256 (base32 "1460wvddjb08pis11iw22jhhazwzmai41lm8bwwkqp0vmb96ww2j"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat emacs-cond-let emacs-llama))
    (home-page "https://github.com/emacscollective/elx")
@@ -28562,14 +28581,14 @@
 (define-public emacs-epkg
   (package
    (name "emacs-epkg")
-   (version "20261225.1146")
+   (version "20270101.1932")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/emacscollective/epkg.git")
-           (commit "6361342f0f6a1796cbf8286e06be01c2abfbaf00")))
-     (sha256 (base32 "0hjkx4p7g05qm03sn064bigzgidj16i919k8cqz03qvi1fi9k2ca"))))
+           (commit "7cf486aa208242b918a12eb5335956a550a98fa2")))
+     (sha256 (base32 "008m0lpll8wrg4wfi32bcl1ggv0w38abgw6b28l2w1sm8g8c5293"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-compat emacs-closql emacs-cond-let emacs-emacsql emacs-llama))
@@ -30032,14 +30051,14 @@
 (define-public emacs-ess
   (package
    (name "emacs-ess")
-   (version "20261231.1502")
+   (version "20270101.1541")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/emacs-ess/ESS.git")
-           (commit "981b4e8b2b3c3f97557188365fdbba77dc776bea")))
-     (sha256 (base32 "0ql2h0nyaxrplzssrzvg1mkig89k6lnawivkkgw6djg1dz7zlrh2"))))
+           (commit "2bc2b8a529557a0a31054111e36f77b890b7bfc5")))
+     (sha256 (base32 "0nr476gmll2zlccn6l62lljvx2py3751nkk1qxqa9m93nwcsc83l"))))
    (build-system melpa-build-system)
    (arguments
     '(#:files
@@ -32007,6 +32026,24 @@
    (home-page "https://github.com/clsty/evil-tutor-sc")
    (synopsis "Simplified Chinese tutor for Evil")
    (description "Documentation at https://melpa.org/#/evil-tutor-sc")
+   (license #f)))
+
+(define-public emacs-evil-twin
+  (package
+   (name "emacs-evil-twin")
+   (version "20261227.2127")
+   (source
+    (origin
+     (method git-fetch)
+     (uri (git-reference
+           (url "https://github.com/teeann/evil-twin.git")
+           (commit "201af37a7d27dd8c25f84109683ecedc16d4777c")))
+     (sha256 (base32 "1p1k8558880mhg1ciwcxl7qrldm6bjajnr49qf22sl6q6095cba5"))))
+   (build-system melpa-build-system)
+   (propagated-inputs (list emacs-key-chord emacs-evil))
+   (home-page "https://github.com/teeann/evil-twin")
+   (synopsis "Evil-state-aware key chords")
+   (description "Documentation at https://melpa.org/#/evil-twin")
    (license #f)))
 
 (define-public emacs-evil-vimish-fold
@@ -38522,14 +38559,14 @@
 (define-public emacs-forge
   (package
    (name "emacs-forge")
-   (version "20261203.2123")
+   (version "20270101.1929")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/magit/forge.git")
-           (commit "03a764463ec231ce799a87e6f17848b26a09a803")))
-     (sha256 (base32 "0gdn6l75l7bs5ljr36ynbbccl90x1sarxcacip4mppkgx2nz4b67"))))
+           (commit "30c4353d5996a4f143ea4b9a3121d092f707d783")))
+     (sha256 (base32 "1b3c29zp5ww2rl0j78ppiscwpidi7ca0dm4ifj23kw2ib5nsqm83"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-compat
@@ -40391,6 +40428,31 @@
    (description "Documentation at https://melpa.org/#/gh")
    (license #f)))
 
+(define-public emacs-gh-copilot-chat
+  (package
+   (name "emacs-gh-copilot-chat")
+   (version "20261110.1331")
+   (source
+    (origin
+     (method git-fetch)
+     (uri (git-reference
+           (url "https://github.com/chep/gh-copilot-chat.el.git")
+           (commit "620a2a7f4284f534426a7f8b5185737ac99d1a1d")))
+     (sha256 (base32 "0jfbs73xnfrxxsnjg63fr33mbcirggvbhz8vxva1vqrxcxchsxhi"))))
+   (build-system melpa-build-system)
+   (propagated-inputs
+    (list emacs-aio
+          emacs-request
+          emacs-polymode
+          emacs-markdown-mode
+          emacs-shell-maker
+          emacs-mcp
+          emacs-web-server))
+   (home-page "https://github.com/chep/gh-copilot-chat.el")
+   (synopsis "Copilot chat interface")
+   (description "Documentation at https://melpa.org/#/gh-copilot-chat")
+   (license #f)))
+
 (define-public emacs-gh-md
   (package
    (name "emacs-gh-md")
@@ -40543,14 +40605,14 @@
 (define-public emacs-ghub
   (package
    (name "emacs-ghub")
-   (version "20261221.1450")
+   (version "20270101.1927")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/magit/ghub.git")
-           (commit "e252e426e28e675f2a705a679455b8bc65a466b6")))
-     (sha256 (base32 "0911zd5sh38jwvx8jxp9lffi8sp4hqzl2qpqx6x4825incjx2l43"))))
+           (commit "97c806501cefebb9d055ebf372085db128b83952")))
+     (sha256 (base32 "1ybh0plvd5ak8s0i37v6756kvibvppraidv0yk6kgmass8926bkf"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-compat emacs-cond-let emacs-llama emacs-treepy))
@@ -47096,14 +47158,14 @@
 (define-public emacs-helm-ls-git
   (package
    (name "emacs-helm-ls-git")
-   (version "20261022.1532")
+   (version "20270101.2051")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/emacs-helm/helm-ls-git.git")
-           (commit "89c67f7a91648ad4fc7adc6539234270c99bf466")))
-     (sha256 (base32 "1zl5hmn69v3hjc3s58h3x53ib9h9raq258ll6b6bmrji4m2a99ka"))))
+           (commit "ddc835e6bdfa5008314f6e33b0bb12dc3a8ebee3")))
+     (sha256 (base32 "1jbbi1x39paaca24jqfa0bll7wzg5x7kvylgym1bdyvqxy7nh43s"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-helm))
    (home-page "https://github.com/emacs-helm/helm-ls-git")
@@ -47761,18 +47823,18 @@
 (define-public emacs-helm-raindrop
   (package
    (name "emacs-helm-raindrop")
-   (version "20260818.1217")
+   (version "20270101.950")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/masutaka/emacs-helm-raindrop.git")
-           (commit "d1246eb28f3244120cc462902c8cea5b1bca7b74")))
-     (sha256 (base32 "1wcgc7ysvj4f9zqq8gij80in794rmqwwkqhcynhpa28fk4h5wfcx"))))
+           (commit "140d2d8e51e7b81caa38a6b9feb0fdd4c2a28822")))
+     (sha256 (base32 "1qn2bi6dsd2chcfc0xvdck9sc35648p5mzksf4vpnai765sy0wdr"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-helm emacs-request))
    (home-page "https://github.com/masutaka/emacs-helm-raindrop")
-   (synopsis "Raindrop.io with helm interface")
+   (synopsis "Helm interface for Raindrop.io")
    (description "Documentation at https://melpa.org/#/helm-raindrop")
    (license #f)))
 
@@ -49557,14 +49619,14 @@
 (define-public emacs-hl-todo
   (package
    (name "emacs-hl-todo")
-   (version "20261001.1547")
+   (version "20270101.1737")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/tarsius/hl-todo.git")
-           (commit "d25aa5a2e78f70331de2b3455d8ef85bd945356b")))
-     (sha256 (base32 "05yz4z5l788lfywfcld5hqd6nhh9i73pfzygzk4jwc0qq20lgs57"))))
+           (commit "5da75067e2d06efa41925655c278e296473a456b")))
+     (sha256 (base32 "1d8hhknr8ly43g1vpgh0jk98zyifrflk2a4n09s1cm13xvajfqgs"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat emacs-cond-let))
    (home-page "https://github.com/tarsius/hl-todo")
@@ -49714,17 +49776,17 @@
 (define-public emacs-holy-books
   (package
    (name "emacs-holy-books")
-   (version "20261228.1944")
+   (version "20270101.2345")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/alhassy/holy-books.git")
-           (commit "0ad3577f5bedb253536cf54682bb534d833064eb")))
-     (sha256 (base32 "04dz61f8mgnvfk1wl2k137n1b873rqk36ijw4zw5cs7ka8lx8qbl"))))
+           (commit "110eb609c62283c03b169c2c2f07e89f9606281c")))
+     (sha256 (base32 "0xb62zwn31d9jbm6kdgkww71f7y0kwwgmdjxzarzkpwr91m34s8l"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-s emacs-dash))
-   (home-page "https://alhassy.github.io/holy-books/")
+   (home-page "https://alhassy.com/holy-books-in-org-mode")
    (synopsis "Org-mode links/tooltips/lookups for Quran & Bible")
    (description "Documentation at https://melpa.org/#/holy-books")
    (license #f)))
@@ -49924,14 +49986,14 @@
 (define-public emacs-howm
   (package
    (name "emacs-howm")
-   (version "20261231.1142")
+   (version "20270101.1409")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/kaorahi/howm.git")
-           (commit "d76a9fdd2bef66fd34eb2c102d0cb28be81b8c25")))
-     (sha256 (base32 "0qp9cg92z866igrp63rlf040isl4zlccs7sy8a52xdzq6wxzphbm"))))
+           (commit "f928e9519a3755a5d3552534d367f7e47eafdbda")))
+     (sha256 (base32 "1wxsghvdfjz0pj6a2kwdbr80z9c66yvivcan7n6fy4sgj3kml2gh"))))
    (build-system melpa-build-system)
    (home-page "https://kaorahi.github.io/howm/")
    (synopsis "Wiki-like note-taking tool")
@@ -51561,14 +51623,14 @@
 (define-public emacs-imake
   (package
    (name "emacs-imake")
-   (version "20261115.2222")
+   (version "20270101.1740")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/tarsius/imake.git")
-           (commit "39a4e89a8f29571e3d39410f3ecb729e6cc48c96")))
-     (sha256 (base32 "05ajq5m8xlqlvlbwvp6mpb3riwwlyw0dazzml7y830imnmpv7qp4"))))
+           (commit "e4d8a6a00e1c053214bf0684aad9a1c637e18e3e")))
+     (sha256 (base32 "0gs35r3ghzvww5a3j4jm7s97vzqna6kjwnmxqzrlx5lifmhjf0p6"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat emacs-marginalia))
    (home-page "https://github.com/tarsius/imake")
@@ -62247,14 +62309,14 @@
 (define-public emacs-magit
   (package
    (name "emacs-magit")
-   (version "20261208.925")
+   (version "20270101.1841")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/magit/magit.git")
-           (commit "f9c65385873925ce2b626b994af972c90c27caaa")))
-     (sha256 (base32 "0915kn7icjxbizhzfgi9p8xqzsyip435g8cqdqrhw1hxyv8lcxjv"))))
+           (commit "5cf8e7bdf0cbaaf792fa20ad010c9b2fad7a11a3")))
+     (sha256 (base32 "166888r9mf5mr26v0qg4q489ciz0rpzw2yysw8sjba56x3xwqd79"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-compat
@@ -62786,14 +62848,14 @@
 (define-public emacs-magit-section
   (package
    (name "emacs-magit-section")
-   (version "20261107.2107")
+   (version "20270101.1841")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/magit/magit.git")
-           (commit "1b0c2281a6956a0723068a9a2f34c5d04784cb77")))
-     (sha256 (base32 "10wa2gdqlcjdjnwz2psp5zmkg0wwym4n0b8x4s91khzqw2idasxz"))))
+           (commit "5cf8e7bdf0cbaaf792fa20ad010c9b2fad7a11a3")))
+     (sha256 (base32 "166888r9mf5mr26v0qg4q489ciz0rpzw2yysw8sjba56x3xwqd79"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat emacs-cond-let emacs-llama))
    (arguments '(#:files ("lisp/magit-section.el" "docs/magit-section.texi")))
@@ -63539,14 +63601,14 @@
 (define-public emacs-markdown-mode
   (package
    (name "emacs-markdown-mode")
-   (version "20261229.521")
+   (version "20270101.1026")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/jrblevin/markdown-mode.git")
-           (commit "48bdb64c512d7d37e829b9a883fd91b3ec499727")))
-     (sha256 (base32 "1wl7gv04564yxh9bpzwd1klyml6w4plv87zii3bjancij7zc56j1"))))
+           (commit "3721a84cf530caa9b6f27fce050ea1384027bac8")))
+     (sha256 (base32 "0qiawz519s7cbdadijvlpzmsjn32qrbvb3r8c49z6ygx0y24mh0j"))))
    (build-system melpa-build-system)
    (home-page "https://jblevins.org/projects/markdown-mode/")
    (synopsis "Major mode for Markdown-formatted text")
@@ -66390,14 +66452,14 @@
 (define-public emacs-modus-themes
   (package
    (name "emacs-modus-themes")
-   (version "20261231.622")
+   (version "20270101.1148")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/protesilaos/modus-themes.git")
-           (commit "7c87b02cd40b40c32157978a6e78a4296f4d19ff")))
-     (sha256 (base32 "1fks7xp4jx7jrcljxx6r3isnpmnngkpayz65d1b6gmjx53gq5ryw"))))
+           (commit "807344cd2a12a99ee2f80753bd69e666c510049f")))
+     (sha256 (base32 "0c1dq86x6l79qn0lnb7wxqmc86kw7p3zi966pjprg47dhpdq00nb"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/protesilaos/modus-themes")
    (synopsis "Elegant, highly legible and customizable themes")
@@ -70464,14 +70526,14 @@
 (define-public emacs-notmuch-transient
   (package
    (name "emacs-notmuch-transient")
-   (version "20261112.1129")
+   (version "20270101.1852")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/tarsius/notmuch-transient.git")
-           (commit "45c764a4c9f70104d062746268253cc42100583b")))
-     (sha256 (base32 "1vq5ih2dcgncadq0cq9jfv6mi34p9qich8rsxn8141mmwn9p7cqd"))))
+           (commit "6365643711fc3644243b932017664dc5be6aef9d")))
+     (sha256 (base32 "18q3ln0miyszlqnc63hjf03wda7v8ylaj2fv9yp0r8xhmay77n7x"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat emacs-notmuch))
    (home-page "https://github.com/tarsius/notmuch-transient")
@@ -72525,14 +72587,14 @@
 (define-public emacs-oboe
   (package
    (name "emacs-oboe")
-   (version "20261219.1450")
+   (version "20270101.1049")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/gynamics/oboe.el.git")
-           (commit "0d348889ece32a7a43b96ccd4d9af0a2534cf87f")))
-     (sha256 (base32 "1ms3n61da65zkhfcwnhylybb15m7l8ijniviv6af7d0h2pqjq8nr"))))
+           (commit "699aab5f07660af0fdb58a388b1150de2280764f")))
+     (sha256 (base32 "1f1nhhx8pdq6w1mxw2ns82jn7mp26pqk40mg5d7y3fgf1rizsdqr"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/gynamics/oboe.el")
    (synopsis "A simple temporary buffer management framework")
@@ -72899,14 +72961,14 @@
 (define-public emacs-ol-notmuch
   (package
    (name "emacs-ol-notmuch")
-   (version "20261117.1121")
+   (version "20270101.1921")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/tarsius/ol-notmuch.git")
-           (commit "95b2900606ed7a93cff7ec1a91895ed0eabfbec9")))
-     (sha256 (base32 "1z5wyrfviaz1bvrsikw5739fw2kl9mrra97pd5g2gh3lbh3v7fb4"))))
+           (commit "b87a51f408e0e375c30c95da7534cf1c1cabed54")))
+     (sha256 (base32 "0vjzrpff2l7kddzi7jyqjx2nm2izfzhxwp4lrrinss28fbsyk0x1"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat emacs-notmuch))
    (home-page "https://github.com/tarsius/ol-notmuch")
@@ -73395,14 +73457,14 @@
 (define-public emacs-opencode
   (package
    (name "emacs-opencode")
-   (version "20261225.247")
+   (version "20270101.1705")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/sczi/opencode.el.git")
-           (commit "4cf47795a0caf23c4dfac977755e3f48c2201aa0")))
-     (sha256 (base32 "0wiym2cx1vgfpxfpcg0709swkm1smbjc6k86rbvbi8laaq5wmpji"))))
+           (commit "4cc96e871641df2f4e1b6f1ec8cc097bcdff353e")))
+     (sha256 (base32 "0la3vsva47wfh8f408hbja4zc8396l8cj8549f0har0lbcmqwj1v"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-magit emacs-plz emacs-plz-media-type emacs-plz-event-source))
@@ -77178,14 +77240,14 @@
 (define-public emacs-org-special-block-extras
   (package
    (name "emacs-org-special-block-extras")
-   (version "20270101.301")
+   (version "20270101.1526")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/alhassy/org-special-block-extras.git")
-           (commit "53010295d758f50b29d982b369adcdda1d9c0152")))
-     (sha256 (base32 "0m241qkh5nw9lyzp8ai2z0vxgxfahpl9xfn4ysjdx41bcdlyfar7"))))
+           (commit "e7e34677b011172dcea2c69baf3015254f5f40c1")))
+     (sha256 (base32 "0gxpi6z84sz7n2170hdl3r3kqav41jd2h3jb0q833xhh1q4s55i8"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-s emacs-dash emacs-lf))
    (home-page "https://alhassy.com/org-special-block-extras")
@@ -80182,14 +80244,14 @@
 (define-public emacs-package-build
   (package
    (name "emacs-package-build")
-   (version "20261217.1633")
+   (version "20270101.1745")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/melpa/package-build.git")
-           (commit "b83594479a4e805d80986a277aa38e96fe058a1c")))
-     (sha256 (base32 "0sl2xd10zqdk99axzi7f23qjrran3asy78qcsnai4014srsq5579"))))
+           (commit "8c51cfd550a47f03d06be8de80da9fb7636c8763")))
+     (sha256 (base32 "0pff4049rd1lh719bv79qbd6hy407h56x52issmdv65n3nlkjhg6"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
    (arguments '(#:files (:defaults "package-build.mk")))
@@ -85581,14 +85643,14 @@
 (define-public emacs-projectile
   (package
    (name "emacs-projectile")
-   (version "20261231.717")
+   (version "20270101.848")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/bbatsov/projectile.git")
-           (commit "65405e0fb043215e85aaa8b3a4ad5e3b19f0c310")))
-     (sha256 (base32 "0fg5jdfn0mznbywgqbfivl4k63yy6f4g629r3j8yv7yx7zf3q80j"))))
+           (commit "bb53bd0548668533efda1d835d9890a7fc5a1f5c")))
+     (sha256 (base32 "0vifnn6bg8jy4s7ji5mzv165l75pjp08myh19f61l5dx2qn9ig2x"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat))
    (home-page "https://github.com/bbatsov/projectile")
@@ -86174,6 +86236,25 @@
    (home-page "https://repo.or.cz/proxy-mode.git")
    (synopsis "A minor mode to toggle proxy")
    (description "Documentation at https://melpa.org/#/proxy-mode")
+   (license #f)))
+
+(define-public emacs-prrr
+  (package
+   (name "emacs-prrr")
+   (version "20261222.1640")
+   (source
+    (origin
+     (method git-fetch)
+     (uri (git-reference
+           (url "https://github.com/whargrove/prrr.git")
+           (commit "2f25a98e1084d99f18e4292d78091c3792867893")))
+     (sha256 (base32 "0pi7vgmi62bczsln3frwa943jsydsgszqz180i9wr53yn4sqi9i5"))))
+   (build-system melpa-build-system)
+   (propagated-inputs
+    (list emacs-magit emacs-forge emacs-emacsql emacs-compat))
+   (home-page "https://github.com/whargrove/prrr")
+   (synopsis "Review GitHub pull requests with magit and forge")
+   (description "Documentation at https://melpa.org/#/prrr")
    (license #f)))
 
 (define-public emacs-psalm
@@ -95366,14 +95447,14 @@
 (define-public emacs-sisyphus
   (package
    (name "emacs-sisyphus")
-   (version "20261215.2221")
+   (version "20270101.1950")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/magit/sisyphus.git")
-           (commit "0b2b602cd90122d2db9835d460b1905253485b25")))
-     (sha256 (base32 "0yqpbd12lyysip2k1x5pwszz7xnnxgvw3qh6xjpxq0kb6axvh9x5"))))
+           (commit "c6bb3e0ac023bdf8481da74c182a7771629eb42e")))
+     (sha256 (base32 "0j6x28ph03pfxii7qh6c4wfyx05vg5c3k7h05a400vcb4391ghfz"))))
    (build-system melpa-build-system)
    (propagated-inputs
     (list emacs-compat emacs-cond-let emacs-llama emacs-magit))
@@ -95643,14 +95724,14 @@
 (define-public emacs-slime
   (package
    (name "emacs-slime")
-   (version "20261230.1831")
+   (version "20270101.1829")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/slime/slime.git")
-           (commit "a32056a705ecc4bae6f7b68b5011d5de93377d12")))
-     (sha256 (base32 "14rayjlms8jr04rb1sqw910s2gy74hs59cngb7gaznw811s71vvp"))))
+           (commit "29b86550ad3834de6beacce6d28aa296003b10e0")))
+     (sha256 (base32 "0pz7hbrax9wgzzvpijjka29b7y2zysydlmahgq6897rkiicjkgvs"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-macrostep))
    (arguments
@@ -99662,14 +99743,14 @@
 (define-public emacs-suomalainen-kalenteri
   (package
    (name "emacs-suomalainen-kalenteri")
-   (version "20261206.1009")
+   (version "20270101.820")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/tlikonen/suomalainen-kalenteri.git")
-           (commit "8b4edf2badc387ca3d235331ce7ab3895e11ee8e")))
-     (sha256 (base32 "1ygkwwdz2l59g9sxmb5w9am13sjmj39j1qjmj5m0d1svl64ryvzh"))))
+           (commit "758e6f0848067c3b06469eac9487295169cdd276")))
+     (sha256 (base32 "1blyariv57gnipxvxc8z0l0z7v8azb03nns2srjxwkyrsyw9rc3a"))))
    (build-system melpa-build-system)
    (home-page "https://github.com/tlikonen/suomalainen-kalenteri")
    (synopsis "Finnish holidays for Emacs calendar")
@@ -103975,6 +104056,26 @@
    (description "Documentation at https://melpa.org/#/tramp-hdfs")
    (license #f)))
 
+(define-public emacs-tramp-rpc
+  (package
+   (name "emacs-tramp-rpc")
+   (version "20261230.1847")
+   (source
+    (origin
+     (method git-fetch)
+     (uri (git-reference
+           (url "https://github.com/ArthurHeymans/emacs-tramp-rpc.git")
+           (commit "bd220dcbe1c67f6d11d4d1369fa1a8e6b54df546")))
+     (sha256 (base32 "0sm181drbd0022wcdq5151i9z96wyssqfvs695fl7xn5nmm0lqz4"))))
+   (build-system melpa-build-system)
+   (propagated-inputs (list emacs-msgpack))
+   (arguments
+    '(#:files (:defaults "Cargo.toml" "Cargo.lock" "server" ".cargo")))
+   (home-page "https://github.com/ArthurHeymans/emacs-tramp-rpc")
+   (synopsis "TRAMP backend using RPC")
+   (description "Documentation at https://melpa.org/#/tramp-rpc")
+   (license #f)))
+
 (define-public emacs-tramp-term
   (package
    (name "emacs-tramp-term")
@@ -104049,14 +104150,14 @@
 (define-public emacs-transient
   (package
    (name "emacs-transient")
-   (version "20261221.1525")
+   (version "20270101.1832")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/magit/transient.git")
-           (commit "2b204c2d62e0aed45cf89d7286d9d3c0b8894ac2")))
-     (sha256 (base32 "14vpn4089z87jhj6d2adv6vmm8ljhj5ihn3msqnbd19ck4bdvyyv"))))
+           (commit "1225ee3d079cd5347eae2bca8eefc189cf112a75")))
+     (sha256 (base32 "1mz8iza161pl3l5bqpi01nimr74ps0m0vk9sjjh2sx6papn7dsh3"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat emacs-cond-let emacs-llama))
    (home-page "https://github.com/magit/transient")
@@ -110435,14 +110536,14 @@
 (define-public emacs-with-editor
   (package
    (name "emacs-with-editor")
-   (version "20261209.2124")
+   (version "20270101.1800")
    (source
     (origin
      (method git-fetch)
      (uri (git-reference
            (url "https://github.com/magit/with-editor.git")
-           (commit "160c8cfe18caf162b766ce178259dc99609a567c")))
-     (sha256 (base32 "1d1a4a2mgf39nhfj6v64v4nrhb8zmf0z9mvc982yhkg2zvmadnxw"))))
+           (commit "15b6fba48031d0515f3af1798bd9d0187d7ba8c8")))
+     (sha256 (base32 "19qxdc2ksg49f4gjbrjgiivmywn3qwa3k4w53hc35hq7kbbg3vrx"))))
    (build-system melpa-build-system)
    (propagated-inputs (list emacs-compat emacs-cond-let emacs-llama))
    (home-page "https://github.com/magit/with-editor")
